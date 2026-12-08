@@ -1,0 +1,3 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-june-sprigg-001 | june-sprigg | 知识主体 | ch13 | p.57 B1 | 关于家具设计方面的书目有莎朗·达林（Sharon Darling）的展览目录，《芝加哥家具：艺术，工艺与产业，1833—1933》（Chicago Furniture: Art, Craft & Industry, 1833—1933），密尔顿·C.罗斯（Milton C. Rose）和艾米丽·梅森（Emily Mason）的《震颤派传统与设计》（Shaker Tradition and Design），约翰·G.谢伊盖尔（John G. Shea）的《美国震颤派及其家具设计》（The American Shakers and Their Furniture），琼·斯普里格（June Sprigg）的《震颤派设计》（Shaker Design）以及马尔文·D施瓦兹（Marvin D. Schwartz）、爱德华·J.斯坦尼克（Edward J. Stanek）和道格拉斯·K.True（Douglas K. True）的《约翰·亨利·贝尔特的家具和洛可可风格的复兴》（The Furniture of John Henry Belter and the Rococo Revival）。 | source_claim | book_world-design-history | — |

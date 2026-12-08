@@ -1,0 +1,22 @@
+{
+  "generated": "2026-12-08",
+  "expect": {
+    "nodes": 7002,
+    "links": 16411,
+    "types": 8
+  },
+  "cards": 7002,
+  "evidence_rows": 10145,
+  "evidence_min": 1,
+  "evidence_max": 2,
+  "relations": 16411,
+  "kinds": {
+    "explicit": 734,
+    "inferred": 15677
+  },
+  "predicates": 21,
+  "types": 8,
+  "errors": [],
+  "warnings": [],
+  "passed": true
+}

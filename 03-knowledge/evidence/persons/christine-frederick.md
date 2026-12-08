@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-christine-frederick-001 | christine-frederick | 知识主体 | ch17 | p.54 B2 | 亚瑟·普罗（Arthur Pulos）的《美国设计理论》（American Design Ethic）和《1940年前的工业设计史》（A History of Industrial Design to 1940）为那段时期的美国工业设计基础提供了解释。在关于美国科学管理和大规模生产的各种各样的文献中，有突出贡献的要数苏德尔·卡卡（Sudhir Kakar）的 | source_claim | book_world-design-history | — |
+| evd-christine-frederick-002 | christine-frederick | 知识主体 | ch21 | p.25 B4 | 许特·利霍茨基的设计以为住户提供有效率的生活方式为基础，这一观点是受美国人凯瑟琳·比彻（Catherine Beecher）和克里斯汀·弗雷德里克（Christine Frederick）的激发，她的著作《新家政：家庭管理中的效率研究》（The New Housekeeping: Efficiency Studies in Home Management）在 1922 年被翻译成德语，其中关于合理性家居的观念也收获了大批拥趸。 | source_claim | book_world-design-history | — |

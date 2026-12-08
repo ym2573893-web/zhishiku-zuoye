@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-ku-eae1ad01-001 | ku-eae1ad01 | 知识主体 | ch09 | p.19 B5 | 对于独立设计师和建筑师的经典研究著作还包括：王尔德·哈伦（Wider Hålen）深入的专题论文《克里斯托弗·德雷瑟》（Christopher Dresser），范尼·帕斯（Vanni Pasca）编辑的书籍《克里斯托弗·德雷瑟，1834—1904：第一位工业设计师》（Christopher Dresser, 1834—1904: Il Primo Industrial Designer）以及菲比·斯坦顿（Phoebe Stanton）的《普金》（Pugin）。 | source_claim | book_world-design-history | — |
+| evd-ku-eae1ad01-002 | ku-eae1ad01 | 知识主体 | survey | p.1 B2 | 在传统的历史学中，权威人物和团体包括克里斯托弗·德雷瑟（Christopher Dresser）、威廉·莫里斯（William Morris）、朱尔·谢雷（Jules Chéret）、包豪斯（Bauhaus）和阿尔瓦·阿尔托（Alvar Aalto），同时工业设计领域也开始涌现出自己的代表人物，比如20世纪30年代的雷蒙德·罗维（Raymond Loewy）和亨利·德雷福斯（Henry Dreyfuss）。 | source_claim | book_world-design-history | — |

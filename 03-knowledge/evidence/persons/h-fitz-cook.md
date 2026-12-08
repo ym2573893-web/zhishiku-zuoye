@@ -1,0 +1,3 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-h-fitz-cook-001 | h-fitz-cook | 知识主体 | ch09 | p.7 B5 | 他们将伊丽莎白时代的装饰风格运用在一架立式钢琴上，而H.菲茨·库克（H.Fitz Cook）为詹宁和贝特里奇（Jennens & Bettridge）公司设计的“空想家”（Daydreamer）扶手椅则完全不同，它采用一种按压成模的纸浆混凝纸制作而成，这种材料曾被用于制作小纸盒等小型产品，但是被用于诸如椅子这类大型产品的制作中，这还是第一次。 | source_claim | book_world-design-history | — |

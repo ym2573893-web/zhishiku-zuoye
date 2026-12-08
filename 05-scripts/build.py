@@ -14,7 +14,8 @@ TYPES = {k:(d,z) for k,d,z in [
     ("person","persons","人物"),("institution","institutions","机构"),("place","places","地点"),
     ("building","buildings","建筑"),("work","works","作品"),("publication","publications","出版物"),
     ("term","terms","术语"),("concept","concepts","观念"),("procedure","procedures","工序"),
-    ("event","events","事件"),("culture","cultures","文化"),("civilization","civilizations","文明")]}
+    ("event","events","事件"),("culture","cultures","文化"),("civilization","civilizations","文明"),
+    ("family","families","家族"),("political-entity","political-entities","政治主体"),("archive","archives","档案")]}
 PRED = {"creator":("创作者",{"work","publication"},{"person"}),"located_in":("位于",{"building","place"},{"place"}),
         "member_of":("成员属于",{"person"},{"institution","family"}),"proposed":("提出",{"person"},{"concept"})}
 def write(path,txt):
@@ -22,6 +23,20 @@ def write(path,txt):
     path.write_text(txt,encoding="utf-8")
 def rows(file):
     return [s.split("|") for s in (P/file).read_text(encoding="utf-8").splitlines() if s and not s.startswith("#")]
+def semantic_rows(path, width):
+    import csv
+    result=[]
+    with path.open(encoding="utf-8-sig",newline="") as handle:
+        for line, row in enumerate(csv.reader(handle,delimiter="\t"),1):
+            if not row or not row[0].strip() or row[0].startswith("#"):
+                continue
+            if row[0] in ("source_id","subject"):
+                continue
+            if len(row)!=width:
+                raise ValueError(f"{path.name} 第{line}行需要{width}列，实际{len(row)}列")
+            result.append(row)
+    return result
+
 def fingerprint(*values):
     return hashlib.sha256(json.dumps(values,ensure_ascii=False).encode()).hexdigest()
 def jsonlines(path,rows):
@@ -45,12 +60,26 @@ def build(pdf_root, results, draft=False):
     if not refs: raise ValueError("原始 PDF 目录为空")
     dump(ROOT/"02-sources/registry.yml",{"sources":refs})
     cards={}; edges=[]; topics=[]; decisions={}; statements=[]
-    source_rows=rows("reading.tsv")
-    edge_rows=rows("relations.tsv")
-    for work,uid,cn,en,sid,bid,q,c,e in rows("attributions.tsv"):
+    source_rows=rows("reading.tsv")+rows("reading-reviewed-02.tsv")
+    edge_rows=rows("relations.tsv")+rows("relations-reviewed-02.tsv")
+    for work,uid,cn,en,sid,bid,q,c,e in rows("attributions.tsv")+rows("attributions-reviewed-02.tsv"):
         source_rows.append([sid,bid,q,uid,cn,en,"person",c,e])
         s,i,cap=next(row[:3] for row in source_rows if row[3]==work)
         edge_rows.append([work,"creator",uid,s,i,cap])
+    for ledger in sorted(P.glob("semantic-*/units.tsv")):
+        source_rows.extend(semantic_rows(ledger,9))
+    for ledger in sorted(P.glob("semantic-*/relations.tsv")):
+        edge_rows.extend(semantic_rows(ledger,6))
+    identity=json.loads((P/"identity-reviews.json").read_text(encoding="utf-8"))
+    aliases=identity["aliases"]
+    assert all(r.get("reviewed") for r in identity["reviews"])
+    assert {r["from"]:r["to"] for r in identity["reviews"]}==aliases
+    assert not set(aliases.values()) & set(aliases)
+    for row in source_rows:
+        row[3]=aliases.get(row[3],row[3])
+    for row in edge_rows:
+        row[0]=aliases.get(row[0],row[0])
+        row[2]=aliases.get(row[2],row[2])
     issues=[]
     for sid,bid,q,uid,cn,en,kind,c,e in source_rows:
         try: quote,page=quoted(docs[sid],bid,q)
@@ -64,13 +93,19 @@ def build(pdf_root, results, draft=False):
         claim=dict(id="claim-"+sig[:16],ev=evid,source=sid,page=page,block=int(bid),quote=quote,zh=c,en=e,signature=sig)
         card["claims"].append(claim)
     for a,p,b,sid,bid,q in edge_rows:
-        if a not in cards or b not in cards: continue
+        if a not in cards or b not in cards:
+            issues.append(f"关系端点不存在 {a} {p} {b}"); continue
         assert cards[a]["type"] in PRED[p][1] and cards[b]["type"] in PRED[p][2]
         try: quote,page=quoted(docs[sid],bid,q)
         except (KeyError,ValueError) as err: issues.append(str(err));continue
         eid=f"{a}.{p}.{b}"
         sig=fingerprint(a,p,b,sid,bid,quote,docs[sid]["blocks"][int(bid)]["text"])
-        assert eid not in decisions
+        if eid in decisions:
+            previous=next(e for e in edges if e["id"]==eid)
+            if previous["signature"]!=sig:
+                previous.setdefault("additional_evidence",[]).append(
+                    dict(source=sid,page=page,block=int(bid),quote=quote,signature=sig))
+            continue
         decisions[eid]=sig
         edges.append(dict(id=eid,a=a,b=b,p=p,label=PRED[p][0],source=sid,page=page,block=int(bid),quote=quote,signature=sig))
     if issues: raise ValueError("\n".join(issues))
@@ -111,7 +146,7 @@ def build(pdf_root, results, draft=False):
         node["confidence"]="medium" if node["status"]=="source_backed" else "low"
         meta=dict(title=f'{node["title"]}（{node["en"]}）',name_en=node["en"],type=node["type"],
                   sources=[dict(doc_id=s,citation=refs[s]["title"],location="、".join(dict.fromkeys(span(c) for c in citations if c["source"]==s))) for s in cited],
-                  created="2026-12-07",updated=[dict(date="2026-12-07",note="核对原书转写并建卡")],status="active",
+                  created="2026-12-07",updated=[dict(date="2026-12-08",note="核对原书转写及图注，重建卡片和关系")],status="active",
                   evidence_status=node["status"],confidence=node["confidence"])
         def ref(c): return f'[S{cited.index(c["source"])+1}，{span(c)}]'
         sections=["---",*(k+": "+json.dumps(v,ensure_ascii=False) for k,v in meta.items()),"---","",f'# {node["title"]}',"", "## 描述","",

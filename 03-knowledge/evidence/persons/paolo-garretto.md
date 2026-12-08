@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-paolo-garretto-001 | paolo-garretto | 知识主体 | ch27 | p.33 B4 | 在以这种体裁创作广告海报的意大利艺术家中，有马里奥·格罗斯（Mario Gros, 1888—1977）、乔凡尼·明戈齐（Giovanni Mingozzi, 1891—?）、保罗·嘉瑞图（Paolo Garretto, 1903—1989）、马里奥·布波（Mario Puppo, 1905—1977）、阿拉萨（Araca, 1898—?）、吉奥吉奥·费德里克·达波维奇（Giorgio Federico Dabovich, 1902—1956），用旅游海报宣传奥地利的蒂罗尔和意大利的名胜古迹的奥地利人弗兰兹·兰哈特（Franz Lenhart, 1898—1992），以及在热那亚而非大多数其他艺术家定居的米兰工作的菲利普·罗莫利（Filippo Romoli, 1928—1968）。 | source_claim | book_world-design-history | — |
+| evd-paolo-garretto-002 | paolo-garretto | 知识主体 | ch28 | p.73 B1 | 阿加博士一直向贝尼托和珂佛罗皮斯订购封面和插画，他们成为了纳仕工作团队的一部分，并且他也邀请其他一些擅长现代或先锋艺术的艺术家创作，如意大利的保罗·嘉瑞图（Paulo Garretto, 1903—1989）还有1928年到1930年在纽约开了一家工作室的福尔图纳托·德佩罗（见第27章）。 | source_claim | book_world-design-history | — |

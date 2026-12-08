@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-pierre-001 | pierre | 知识主体 | ch24 | p.28 B4 | 其中杰出人物包括设计师兼理论家马塞尔·巴格涅特（Marcel Baugniet, 1896—1995），建筑师维克多·布尔热瓦，他的弟弟诗人皮埃尔·布尔热瓦（Pierre Bourgeois, 1898—1976），建筑师兼家具设计师休·何斯德，画家兼设计师卡尔·梅斯（Karl Maes, 1900—1974），画家兼设计师约瑟夫·佩特斯（Jozef Peeters, 1895—1960），以及艺术家兼设计师维克多·塞尔夫朗克（Victor Servranckx, 1897—1965）。 | source_claim | book_world-design-history | — |
+| evd-pierre-002 | pierre | 知识主体 | ch17 | p.27 B2 | 艾里布曾在美术学院（École des Beaux Arts）学习过一段时间，他的同学有乔治斯·巴比尔（Georges Barbier, 1882—1932年）、安德烈·马蒂（André Marty, 1882—1974年）、皮埃尔比绍（Pierre Bissau, 1885—1964年）、查尔斯·马丁（Charles Martin, 1884—1934年）和乔治斯·莱帕普（Georges Lepape, 1887—1971年），他们日后都成了著名的时装插画师。 | source_claim | book_world-design-history | — |

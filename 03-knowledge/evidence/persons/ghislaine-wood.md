@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-ghislaine-wood-001 | ghislaine-wood | 知识主体 | ch27 | p.63 B0 | 蒂姆·本顿（Tim Benton）的《意大利建筑和设计》，收录在夏洛特·本顿（Charlotte Benton）、蒂姆·本顿（Tim Benton）和吉莱纳·伍德（Ghislaine Wood）编写的《装饰艺术风格：1919—1939》以及罗萨那·帕斯托雷（Rosanna Bossaglia）的《意大利装饰艺术运动》（收入《欧洲装饰艺术：1925年应用装饰艺术趋势》（L'Art Deco en Europe: Tendances Décoratives dans les Arts Appliqués vers 1925）。 | source_claim | book_world-design-history | — |
+| evd-ghislaine-wood-002 | ghislaine-wood | 知识主体 | ch24 | p.65 B2 | 在这段时间内涉及西欧和南欧设计的书籍和其他文章通常聚焦于设计专业的特定领域。有关某一个国家的设计简史的文献包括菲利普·加纳（Philippe Garner）的《装饰艺术百科全书，1890—1940》（Encyclopedia of the Decorative Arts, 1890—1940）；温迪·卡普兰（Wendy Kaplan）主编的沃尔夫索尼亚（Wo | source_claim | book_world-design-history | — |

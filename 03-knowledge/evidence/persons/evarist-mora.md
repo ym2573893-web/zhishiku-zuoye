@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-evarist-mora-001 | evarist-mora | 知识主体 | ch24 | p.57 B4 | 除了“专业设计师联盟”中的设计师，这些海报的设计者还包括埃瓦里斯特·莫拉（Evarist Mora）、何塞普·巴达萨诺（Josep Bardasano, 1910—1979）、何塞普·艾斯博特（Josep Espert 1907—?）、何塞·布里奥内斯（José Briones, 1905—1975）和阿图罗·巴列斯特尔（Arturo Ballester），巴列斯特尔特别推崇设计苏联电影海报的斯坦伯格兄弟（Stenberg Brothers）。 | source_claim | book_world-design-history | — |
+| evd-evarist-mora-002 | evarist-mora | 知识主体 | ch24 | p.55 B3 | 这其中就包括米格尔·耐罗（Miguel Narro，生卒不详）、马蒂·巴斯（Martí Bas, 1910—1966）、洛伦佐·戈尼伊（Lorenzo Goñi 1911—1992）、埃瓦里斯特·莫拉（Evarist Mora, 1904—1987）、理查德·格拉特·米拉克莱（Ricard Giralt Miracle, 1911—1994）和尼克劳·米拉莱斯（Nicolau Miralles，又名 Lau.）。 | source_claim | book_world-design-history | — |

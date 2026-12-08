@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-jeremy-aynsley-001 | jeremy-aynsley | 知识主体 | ch17 | p.54 B4 | 德国的图形设计在以下这些书籍里面有很全面的介绍：杰里米·安斯利（Jeremy Aynsley）的《德国图形设计，1890—1945年》（Graphic Design in Germany, 1890—1945），莱斯利·卡巴格（Leslie Cabarga）的《德国190C—1917年制图法》（German Graphics 1900—1917），史蒂芬·海乐（Steven Heller）和路易斯·菲力（Louise Fili）的《德国图形设计，从威廉到魏玛现代》（German Graphic Design from Wilhelm to Weimar Modern），以及艾伯特·黎曼（Albert Riemann）的《柏林的该莱曼学院》（Die Reimann-Schule in Berlin）。 | source_claim | book_world-design-history | — |
+| evd-jeremy-aynsley-002 | jeremy-aynsley | 知识主体 | ch27 | p.64 B1 | 第三帝国的设计文献分散在许多来源中。纳粹宣传和建筑方面的文献很多，而产品设计的文献很少。其中一篇精彩的论文是约翰·赫斯克特的《第三帝国的现代主义和复古主义》（发表在block杂志第3期，1980年）。维尼弗瑞德·奈丁格（Winifred Nerdinger）编辑的《国家社会主义下的包豪斯-现代主义：迎合和迫害之间》也讨论了这一时期的设计，而格特·塞莱的《德国 | source_claim | book_world-design-history | — |

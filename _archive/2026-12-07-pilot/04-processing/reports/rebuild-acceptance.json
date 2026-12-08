@@ -1,0 +1,21 @@
+{
+  "requested": {
+    "knowledge_nodes": 7000,
+    "visual_relationships": 10000
+  },
+  "actual": {
+    "knowledge_nodes": 202,
+    "visual_relationships": 47,
+    "explicit_relationships": 47,
+    "inferred_relationships": 0,
+    "types": 12
+  },
+  "remaining": {
+    "knowledge_nodes": 6798,
+    "visual_relationships": 9953
+  },
+  "data_target_met": false,
+  "mechanical_checks_passed": true,
+  "visual_semantics": "KU-to-KU 显式关系、具有规则和前提的推断关系、选中节点的一跳邻接高亮",
+  "screenshot_relation_data": "待提供截图所对应的实体、关系索引及规则推断依据"
+}

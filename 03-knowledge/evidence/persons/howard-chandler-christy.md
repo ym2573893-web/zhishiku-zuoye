@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-howard-chandler-christy-001 | howard-chandler-christy | 知识主体 | ch17 | p.49 B5 | 其他一些如科尔斯·菲利普斯（Coles Phillips, 1880—1927年）、霍华德·钱德勒·克里斯蒂（Howard Chandler Christy, 1873—1952年）、詹姆斯·蒙哥马利·弗拉格（James Montgomery Flagg, 1877—1960年）、富兰克林·布斯（Franklin Booth, 1874—1948年）和杰西·威尔考克斯·史密斯（Jessie Wilcox Smith, 1863—1935年），这些名家创作的插图，成为像《科利尔周刊》（Collier's Weekly）、《家庭妇女期刊》（Ladies' Home Journal）、《生活》（Life）和《周六晚报》这些主流杂志的封面和内页里的重要内容。 | source_claim | book_world-design-history | — |
+| evd-howard-chandler-christy-002 | howard-chandler-christy | 知识主体 | ch19 | p.8 B1 | 包括国内一些主要的插画家，如霍华德·钱德勒·克里斯蒂、詹姆斯·蒙哥马利·弗拉格、约瑟夫·里因德克（Joseph C.Leyendecker, 1874—1951年）、路易·费彻（Louis Fancher, 1844—1944年）、罗伯特·怀尔德克（Robert Wildhack, 1881—1940年）和弗雷德·库珀（Fred Cooper, 1883—1961年）。 | source_claim | book_world-design-history | — |

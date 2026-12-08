@@ -1,0 +1,13 @@
+{
+  "aliases": {
+    "global-bugatti": "industrial-bugatti"
+  },
+  "reviews": [
+    {
+      "from": "global-bugatti",
+      "to": "industrial-bugatti",
+      "reviewed": true,
+      "reason": "ch22 B127与ch17 B40均明确为意大利人Ettore Bugatti，生卒均为1881—1947，合并同一人物的来源断言。"
+    }
+  ]
+}

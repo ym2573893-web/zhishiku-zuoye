@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-nikolaus-pevsner-001 | nikolaus-pevsner | 知识主体 | survey | p.3 B6 | 早期的叙述，比如尼古拉·佩夫斯纳（Nikolaus Pevsner）的《现代运动的先驱——从威廉·莫里斯到沃尔特·格罗皮乌斯》（Pioneers of the Modern Movement from William Morris to Walter Gropius）和齐格弗里德·吉迪恩（Siegfried Giedion）的《机械至上》（Mechanization Takes Command）分别于20世纪30年代和40年代出版，但是这些都是专题著作，在出版时并没有与设计史这一学科的发展情况相联系。 | source_claim | book_world-design-history | — |
+| evd-nikolaus-pevsner-002 | nikolaus-pevsner | 知识主体 | ch10 | p.31 B2 | 尼古拉斯·佩夫斯纳（Nikolaus Pevsner）在他1936年影响深远的回顾《现代运动的先驱：从威廉·莫里斯到瓦尔特·格罗皮乌斯》(Pioneers of the Modern Movement from William Morris to Walter Gropius)一书中，呼吁关注作为现代欧洲建筑和设计先驱的威廉·莫里斯。从此之后，没有什么关于“ | source_claim | book_world-design-history | — |

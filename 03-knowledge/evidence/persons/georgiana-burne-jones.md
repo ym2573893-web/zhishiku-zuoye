@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-georgiana-burne-jones-001 | georgiana-burne-jones | 知识主体 | ch10 | p.6 B2 | 商行的设计师大部分为男性，很少的几个女性也与男性合伙人或设计师有着亲缘关系，包括专门从事于绘画瓷砖的——爱德华的妻子乔治亚娜·伯恩-琼斯（Georgiana Burne-Jones, 1840—1920年）以及莫里斯的合伙人查尔斯·福克纳（Charles Faulkner, 1833—1892年）的妹妹露西（Lucy, 1839—1910年）和凯特·福克纳（Kate Faulkner, 1841—1898年）。 | source_claim | book_world-design-history | — |
+| evd-georgiana-burne-jones-002 | georgiana-burne-jones | 知识主体 | ch10 | p.8 B5 | 公司还有一个刺绣工作室，生产了一连串的垫子套、床罩，既有零售的也有专门委托的。这项工作由莫里斯的女儿梅（May, 1862—1938年）负责，除指导了一些用于她家的刺绣设计外，她成为该主题的首席专家。尽管女性在英国手工艺运动中一般还处于次要地位，但梅与其他女性，诸如乔治亚娜·伯恩-琼斯（Georgiana Burne-Jones）以及福克纳的姊妹几个人一起， | source_claim | book_world-design-history | — |

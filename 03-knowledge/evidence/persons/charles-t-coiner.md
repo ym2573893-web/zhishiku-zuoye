@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-charles-t-coiner-001 | charles-t-coiner | 知识主体 | ch17 | p.53 B4 | 而英国设计师和设计管理者的专著和初稿有：《建立伦敦交通的人：弗兰克·皮克》（The Man Who Built London Transport: A Biography of Frank Pick）、帕特·柯克姆（Pat Kirkham）的《哈利·皮切：德律阿得斯和设计与产业协会》（Harry Peach: Dryad and the DIA）、西尔维娅·巴克美亚（Sylvia Backemeyer）和特瑞莎·科恩伯格（Theresa Gronberg）英语方言学会联合出版的《W.R.莱瑟比，1867—1931年：建筑、设计和教育》（W.R. Lethaby, 1867—1931: Architecture, Design and Education）。 | source_claim | book_world-design-history | — |
+| evd-charles-t-coiner-002 | charles-t-coiner | 知识主体 | ch28 | p.88 B5 | 罗伯特·W.雷德尔对“世纪进程展”和1939年“纽约世博会”的相关设计和期刊开展一般性研究，撰写了《世博会：世纪进程展》，并且还有一些更专门的书籍和文章，如巴巴拉·科恩、斯蒂文·海勒和西蒙·切瓦斯特的《三角尖塔和球体：1939年纽约世博会》《官方指导手册》《1939年纽约世博会》，还有两篇关于“世纪进程展”中非洲裔-美国参加者的情况的文章，分别是奥古斯特·迈耶和埃利奥特·M.瑞德维奇的《芝加哥世界博览会上的黑人抗议者， | source_claim | book_world-design-history | — |

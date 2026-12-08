@@ -1,0 +1,3 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-ferry-seeds-001 | ferry-seeds | 知识主体 | ch13 | p.49 B4 | 早期的客户来自于那些大大咧咧的成药广告客户们，但公司渐渐获得了更为尊贵的客户——蒙哥马利·沃德公司（Montgomery Ward）、费里·西兹公司（Ferry Seeds）和辛格缝纫机公司（Singer Sewing Machines）就在其中。 | source_claim | book_world-design-history | — |

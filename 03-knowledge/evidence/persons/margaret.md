@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-margaret-001 | margaret | 知识主体 | ch23 | p.5 B1 | 这些场景主要由艺术家和插画家来描绘，他们主要是C.R.W.内文森（C.R.W.Nevinson,1889—1946）、查尔斯·皮尔斯（CharlesPears,1873—1958）、多萝西·伯勒斯（DorothyBurroughes,1895—1963）、雷克斯·惠斯勒（RexWhistler,1905—1944）、多萝西·佩顿（DorothyPaton，生卒不详）、贺拉斯·泰勒（HoraceTaylor,1881—1934）和玛格丽特·詹姆斯（MargaretCalkin James,1895—1985）。 | source_claim | book_world-design-history | — |
+| evd-margaret-002 | margaret | 知识主体 | ch24 | p.68 B0 | 另可参见埃斯特雷利亚·德·迪亚哥（Estrella de Diego）的文章《西班牙的政治实践与艺术，1927—1936》（Political Practice and the Arts in Spain, 1927—1936），弗吉尼亚·哈格尔斯泰因·玛格丽特（Virginia Hagelstein Marquardt）主编的《政治中的艺术与期刊，1910—1940》（Art and Journals on the Political Front, 1910—1940）。 | source_claim | book_world-design-history | — |

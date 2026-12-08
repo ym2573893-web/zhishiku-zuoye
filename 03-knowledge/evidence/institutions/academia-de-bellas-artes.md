@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-academia-de-bellas-artes-001 | academia-de-bellas-artes | 知识主体 | ch17 | p.27 B2 | 艾里布曾在美术学院（École des Beaux Arts）学习过一段时间，他的同学有乔治斯·巴比尔（Georges Barbier, 1882—1932年）、安德烈·马蒂（André Marty, 1882—1974年）、皮埃尔比绍（Pierre Bissau, 1885—1964年）、查尔斯·马丁（Charles Martin, 1884—1934年）和乔治斯·莱帕普（Georges Lepape, 1887—1971年），他们日后都成了著名的时装插画师。 | source_claim | book_world-design-history | — |
+| evd-academia-de-bellas-artes-002 | academia-de-bellas-artes | 知识主体 | preface | p.2 B1 | 就西方设计史的译介和研究而言，20世纪80年代开始，国内有不少学者从事这方面的工作，当时中央工艺美术学院的辛华泉教授以及策划和筹备中国工业设计协会的一批专家学者，江苏无锡轻工业学院的张福昌、吴静芳，广州美术学院的王受之、尹定邦等先生，都在译介外国设计史，并且在设计发展的动态方面做了大量工作。 | source_claim | book_world-design-history | — |

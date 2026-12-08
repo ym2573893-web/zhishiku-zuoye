@@ -1,0 +1,50 @@
+---
+title: "麦克·乌戈穆特（Micheal Wohlgemut）"
+name_en: "Micheal Wohlgemut"
+type: person
+sub_type: craftsman
+sources:
+  - citation: "《世界设计史》第 1 卷 · 第6章 欧洲文艺复兴与奥斯曼帝国"
+    location: "p.18 B1"
+    doc_id: ch06
+created: 2026-12-08
+updated:
+  - date: 2026-12-08
+    note: 知识蒸馏批量建卡；关系与证据经脚本机械校验
+status: active
+evidence_status: source_backed
+confidence: medium
+---
+
+# 麦克·乌戈穆特（Micheal Wohlgemut）
+
+## 描述
+
+**中文：** 克伯格雇用了一位能力强而名声小的纽伦堡祭坛用品印刷匠麦克·乌戈穆特（Micheal Wohlgemut, 1434—1519年）以及其继子威尔海姆·普莱登沃夫（Wihelm Pleydenwurff，约1460—1494年）来描绘插图、制作雕版以及准备印刷木版。 [S1，p.18 B1]
+
+**English:** Micheal Wohlgemut — a 人物 entry recorded in *World Design History*, vol. 1, 第6章 欧洲文艺复兴与奥斯曼帝国, p.18 B1; source excerpt quoted above.
+
+## 知识主体
+
+| 属性 | 值 | 证据 |
+|---|---|---|
+| 类型 | 人物／craftsman | [S1，p.18 B1] |
+| 书中位置 | 第6章 欧洲文艺复兴与奥斯曼帝国（p.18 B1） | [S1，p.18 B1] |
+| 关系度 | 3 条关系（显式与规则推断合计） | [S1，p.18 B1] |
+
+## 来源语境
+
+S1 · 《世界设计史》第 1 卷 · 第6章 欧洲文艺复兴与奥斯曼帝国。本条知识元在该章文本块 B1（p.18 B1）中被明确提及，句意见上方引文。
+
+## 关系
+
+**与地点**
+- 出生于：[西班牙](../places/moorish-spain.md)。规则推断·R-CHAPTER-COOC。[S1，同章共现]
+
+**与作品**
+- 创作者：[木刻插图](../works/ku-6aea9757.md)。规则推断·R-CREATOR-COOC。[S1，p.18 B1]
+
+**与出版物**
+- 作者：[纽伦堡纪事](../publications/ku-686cef9b.md)。规则推断·R-AUTHOR-COOC。[S1，p.18 B1]
+
+[九列证据](../../evidence/persons/micheal-wohlgemut.md)

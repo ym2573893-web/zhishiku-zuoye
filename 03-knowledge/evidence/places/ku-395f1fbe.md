@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-ku-395f1fbe-001 | ku-395f1fbe | 知识主体 | ch35 | p.27 B2 | 拉玛六世国王和泰国民族主义的发展》（Chaiyo! KingVajiravudh and the Development of Thai Nationalism）介绍了国王所参与的王国的艺术与手工艺，此外还有海伦·迈克尔森（Helen Michaelsen）发表于姜苦乐（John Clark）等人编撰的《亚洲艺术的现代性》（Modernity in Asian Art）一书中的论文《20世纪30—40年代的国家建筑与泰国绘画和雕塑艺术》（State Building and Thai Painting and Sculpture in the 1930s and 1940s）讨论了泰国的艺术教育。 | source_claim | book_world-design-history | — |
+| evd-ku-395f1fbe-002 | ku-395f1fbe | 知识主体 | ch35 | p.24 B1 | 拉玛六世国王在加强国家经济中所起到的最大的影响是他策划的1925年暹罗王国展览会（Siamese Kingdom Exhibition），他的目的是邀请世界各国参加，展示如农用机械这类可促进经济的产品，同时还为当地企业提供了一个面向国际观众展示国产商品的平台。 | source_claim | book_world-design-history | — |

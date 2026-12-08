@@ -1,0 +1,3 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-mary-black-001 | mary-black | 知识主体 | ch13 | p.59 B1 | 广告和海报方面请参阅斯蒂芬·福克斯（Stephen Fox）的《镜子制造者：美国广告的历史及其创造者》（The Mirror Makers: A History of American Advertising and Its Creators）、玛丽·布莱克（Mary Black）的《十九世纪的美国广告海报》（American Advertising Posters of the Nineteenth Century）、维克多·马格林（Victor Margolin）的《美国海报复兴：海报设计的伟大时代，1890—1900》（American Poster Renaissance: The Great Age of Poster Design, 1890—1900）、维克多·马格林，艾拉·布里赫塔（Ira Brichta）和维维安·布里赫塔（Vivian Brichta）合著的《承诺与产品》（The Promise and the Product）、《美国广告海报200年》（200 Years of American Advertising Posters）。 | source_claim | book_world-design-history | — |

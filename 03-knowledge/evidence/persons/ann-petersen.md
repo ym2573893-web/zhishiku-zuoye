@@ -1,0 +1,3 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-ann-petersen-001 | ann-petersen | 知识主体 | ch14 | p.33 B2 | 在工艺品和家居艺术方面，几本书对我们有帮助：安·卡尔霍恩（Ann Calhoun）的《新西兰的艺术和手工艺运动，1870—1940：妇女的功绩》（The Arts and Crafts Movement in New Zealand, 1870—1940: Women Make Their Mark），道格拉斯·劳埃德·詹金斯（Douglas Lloyd Jenkins）的《在国内：一个世纪的新西兰设计》（At Home: A Century of New Zealand Design）以及安·彼得森（Ann Petersen）发表于巴巴拉·布鲁克斯（Barbara Brookes）编辑书目的章节《新西兰国内的毛利艺术在欧洲的应用，约1890—1914》（The European Use of Maori Art in New Zealand Homes, c. 1890—1914）等以及《在新西兰的家：房屋、历史、人》（At Home in New Zealand: Houses, History, People）。 | source_claim | book_world-design-history | — |

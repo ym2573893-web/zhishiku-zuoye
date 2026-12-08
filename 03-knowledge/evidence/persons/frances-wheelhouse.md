@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-frances-wheelhouse-001 | frances-wheelhouse | 知识主体 | ch14 | p.32 B4 | 关于一些具体产品历史的相关研究包括彼得·科夫里（Peter Cuffley）的《吊灯和比利茶：澳大利亚生活目录，1880—1940》（Chandeliers and Billy Tea: A Catalogue of Australian Life, 1880—1940），弗兰西斯·威尔豪斯（Frances Wheelhouse）的《杠杆到旋转挖铲：澳大利亚的乡村男人与机械》（Digging Stick to Rotary Hoe: Men and Machines in Rural Australia），斯图尔特·威尔逊（Stewart Wilson）的《澳大利亚人生活中的维勒威、飞镖和CA-15》（Wirraway, Boomerang and the CA-15 in Australian Service）。 | source_claim | book_world-design-history | — |
+| evd-frances-wheelhouse-002 | frances-wheelhouse | 知识主体 | ch31 | p.63 B2 | 关于澳大利亚工业化的综合背景，我参考了一些书籍，包括彼得·科克伦（Peter Cochrane）的《工业化与依赖：澳大利亚经济发展之路，1870—1939》（Industrialization and Dependence: Australia's Road to Economic Development, 1870—1939）、科林·福斯特（Colin F | source_claim | book_world-design-history | — |

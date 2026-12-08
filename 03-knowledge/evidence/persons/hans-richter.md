@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-hans-richter-001 | hans-richter | 知识主体 | ch18 | p.28 B2 | 早期英文卷包括威廉·鲁宾（William Rubin）的《达达主义，超现实主义及其遗产》（Dada, Surrealism and Their Heritage）、汉斯·里希特（Hans Richter）的《达达主义：艺术和反艺术》（Dada: Art and Anti-Art）、雨果·鲍尔（Hugo Ball）的《飞行时间：达达主义的日记》（Flight Out of Time: A Dada Diary）、威利（Will）的《达达主义：运动专著》（Dada: Monograph of a Movement）以及罗伯特·马瑟韦尔（Robert Motherwell）收集的文件《达达主义画家与诗人：文选》（The Dada Painters and Poets: An Anthology）。 | source_claim | book_world-design-history | — |
+| evd-hans-richter-002 | hans-richter | 知识主体 | ch18 | p.23 B1 | 这吸引了其他人到伏尔泰酒馆，包括特里斯坦·扎拉（Tristan Tzara, 1896—1963年），来自罗马尼亚的马塞尔·简科（MarcelJanco, 1895—1985年），理查德·胡森贝克（Richard Huelsenbeck, 1892—1974年），来自德国的汉斯·里希特（Hans Richter）和来自法国的汉斯·（简）·爱坡（Hans（Jean）Arp, 1887—1966年）。 | source_claim | book_world-design-history | — |

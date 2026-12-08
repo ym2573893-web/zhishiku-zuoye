@@ -1,0 +1,3 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-ku-6af6b06e-001 | ku-6af6b06e | 知识主体 | ch32 | p.73 B0 | 关于现代希伯来语印刷术的两篇有价值的论文是阿迪·斯特恩（Adi Stern）的“古风与创新·国家成立后第一个十年的希伯来文字设计”（Archaismus und Neuerung·Hebräische Schriftgestaltung in ersten Jahrzehnt nach der Staatsgründung），菲利普·梅斯纳（Philipp Messner）的“特拉维夫和希伯来的文字革命”（Tel Aviv und die Revolution des Hebräischen Schriftbilds），收录在《帕德斯：司法研究协会杂志15》（2009年）（Pardes: Zeitschrift der Vereinigung für Judische Studien 15）中。 | source_claim | book_world-design-history | — |

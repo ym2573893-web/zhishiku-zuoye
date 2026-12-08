@@ -1,0 +1,3 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-albert-riemann-001 | albert-riemann | 知识主体 | ch17 | p.54 B4 | 德国的图形设计在以下这些书籍里面有很全面的介绍：杰里米·安斯利（Jeremy Aynsley）的《德国图形设计，1890—1945年》（Graphic Design in Germany, 1890—1945），莱斯利·卡巴格（Leslie Cabarga）的《德国190C—1917年制图法》（German Graphics 1900—1917），史蒂芬·海乐（Steven Heller）和路易斯·菲力（Louise Fili）的《德国图形设计，从威廉到魏玛现代》（German Graphic Design from Wilhelm to Weimar Modern），以及艾伯特·黎曼（Albert Riemann）的《柏林的该莱曼学院》（Die Reimann-Schule in Berlin）。 | source_claim | book_world-design-history | — |

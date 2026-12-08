@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-ku-1bcabdb3-001 | ku-1bcabdb3 | 知识主体 | ch21 | p.36 B6 | 魏玛共和国的左翼图像设计最初与达达运动有着紧密的联系，较早对政府发表批判意见的出版物是《新青年》（Neue Jugend）与《人人足球》（Jederman sein eigener Fussball）两份报纸，它们均由约翰·哈特菲尔德设计，并由维兰特·赫兹菲尔德的马利克出版社出版，在柏林达达风靡的年代里，直到1923年，马利克出版社曾短暂地出版了一些文化政治期刊，如《失败》（Die Pleite）和《反对者》（Der Gegner），它们的作用如同乔治·格罗兹印刷的反战公文包一样。 | source_claim | book_world-design-history | — |
+| evd-ku-1bcabdb3-002 | ku-1bcabdb3 | 知识主体 | ch21 | p.41 B3 | 左翼政治设计，尤其是约翰·哈特菲尔德的工作被记录在了皮特（Peter Pachnicke）和克劳斯（Klaus Honef）等人编写的《约翰·哈特菲尔德》（John Heartfield）中，以及一本由詹姆斯（James Fraser）编辑的马利克出版社的展览小册页《马利克出版社，1916—1947：柏林、布拉格、纽约》（Malik-Verlag, 1916—1947: Berlin, Prague, New York）。 | source_claim | book_world-design-history | — |

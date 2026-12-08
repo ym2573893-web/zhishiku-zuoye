@@ -1,0 +1,3 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-james-kip-finch-001 | james-kip-finch | 知识主体 | ch08 | p.35 B2 | 此时期科技进步的大量资料参阅了W.H.G.阿米蒂奇（W. H. G. Armytage）的简洁却信息量极丰富的《工程社会史》（A Social History of Engineering）一书中科技史和工程史部分，詹姆斯·基普·芬奇（James Kip Finch）的《工程学纪事》（The Story of Engineering），A.P.M.弗莱明（A. P. M. Fleming）和H.J.布罗克赫斯特（H. J. Brocklehurst）共同编著的《工程史》（A History of Engineering）以及弗里德里希·克莱姆（Friedrich Klemm）的《西方科技史》（A History of Western Technology）。 | source_claim | book_world-design-history | — |

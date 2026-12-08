@@ -1,0 +1,3 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-ku-7cb7f92b-001 | ku-7cb7f92b | 知识主体 | ch35 | p.26 B2 | 有关中国工业化的大量文献包括有以下大量研究成果：阿尔伯特·费惟恺所做的研究、维克托·D.利皮特（Victor D. Lippit）的《中国的经济发展》（The Economic Development of China）、德怀特·H.珀金斯（Dwight H. Perkins）等人的《历史视野下的中国当代经济》（China's Modern Economy in Historical Perspective）以及托马斯·罗斯基的《战前中国的经济增长》（Economic Growth in Prewar China）和《中国的工业化转型：20世纪的商品生产和经济发展》（China's Transition to Industrialism: Producer Goods and Economic Development in the Twentieth Century）。 | source_claim | book_world-design-history | — |

@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-sunil-kumar-sen-001 | sunil-kumar-sen | 知识主体 | ch34 | p.24 B2 | 由印度学者撰写的有关于印度工业化经济历史的材料数量极多，其中包括D.R.甘吉尔（D.R.Gadgil）的《近代印度工业变革，1860—1939》（The Industrial Evolution of India in Recent Times, 1860—1939）；拉贾特·康塔雷（Rajat Kanta Ray）等人的《印度的企业与工业，1800—194 | source_claim | book_world-design-history | — |
+| evd-sunil-kumar-sen-002 | sunil-kumar-sen | 知识主体 | ch16 | p.22 B3 | 这些著作中，有些是专注于印度运动对工业发展的促进，如毕班·钱德拉（Bipan Chandra）的《印度经济民族主义的兴起与发展》（The Rise and Growth of Economic Nationalism in India）、《印度国家主导的经济政策，1880—1905年》（Economic Policies of Indian National Leadership, 1880—1905）以及苏尼尔·库马尔森（Sunil Kumar Sen）的《印度的经济政策与发展，1848—1939年》（Economic | source_claim | book_world-design-history | — |

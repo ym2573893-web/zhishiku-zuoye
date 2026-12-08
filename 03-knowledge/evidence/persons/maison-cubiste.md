@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-maison-cubiste-001 | maison-cubiste | 知识主体 | ch18 | p.11 B2 | 雷蒙德·杜尚－维伦（Raymond Duchamp-Villon）的梅森立体主义（Maison Cubiste）（见第十七章），在第十七章有提及，立体主义对建筑学和装饰艺术只有微弱的影响。布拉克和毕加索用木块或金属块创造了立体派的雕塑， | source_claim | book_world-design-history | — |
+| evd-maison-cubiste-002 | maison-cubiste | 知识主体 | ch17 | p.29 B2 | 艺术历史学家南锡·特洛伊（Nancy Troy）提到他记忆犹新的一个项目，那就是在1912年沙龙展出的立体派宅院（Maison Cubiste）。 | source_claim | book_world-design-history | — |

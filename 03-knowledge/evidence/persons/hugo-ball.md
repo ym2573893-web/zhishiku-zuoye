@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-hugo-ball-001 | hugo-ball | 知识主体 | ch18 | p.28 B2 | 早期英文卷包括威廉·鲁宾（William Rubin）的《达达主义，超现实主义及其遗产》（Dada, Surrealism and Their Heritage）、汉斯·里希特（Hans Richter）的《达达主义：艺术和反艺术》（Dada: Art and Anti-Art）、雨果·鲍尔（Hugo Ball）的《飞行时间：达达主义的日记》（Flight Out of Time: A Dada Diary）、威利（Will）的《达达主义：运动专著》（Dada: Monograph of a Movement）以及罗伯特·马瑟韦尔（Robert Motherwell）收集的文件《达达主义画家与诗人：文选》（The Dada Painters and Poets: An Anthology）。 | source_claim | book_world-design-history | — |
+| evd-hugo-ball-002 | hugo-ball | 知识主体 | ch18 | p.22 B8 | 其中有两个德国人，雨果·鲍尔(Hugo Ball, 1886—1927年)和他的搭档艾美·亨宁（Emmy Hennings, 1885—1948年），亨宁在1916年创立了伏尔泰酒馆（Cabaret Voltaire）。 | source_claim | book_world-design-history | — |

@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-william-lescaze-001 | william-lescaze | 知识主体 | ch28 | p.11 B4 | 参加者有保罗·弗兰克尔、沃尔夫冈和宝拉·霍夫曼、唐纳德·戴斯凯、伊隆卡·卡拉斯、彼特·穆勒-芒克、赫尔曼·罗斯（Herman Rosse）、德国设计师温诺德·赖斯（Winold Reiss, 1886—1953）、约瑟夫·厄本、建筑师雷蒙德·胡德（Raymond Hood, 1881—1934）、伊利·贾可·卡恩（Ely JacquesKahn, 1884—1972）和瑞士移民威廉·利斯卡泽（William Lescaze, 1896—1969）。 | source_claim | book_world-design-history | — |
+| evd-william-lescaze-002 | william-lescaze | 知识主体 | ch28 | p.29 B7 | 1920年从瑞士来到美国的威廉·莱斯凯泽（William Lescaze, 1896—1969），是少数像顾问设计师那样，承建多领域委托项目的建筑师。他主要设计学校、家居和房屋建造，但是他至少设计过一个大型办公大楼，并为之设计了室内家具、钟表，甚至书桌。莱斯凯泽主要遵循欧洲现代主义风格，正是这种方式吸引了哥伦比亚广播公司（CBS）的总裁威廉·佩利（Willi | source_claim | book_world-design-history | — |

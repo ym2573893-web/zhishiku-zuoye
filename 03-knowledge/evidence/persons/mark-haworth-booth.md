@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-mark-haworth-booth-001 | mark-haworth-booth | 知识主体 | ch17 | p.55 B0 | 这个论题涵盖于以下文献：上述已详细阐述了的弗兰克·匹克（Frank Pick）自传，奥利弗·格林（Oliver Green）的《地铁艺术》（Underground Art），普莉希拉·约翰斯顿（Priscilla Johnston）父亲的自传《爱德华·约翰斯顿》（Edward Johnston）和马克·霍沃思·布斯（Mark Haworth-Booth）的著作《E.麦克奈特·考夫：设计师和他的受众》（E. McKnight Kauffer: A Designer and His Public）。 | source_claim | book_world-design-history | — |
+| evd-mark-haworth-booth-002 | mark-haworth-booth | 知识主体 | ch23 | p.35 B1 | 关于书籍设计的讨论，我们可以从以下文中找到：P. M. 汉德欧（P. M. Handover）的《英国的书籍印刷》，该文收于肯尼思·德（Kenneth Day）主编的《欧洲与美国的书籍印刷（1915—1965）》。同时，也有许多讨论过广告与重要平面设计师的著作，其中有迈克尔·哈文登（Michael Havinden）的《广告与艺术家：艾希莉·哈文登（Ashl | source_claim | book_world-design-history | — |

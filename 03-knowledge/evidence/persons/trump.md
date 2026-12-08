@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-trump-001 | trump | 知识主体 | ch21 | p.41 B3 | Sebastian Carter 在《20 世纪的代表性设计师》（Twentieth Century Type Designers）中介绍了版式设计师鲁道夫·柯赫、乔治·特朗普以及扬·奇肖尔德，此外还有 Christopher Burke 的《保罗·伦纳：版式的艺术》（Paul Renner: The Art of Typography）、Gerald Cinamon 的《鲁道夫·柯赫：文字、版式设计师，教师》（Rudolf Koch: Letterer, Type Designer, Teacher）、Ruari McLean 的《扬·奇肖尔德：版式设计师》（Jan Tschichold: Typographer）以及 Werner Klemke 编辑的期刊《版式设计师扬·奇肖尔德的生活与工作》（Leben und Werk des Typographen Jan Tschichold）都对他们所关注的课题展开了深入的探讨。 | source_claim | book_world-design-history | — |
+| evd-trump-002 | trump | 知识主体 | ch21 | p.33 B2 | 特朗普（Trump, 1896—1985）跟随斯图加特艺术学院的字体设计教师 F. H. 恩斯特·施耐德勒（F. H. Ernst Schneider, 1882—1956）学习，他是施耐德勒众多学生中最成功的一位，在这其中还包括版式设计师伊姆雷·赖纳（Imre Reiner, 1900—1987）和沃尔特·布鲁迪（Walter Brudi, 1907—1987）。 | source_claim | book_world-design-history | — |

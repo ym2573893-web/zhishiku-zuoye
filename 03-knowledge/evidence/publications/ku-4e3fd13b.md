@@ -1,0 +1,3 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-ku-4e3fd13b-001 | ku-4e3fd13b | 知识主体 | ch31 | p.62 B2 | 其中包括布朗（J.J.Brown）的《流亡思想：加拿大发明史》（Ideas in Exile: A History of Canadian Invention）、伊斯特布鲁克（W.T.Easterbrook）和休·艾特肯（Hugh G.J.Aitken）的《加拿大经济史》（Canadian Economic History）、威廉·马尔（William L.Marr）和唐纳德·帕特森（Donald G.Paterson）的《加拿大：经济史》（Canada: An Economic History）和彼得·韦利（Peter Wylie）的文章《加拿大制造的技术适应，1900—1929》（Technological Adaptation in Canadian Manufacturing, 1900—1929）载《经济史学报》（Journal of Economic History）49期，3号（1989年9月）。 | source_claim | book_world-design-history | — |

@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-wendy-kaplan-001 | wendy-kaplan | 知识主体 | ch13 | p.57 B1 | 其他的包括埃琳·鲍里斯（Eileen Boris）的《艺术和劳工：拉斯金、莫里斯和美国的工匠理想》（Art and Labor: Ruskin, Morris, and the Craftsman Ideal in America）、温迪·卡普兰（Wendy Kaplan）的《“艺术即生活”：美国的工艺美术运动，1875—1920》（“The Art That is Life”：The Arts & Crafts Movement in America, 1875—1920）、唐·马雷克（Don Marek）的《工艺家具设计：大急流城的贡献，1895—1915》（Arts and Crafts Furniture Design: The Grand Rapids Contribution, 1895—1915）。 | source_claim | book_world-design-history | — |
+| evd-wendy-kaplan-002 | wendy-kaplan | 知识主体 | ch27 | p.62 B2 | 温迪·卡普兰（Wendy Kaplan）的目录《设计的现代性：革命和说服的艺术，1885—1945》收录了大量关于意大利和德国设计的有价值的文献，而安东尼·罗兹（Anthony Rhodes）撰写、维克多·马格林编辑的《宣传：说服的艺术，WWII》，包含了丰富的关于战前和战争中独裁统治的宣传手段的素材。 | source_claim | book_world-design-history | — |

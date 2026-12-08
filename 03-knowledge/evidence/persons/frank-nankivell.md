@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-frank-nankivell-001 | frank-nankivell | 知识主体 | ch13 | p.51 B4 | 为这些杂志创作海报的艺术家包括威尔·布拉德（Will Bradley），一位曾在日本作插画家的澳大利亚人弗兰克·南基韦尔（Frank Nankivell, 1865—1959年），画家约翰·斯隆（John Sloan）、E.B.伯德（E.B. Bird, 1867—1943年）、克劳德·费耶特·布拉格登（Claude Fayette Bragdon）以及佛罗伦萨·伦德伯格（Florence Lundborg, 1871—1949年）。 | source_claim | book_world-design-history | — |
+| evd-frank-nankivell-002 | frank-nankivell | 知识主体 | ch36 | p.18 B6 | 《东京小精灵》由北泽乐天（1876—1955）创作。北泽乐天是日本最早的专业漫画师，同时也被公认为日本漫画的开创人。他曾受训成为一名画家，后来师从澳大利亚艺术家弗兰克·南基维尔（Frank Nankivell），学习卡通编辑。弗兰克·南基维尔于1891年左右来到日本并开始为英文杂志《古玩盒》绘画卡通。北泽乐天能够成为该杂志的第一位日本雇员，南基维尔功不可没。 | source_claim | book_world-design-history | — |

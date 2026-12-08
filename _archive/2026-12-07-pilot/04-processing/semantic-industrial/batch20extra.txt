@@ -1,0 +1,5 @@
+ch20|13|在“艺术世界”团体中为讽刺期刊创作漫画的画家|industrial-world-art|艺术世界团体|World of Art|institution|本章记录该团体成员为讽刺期刊绘制漫画的活动。|The chapter records members of the group drawing cartoons for satirical periodicals.
+ch20|59|内战期间，践行先锋派画风的两大重要中心一个是位于大规模犹太人居住地——栅栏区（Pale of Settlement）的维特伯斯克艺术学院（The Vitebsk Art Institute）|industrial-vitebsk|维特伯斯克艺术学院|The Vitebsk Art Institute|institution|该学院是内战期间先锋派艺术的重要实践中心。|The institute was an important centre of avant-garde artistic practice during the civil war.
+ch20|66|利西茨基加入了马列维奇组建的小组“新艺术拥护者”。正如宣言中写的，该小组的目标是创建生活与工程的图形而不仅仅是作画。|industrial-unovis|新艺术拥护者|Supporters of the New Art|institution|该小组将生活与工程中的图形创作列入其目标。|The group included graphic creation for life and engineering among its goals.
+ch20|79|1920年3月由艺术部设立的“艺术文化学院”（INKhUK）|industrial-inkhuk|艺术文化学院|INKhUK|institution|本章将艺术文化学院的设立定在1920年3月。|The chapter dates the institute’s establishment to March 1920.
+ch14|68|风景画“七人集团”的成员|industrial-group-seven|七人集团|Group of Seven|institution|本章以风景画团体的语境讨论七人集团。|The chapter discusses the Group of Seven in the context of landscape painting.

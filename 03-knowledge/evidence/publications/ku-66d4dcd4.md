@@ -1,0 +1,3 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-ku-66d4dcd4-001 | ku-66d4dcd4 | 知识主体 | ch11 | p.31 B3 | 对于该时段里具体国家的设计的研究有克里斯托弗·威尔克（Christopher Wilk）的《索耐特：家具150年》（Thonet: 150 Years of Furniture）和米歇尔·施瓦策尔的文章《作为艺术边界的设计原型：中欧应用艺术博物馆里对历史和产业的辩论，1860—1900》（The Design Prototype as Artistic Boundary: The Debate on History and Industry in Central European Applied Arts Museums, 1860—1900），发表于《设计论丛》（Design Issues）第九卷第一期（1992年秋季刊），是一篇经过深思熟虑记述19世纪后期德国和奥地利设计哲学以及应用艺术博物馆的文章。 | source_claim | book_world-design-history | — |

@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-royal-academy-and-the-royal-society-of-arts-001 | royal-academy-and-the-royal-society-of-arts | 知识主体 | ch10 | p.16 B6 | 1884年，工作于诺曼·肖（Norman Shaw）设计事务所的一群年轻设计师和设计助理决定成立“艺术工作者协会”（Art Workers' Guild），以促进艺术家、建筑师、手工艺人之间的合作，相对于更加专业的组织，如“皇家艺术学会”（the Royal Society of Arts）和“伦敦建筑师协会”（the Institute of British Architects），提供另一种选择。 | source_claim | book_world-design-history | — |
+| evd-royal-academy-and-the-royal-society-of-arts-002 | royal-academy-and-the-royal-society-of-arts | 知识主体 | ch23 | p.10 B1 | 1935年，“工业中的英国艺术”展览在伦敦举行，这是由皇家艺术研究院和柏林顿议会的英国皇家艺术学会（Royal Academy and the Royal Society of Arts）赞助的。 | source_claim | book_world-design-history | — |

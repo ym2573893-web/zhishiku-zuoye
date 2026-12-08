@@ -1,0 +1,5091 @@
+[
+  {
+    "id": "civilization",
+    "title": "文明",
+    "en": "Civilization",
+    "type": "term",
+    "claims": [
+      {
+        "id": "claim-8b22905cd68ba1f2",
+        "ev": "evd-civilization-001",
+        "source": "ch02",
+        "page": 2,
+        "block": 6,
+        "quote": "“文明”这个术语大体上是指有高度内部组织结构的城市社会，包含社会阶级、法律、贸易和劳动分工。",
+        "zh": "本章用城市社会的组织程度界定文明，列举阶级、法律、贸易和分工。",
+        "en": "The chapter defines civilization through urban organization, including class, law, trade and the division of labour.",
+        "signature": "8b22905cd68ba1f252c581cf1296a6762c6f0630a4e148bf775cf662c4f96df0"
+      }
+    ],
+    "topics": [
+      "writing-history",
+      "craft-polities"
+    ],
+    "path": "units/terms/civilization.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "sumer",
+    "title": "苏美尔",
+    "en": "Sumer",
+    "type": "civilization",
+    "claims": [
+      {
+        "id": "claim-ede1c3dca99bc30a",
+        "ev": "evd-sumer-001",
+        "source": "ch02",
+        "page": 2,
+        "block": 7,
+        "quote": "美索不达米亚南部的苏美尔是首个出现文字的早期文明地",
+        "zh": "书中将苏美尔列为美索不达米亚南部最早出现文字的文明。",
+        "en": "The book identifies Sumer in southern Mesopotamia with the earliest emergence of writing.",
+        "signature": "ede1c3dca99bc30abfbf7ef8db51a796e44a0c6c91a5f0d9a5b258fd14f81e8d"
+      }
+    ],
+    "topics": [
+      "craft-polities"
+    ],
+    "path": "units/civilizations/sumer.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "ubaid-bowl",
+    "title": "奥贝德碗",
+    "en": "Ubaid bowl",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-4e22a3c58c71ef17",
+        "ev": "evd-ubaid-bowl-001",
+        "source": "ch02",
+        "page": 2,
+        "block": 9,
+        "quote": "图 2.01: 奥贝德碗, 出自《Tell Abr》, 叙利亚, 公元前 4500 年。",
+        "zh": "这件出土于叙利亚的碗在图注中被断代为公元前4500年。",
+        "en": "The caption dates this bowl from Syria to 4500 BCE.",
+        "signature": "4e22a3c58c71ef1772e1572a0057884ec343f940e6794c9e7b3c9d95f5a821b2"
+      }
+    ],
+    "topics": [
+      "containers",
+      "craft-polities"
+    ],
+    "path": "units/works/ubaid-bowl.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "folding-chair",
+    "title": "图坦卡蒙墓折叠椅",
+    "en": "Folding chair from Tutankhamun’s tomb",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-0ab3e8c866da10a9",
+        "ev": "evd-folding-chair-001",
+        "source": "ch02",
+        "page": 11,
+        "block": 98,
+        "quote": "图 2.07：图坦卡蒙墓中出土的折叠椅，公元前 1333—公元前 1323 年。",
+        "zh": "图注将这把出土的折叠椅断代为公元前1333年至前1323年。",
+        "en": "The caption dates the excavated folding chair to 1333–1323 BCE.",
+        "signature": "0ab3e8c866da10a9b45d9d219e252a70d52e21ec98c530462e17c6f35077d2e6"
+      }
+    ],
+    "topics": [
+      "chairs"
+    ],
+    "path": "units/works/folding-chair.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "scriptorium",
+    "title": "缮写室",
+    "en": "Scriptorium",
+    "type": "term",
+    "claims": [
+      {
+        "id": "claim-48e8659b806c4d92",
+        "ev": "evd-scriptorium-001",
+        "source": "ch04",
+        "page": 2,
+        "block": 9,
+        "quote": "他们不仅擅长各种手工艺，还精通创作装饰精美的手稿，所有这些作品均来自被称为缮写室（scriptoria）的特殊工坊。",
+        "zh": "中世纪修道院把制作装饰手稿的专门工坊称为缮写室。",
+        "en": "A scriptorium was a monastic workshop for producing decorated manuscripts.",
+        "signature": "48e8659b806c4d92b9256260ffc27731979afa155f4d768ed87f4f1431e3bbc9"
+      }
+    ],
+    "topics": [
+      "print"
+    ],
+    "path": "units/terms/scriptorium.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "heavy-plough",
+    "title": "重轮犁",
+    "en": "Heavy wheeled plough",
+    "type": "term",
+    "claims": [
+      {
+        "id": "claim-21804c72d341b301",
+        "ev": "evd-heavy-plough-001",
+        "source": "ch04",
+        "page": 3,
+        "block": 18,
+        "quote": "农民充分利用了新型农具，特别是重轮犁。它与地中海的轻型农具不同，能够开垦欧洲厚实的土壤。",
+        "zh": "重轮犁适于耕作厚实土壤，书中以地中海轻型农具作对照。",
+        "en": "The heavy wheeled plough worked deep soils and is compared with lighter Mediterranean implements.",
+        "signature": "21804c72d341b301771947891351f5c210dcebe71453c4c2f3611d263d4744fd"
+      }
+    ],
+    "topics": [
+      "local"
+    ],
+    "path": "units/terms/heavy-plough.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "technics",
+    "title": "技术与文明",
+    "en": "Technics and Civilization",
+    "type": "publication",
+    "claims": [
+      {
+        "id": "claim-ac2984100dc77c34",
+        "ev": "evd-technics-001",
+        "source": "ch04",
+        "page": 3,
+        "block": 16,
+        "quote": "他在《技术与文明》一书中提到13世纪晚期就有了机械钟表的记录",
+        "zh": "本书援引这部著作对中世纪晚期机械钟记录的讨论。",
+        "en": "This study is cited for its discussion of records of mechanical clocks in the late Middle Ages.",
+        "signature": "ac2984100dc77c34025c428fbbf4b4138faf7787364aa300e6906597bdb3bb7b"
+      }
+    ],
+    "topics": [
+      "industrial"
+    ],
+    "path": "units/publications/technics.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "zapotec-urn",
+    "title": "瓦哈卡萨佩特克瓮棺",
+    "en": "Zapotec funerary urn",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-a5a1b44dcc769ee2",
+        "ev": "evd-zapotec-urn-001",
+        "source": "ch05",
+        "page": 15,
+        "block": 139,
+        "quote": "图 5.09：瓮棺，萨巴特克，瓦哈卡，约 2 世纪。",
+        "zh": "图注将这件瓦哈卡瓮棺定在约公元2世纪，族名转写为“萨巴特克”。",
+        "en": "The caption dates the Zapotec urn from Oaxaca to about the second century CE.",
+        "signature": "a5a1b44dcc769ee2162a42a2b02aee09c843d009de7315f54977e590b9810ab2"
+      }
+    ],
+    "topics": [
+      "containers"
+    ],
+    "path": "units/works/zapotec-urn.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "moche-vessel",
+    "title": "莫希统治者肖像容器",
+    "en": "Moche portrait vessel",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-30684d128a9bc77b",
+        "ev": "evd-moche-vessel-001",
+        "source": "ch05",
+        "page": 16,
+        "block": 146,
+        "quote": "图 5.10：莫希一位统治者的肖像容器，秘鲁北海岸，公元前 100—公元 500 年。",
+        "zh": "这件秘鲁北海岸容器以统治者肖像为造型，图注时代范围为公元前100年至公元500年。",
+        "en": "The caption identifies a ruler’s portrait vessel from the north coast of Peru, dated between 100 BCE and 500 CE.",
+        "signature": "30684d128a9bc77b70842641a6d4881522e14940c520f3e7b5d033e6c8b2ba7e"
+      }
+    ],
+    "topics": [
+      "containers",
+      "painting"
+    ],
+    "path": "units/works/moche-vessel.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "maya-vase",
+    "title": "玛雅宫廷场景花瓶",
+    "en": "Maya court-scene vase",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-f7865ce0135b191a",
+        "ev": "evd-maya-vase-001",
+        "source": "ch05",
+        "page": 16,
+        "block": 147,
+        "quote": "图 5.11：描绘宫廷场景的玛雅花瓶，墨西哥，古典时期，600—900 年。",
+        "zh": "这件墨西哥花瓶描绘宫廷场景，图注将其置于公元600至900年。",
+        "en": "The vase from Mexico depicts a court scene and is dated to 600–900 CE.",
+        "signature": "f7865ce0135b191aad62f5dba41cb9f7e17ae7d091510643fcbb96bc808bbde2"
+      }
+    ],
+    "topics": [
+      "containers",
+      "painting"
+    ],
+    "path": "units/works/maya-vase.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "gutenberg",
+    "title": "约翰·古腾堡",
+    "en": "Johann Gutenberg",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-2e262d2d19d870e2",
+        "ev": "evd-gutenberg-001",
+        "source": "ch06",
+        "page": 15,
+        "block": 141,
+        "quote": "而德国美因茨（Mainz）的约翰·古腾堡（Johann Gutenberg, 1398—1468年）在15世纪中期设计出了一种类似的、利用浮刻字母版进行印刷的方法。",
+        "zh": "古腾堡在15世纪中期设计了使用凸起字母印版的方法。",
+        "en": "Gutenberg designed a method of printing with raised letters in the mid-fifteenth century.",
+        "signature": "2e262d2d19d870e23b7ba52737c2c18e2a5a01bfde7e7ae0fb03ebc27eb010a0"
+      }
+    ],
+    "topics": [
+      "print"
+    ],
+    "path": "units/persons/gutenberg.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "movable-type",
+    "title": "活字印刷术",
+    "en": "Movable-type printing",
+    "type": "procedure",
+    "claims": [
+      {
+        "id": "claim-d64300865486e2f1",
+        "ev": "evd-movable-type-001",
+        "source": "ch06",
+        "page": 15,
+        "block": 141,
+        "quote": "虽然活字印刷术起源于大约1045年的中国",
+        "zh": "本章把中国活字印刷术的起源约定在1045年。",
+        "en": "The chapter dates the origin of movable-type printing in China to about 1045.",
+        "signature": "d64300865486e2f1e6d89d48ce41e72c807de0e6c4149b9e218d260cb24d9f4e"
+      }
+    ],
+    "topics": [
+      "print"
+    ],
+    "path": "units/procedures/movable-type.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "cassone",
+    "title": "卡索奈长箱",
+    "en": "Cassone",
+    "type": "term",
+    "claims": [
+      {
+        "id": "claim-ccd5a680d1becf21",
+        "ev": "evd-cassone-001",
+        "source": "ch06",
+        "page": 7,
+        "block": 59,
+        "quote": "经典样式在意大利家具上留下了明显的痕迹，例如卡索奈长箱（cassone）或木质婚礼匣子，在文艺复兴时期的家庭中是很常见的家具物件",
+        "zh": "卡索奈是意大利文艺复兴家庭常见的木质婚礼箱。",
+        "en": "A cassone was a wooden marriage chest common in Renaissance Italian households.",
+        "signature": "ccd5a680d1becf21adac71724de04010704a0743dc24efb77b74f80eb3ed6c63"
+      }
+    ],
+    "topics": [
+      "local"
+    ],
+    "path": "units/terms/cassone.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "iznik-bowl",
+    "title": "伊兹尼克瓷碗",
+    "en": "İznik bowl",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-550014412ffbfcf7",
+        "ev": "evd-iznik-bowl-001",
+        "source": "ch06",
+        "page": 34,
+        "block": 370,
+        "quote": "图 6.14：伊兹尼克瓷碗，土耳其，16 世纪。",
+        "zh": "书中选用一件16世纪土耳其瓷碗作为图例。",
+        "en": "The illustrated Turkish bowl is dated to the sixteenth century.",
+        "signature": "550014412ffbfcf7452404eab6ac6551fa3bf266da96829e4ca146364bbaaf3d"
+      }
+    ],
+    "topics": [
+      "containers"
+    ],
+    "path": "units/works/iznik-bowl.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "asante-weight",
+    "title": "阿桑特砝码",
+    "en": "Asante weight",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-17745249c16cfb70",
+        "ev": "evd-asante-weight-001",
+        "source": "ch07",
+        "page": 3,
+        "block": 19,
+        "quote": "图 7.01：阿桑特砝码，加纳，18 至 19 世纪晚期。",
+        "zh": "图例中的加纳砝码被断代为18世纪至19世纪晚期。",
+        "en": "The illustrated weight from Ghana is dated from the eighteenth to the late nineteenth century.",
+        "signature": "17745249c16cfb7083e8e2b0b63e1575fc46901f17ccd1fa730dd17179d93cc9"
+      }
+    ],
+    "topics": [
+      "craft-polities"
+    ],
+    "path": "units/works/asante-weight.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "taj",
+    "title": "泰姬陵",
+    "en": "Taj Mahal",
+    "type": "building",
+    "claims": [
+      {
+        "id": "claim-ecea9e525f280778",
+        "ev": "evd-taj-001",
+        "source": "ch07",
+        "page": 18,
+        "block": 209,
+        "quote": "图 7.14：泰姬陵，印度北方邦阿格拉（Agra），1632—1653 年。",
+        "zh": "图注给出泰姬陵的年代为1632至1653年。",
+        "en": "The caption dates the Taj Mahal to 1632–1653.",
+        "signature": "ecea9e525f280778a355494928000d7930d2f48592d38c68d8842d6ee3e828d8"
+      }
+    ],
+    "topics": [
+      "space"
+    ],
+    "path": "units/buildings/taj.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "agra",
+    "title": "阿格拉",
+    "en": "Agra",
+    "type": "place",
+    "claims": [
+      {
+        "id": "claim-cdfbb33cabdcac0e",
+        "ev": "evd-agra-001",
+        "source": "ch07",
+        "page": 18,
+        "block": 209,
+        "quote": "图 7.14：泰姬陵，印度北方邦阿格拉（Agra），1632—1653 年。",
+        "zh": "阿格拉位于印度北方邦。",
+        "en": "Agra is in Uttar Pradesh, India.",
+        "signature": "cdfbb33cabdcac0e61d8aa1706d58bf9e5eca30fb43a8b164298721527ab72a7"
+      }
+    ],
+    "topics": [
+      "space"
+    ],
+    "path": "units/places/agra.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "ming-chair",
+    "title": "明代座椅",
+    "en": "Ming chair",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-b87dacdd5b738e20",
+        "ev": "evd-ming-chair-001",
+        "source": "ch07",
+        "page": 21,
+        "block": 239,
+        "quote": "图 7.17: 明代座椅，中国，1550—1600 年。",
+        "zh": "图例中的中国座椅被断代为1550至1600年。",
+        "en": "The illustrated Chinese chair is dated to 1550–1600.",
+        "signature": "b87dacdd5b738e20ebbbf888432b37dea64858573c8ca2ffe98d65a47b8e5ce0"
+      }
+    ],
+    "topics": [
+      "chairs"
+    ],
+    "path": "units/works/ming-chair.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "industrial-revolution",
+    "title": "英国工业革命",
+    "en": "Industrial Revolution in Britain",
+    "type": "event",
+    "claims": [
+      {
+        "id": "claim-a04bdcd9e8212c80",
+        "ev": "evd-industrial-revolution-001",
+        "source": "ch08",
+        "page": 2,
+        "block": 3,
+        "quote": "在新能源、可工业化应用的发明以及工厂生产系统的共同作用下，工业革命发源于英国，从1760年延续至大约1830年。",
+        "zh": "本章将英国工业革命的时段界定为1760年至约1830年，强调能源、发明和工厂制度共同起作用。",
+        "en": "The chapter dates the British Industrial Revolution from 1760 to about 1830 and emphasizes energy, inventions and the factory system.",
+        "signature": "a04bdcd9e8212c80d80bdb5bbf894307882719faae354d6e691bb22bbad60dbf"
+      }
+    ],
+    "topics": [
+      "industrial"
+    ],
+    "path": "units/events/industrial-revolution.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "jenny",
+    "title": "珍妮纺纱机",
+    "en": "Spinning jenny",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-ba63fda920cfc98a",
+        "ev": "evd-jenny-001",
+        "source": "ch08",
+        "page": 2,
+        "block": 7,
+        "quote": "詹姆斯·哈格里夫斯（James Hargreave, 1720—1778年）1764年发明的珍妮纺纱机",
+        "zh": "书中将珍妮纺纱机的发明定在1764年。",
+        "en": "The book dates the invention of the spinning jenny to 1764.",
+        "signature": "ba63fda920cfc98a3269e3622c9048c6c476d86980938e8c815dbbb1484093db"
+      }
+    ],
+    "topics": [
+      "industrial"
+    ],
+    "path": "units/works/jenny.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "hargreaves",
+    "title": "詹姆斯·哈格里夫斯",
+    "en": "James Hargreaves",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-3a93b9ad8836c702",
+        "ev": "evd-hargreaves-001",
+        "source": "ch08",
+        "page": 2,
+        "block": 7,
+        "quote": "詹姆斯·哈格里夫斯（James Hargreave, 1720—1778年）1764年发明的珍妮纺纱机",
+        "zh": "本章记载其生卒年为1720至1778年。",
+        "en": "The chapter gives his dates as 1720–1778.",
+        "signature": "3a93b9ad8836c70282ca0fdb0e310641989523362983da8986f296c91996833e"
+      }
+    ],
+    "topics": [
+      "industrial"
+    ],
+    "path": "units/persons/hargreaves.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "wealth",
+    "title": "国富论",
+    "en": "The Wealth of Nations",
+    "type": "publication",
+    "claims": [
+      {
+        "id": "claim-eca96b6706c0ff3b",
+        "ev": "evd-wealth-001",
+        "source": "ch08",
+        "page": 3,
+        "block": 15,
+        "quote": "1776年，亚当·斯密（Adam Smith）在其开创性的政治经济学著作《国富论》（The Wealth of Nations）中称赞自由市场是资本主义这一新经济体系的核心。",
+        "zh": "本章援引这部1776年的政治经济学著作对自由市场的论述。",
+        "en": "The chapter cites this 1776 work of political economy for its account of the free market.",
+        "signature": "eca96b6706c0ff3b5b8533a50d21c8b3db02e14cf80b5b672a7d4ce1a6f83c42"
+      }
+    ],
+    "topics": [
+      "industrial"
+    ],
+    "path": "units/publications/wealth.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "smith",
+    "title": "亚当·斯密",
+    "en": "Adam Smith",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-314f44bac3431e3a",
+        "ev": "evd-smith-001",
+        "source": "ch08",
+        "page": 3,
+        "block": 15,
+        "quote": "亚当·斯密（Adam Smith）在其开创性的政治经济学著作《国富论》（The Wealth of Nations）中称赞自由市场是资本主义这一新经济体系的核心。",
+        "zh": "斯密在其政治经济学论述中强调了自由市场的作用。",
+        "en": "Smith emphasized the role of the free market in his political economy.",
+        "signature": "314f44bac3431e3ac7a4ecee3e025d9fa927f890043fe42c88d911105c21fc65"
+      }
+    ],
+    "topics": [
+      "industrial"
+    ],
+    "path": "units/persons/smith.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "great-exhibition",
+    "title": "万国工业博览会",
+    "en": "Great Exhibition",
+    "type": "event",
+    "claims": [
+      {
+        "id": "claim-15316a7a217c53e3",
+        "ev": "evd-great-exhibition-001",
+        "source": "ch09",
+        "page": 2,
+        "block": 4,
+        "quote": "1851年5月，万国工业博览会（The Great Exhibition of the Works of Industry of All Nations）在位于伦敦的水晶宫开幕",
+        "zh": "博览会于1851年5月在伦敦水晶宫开幕。",
+        "en": "The exhibition opened at the Crystal Palace in London in May 1851.",
+        "signature": "15316a7a217c53e36dcfedd72e54198e4e7e8217dfce0b01cd30bd2e595dc98e"
+      }
+    ],
+    "topics": [
+      "exhibitions"
+    ],
+    "path": "units/events/great-exhibition.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "crystal",
+    "title": "水晶宫",
+    "en": "Crystal Palace",
+    "type": "building",
+    "claims": [
+      {
+        "id": "claim-33468447fc8842e0",
+        "ev": "evd-crystal-001",
+        "source": "ch09",
+        "page": 2,
+        "block": 4,
+        "quote": "在位于伦敦的水晶宫开幕，这是一座设计前卫、采用玻璃和钢铁材质建成的建筑",
+        "zh": "水晶宫以玻璃和钢铁建造。",
+        "en": "Glass and iron were used in the construction of the Crystal Palace.",
+        "signature": "33468447fc8842e08c34d8df01ab65efe19525ce664b97df610e8cb5dcb8190a"
+      }
+    ],
+    "topics": [
+      "exhibitions",
+      "space"
+    ],
+    "path": "units/buildings/crystal.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "london",
+    "title": "伦敦",
+    "en": "London",
+    "type": "place",
+    "claims": [
+      {
+        "id": "claim-8da596c1b6fb7b69",
+        "ev": "evd-london-001",
+        "source": "ch09",
+        "page": 2,
+        "block": 4,
+        "quote": "1851年5月，万国工业博览会（The Great Exhibition of the Works of Industry of All Nations）在位于伦敦的水晶宫开幕",
+        "zh": "伦敦是1851年万国工业博览会的举办城市。",
+        "en": "London was the host city of the Great Exhibition of 1851.",
+        "signature": "8da596c1b6fb7b69d83cf06e2c4e4b407f5f38ffebfc944b15b8a5e1a7378404"
+      }
+    ],
+    "topics": [
+      "exhibitions",
+      "space"
+    ],
+    "path": "units/places/london.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "paxton",
+    "title": "约瑟夫·帕克斯顿",
+    "en": "Joseph Paxton",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-db27ec5550fd126e",
+        "ev": "evd-paxton-001",
+        "source": "ch09",
+        "page": 2,
+        "block": 6,
+        "quote": "约瑟夫·帕克斯顿（Joseph Paxton）所设计的这座怪异工业建筑",
+        "zh": "帕克斯顿在本章以工业建筑设计者的身份出现。",
+        "en": "Paxton appears here as a designer of industrial architecture.",
+        "signature": "db27ec5550fd126eee8b5ae67659008b7861ba555f02bb8797c379690d33e8e9"
+      }
+    ],
+    "topics": [
+      "exhibitions",
+      "space"
+    ],
+    "path": "units/persons/paxton.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "cole",
+    "title": "亨利·科尔",
+    "en": "Henry Cole",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-1dc3eca3eb9f94e6",
+        "ev": "evd-cole-001",
+        "source": "ch09",
+        "page": 3,
+        "block": 20,
+        "quote": "英国公务员亨利·科尔（1808—1882年）曾就职于档案局，并在此开始他的行政生涯",
+        "zh": "英国公务员科尔在档案局开始其行政生涯。",
+        "en": "Cole began his British civil service career at the records office.",
+        "signature": "1dc3eca3eb9f94e6059255b5f47450ee7f3bfdfe1093da711651966fa7005cd6"
+      },
+      {
+        "id": "claim-0ca1e739971ad72c",
+        "ev": "evd-cole-002",
+        "source": "ch16",
+        "page": 2,
+        "block": 10,
+        "quote": "亨利·科尔（Henry Cole）计划把英属殖民地展示成英国自然资源的巨型贮藏库。",
+        "zh": "在1851年博览会的策划中，科尔想用殖民地展区展示帝国的资源。",
+        "en": "In planning the 1851 exhibition, Cole sought to portray the colonies as imperial sources of raw materials.",
+        "signature": "0ca1e739971ad72cc4dfe65899163c49b933e7c0a9a54f9bdf1d4cdd5fd4769e"
+      }
+    ],
+    "topics": [
+      "exhibitions",
+      "education",
+      "industry-empire"
+    ],
+    "path": "units/persons/cole.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "morris",
+    "title": "威廉·莫里斯",
+    "en": "William Morris",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-09dd6a055c1db89e",
+        "ev": "evd-morris-001",
+        "source": "ch10",
+        "page": 4,
+        "block": 29,
+        "quote": "莫里斯自19世纪60年代开始寻找相对于批量化生产的另一种工厂生产制度。",
+        "zh": "莫里斯从19世纪60年代起探索批量生产以外的工厂组织方式。",
+        "en": "From the 1860s Morris explored alternatives to mass production in the organization of workshops.",
+        "signature": "09dd6a055c1db89eecbc1fac24b11cb5b51947276977bbf785b3d20f3a5b6e82"
+      }
+    ],
+    "topics": [
+      "industrial"
+    ],
+    "path": "units/persons/morris.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "arts-crafts",
+    "title": "艺术与手工艺运动",
+    "en": "Arts and Crafts movement",
+    "type": "culture",
+    "claims": [
+      {
+        "id": "claim-ac97d8e1f8084d0c",
+        "ev": "evd-arts-crafts-001",
+        "source": "ch10",
+        "page": 4,
+        "block": 29,
+        "quote": "实际上，当时的设计师们既没有一种共同的美学，也没有对技艺而不是机器持有共同的偏好。",
+        "zh": "作者指出，参与这一运动的设计师对机器和手工艺的取舍有分歧。",
+        "en": "The author emphasizes that participants differed in their attitudes to machinery and handcraft.",
+        "signature": "ac97d8e1f8084d0c0f311d4a10ab90327d3a473527253517da51d47e02eb94e3"
+      }
+    ],
+    "topics": [
+      "industrial"
+    ],
+    "path": "units/cultures/arts-crafts.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "red-house",
+    "title": "红屋",
+    "en": "Red House",
+    "type": "building",
+    "claims": [
+      {
+        "id": "claim-f1087814dac80f3e",
+        "ev": "evd-red-house-001",
+        "source": "ch10",
+        "page": 5,
+        "block": 41,
+        "quote": "图 10.01：菲利普·韦伯，红屋，贝克斯利希斯，1859 年。",
+        "zh": "图注把贝克斯利希斯的红屋定在1859年。",
+        "en": "The caption dates Red House in Bexleyheath to 1859.",
+        "signature": "f1087814dac80f3e43411b2b7f3aabefea81bf68bab8351c9da41528365c5a28"
+      }
+    ],
+    "topics": [
+      "space"
+    ],
+    "path": "units/buildings/red-house.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "sussex",
+    "title": "萨塞克斯椅",
+    "en": "Sussex chair",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-cff06adb8ab691f6",
+        "ev": "evd-sussex-001",
+        "source": "ch10",
+        "page": 9,
+        "block": 77,
+        "quote": "图 10.04：莫里斯公司，萨塞克斯椅，目录页，19 世纪。",
+        "zh": "莫里斯公司的19世纪目录用图像展示了萨塞克斯椅。",
+        "en": "A nineteenth-century Morris & Co. catalogue illustrates the Sussex chair.",
+        "signature": "cff06adb8ab691f679230492510d3c521e663985642f57e1d86154e9520ccd57"
+      }
+    ],
+    "topics": [
+      "chairs"
+    ],
+    "path": "units/works/sussex.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "quixote",
+    "title": "堂·吉诃德石版海报",
+    "en": "Don Quixote lithographic poster",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-ec9de5c8898450a2",
+        "ev": "evd-quixote-001",
+        "source": "ch11",
+        "page": 7,
+        "block": 54,
+        "quote": "图 11.03: 托尼·约翰诺，《堂·吉诃德》，石版海报，1836 年。",
+        "zh": "这幅海报采用石版印刷，图注记为1836年。",
+        "en": "The caption dates this lithographic poster to 1836.",
+        "signature": "ec9de5c8898450a2ac73df25a62f0848cd02ff007dc0042d6af77ed01d258aa1"
+      }
+    ],
+    "topics": [
+      "print"
+    ],
+    "path": "units/works/quixote.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "thonet-catalogue",
+    "title": "索纳特曲木家具目录",
+    "en": "Thonet bentwood furniture catalogue",
+    "type": "publication",
+    "claims": [
+      {
+        "id": "claim-625c39d50f7740c6",
+        "ev": "evd-thonet-catalogue-001",
+        "source": "ch11",
+        "page": 15,
+        "block": 130,
+        "quote": "图11.07：曲木家具，索纳特产品目录，19世纪。",
+        "zh": "图例展示了19世纪目录中的曲木家具。",
+        "en": "The illustrated nineteenth-century catalogue shows bentwood furniture.",
+        "signature": "625c39d50f7740c6d27d8ae78fa404adce1a8111b466427dc396ba31dccaf865"
+      }
+    ],
+    "topics": [
+      "chairs"
+    ],
+    "path": "units/publications/thonet-catalogue.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "coolgardie",
+    "title": "库尔加迪保冷食柜",
+    "en": "Coolgardie safe",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-d194caf44a523ccd",
+        "ev": "evd-coolgardie-001",
+        "source": "ch14",
+        "page": 14,
+        "block": 116,
+        "quote": "西部气候干旱，水可以从那种材料上迅速蒸发，这样就会冷却穿过食柜的空气。",
+        "zh": "食柜利用干燥气候中的水分蒸发，使流经柜内的空气降温。",
+        "en": "Evaporation in a dry climate cooled air passing through the safe.",
+        "signature": "d194caf44a523ccd452f3f9e4f2524a48082526037d2538c8fd747cd4675fbaa"
+      }
+    ],
+    "topics": [
+      "local"
+    ],
+    "path": "units/works/coolgardie.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "picturesque-canada",
+    "title": "风景如画的加拿大",
+    "en": "Picturesque Canada",
+    "type": "publication",
+    "claims": [
+      {
+        "id": "claim-ca4772ce98312983",
+        "ev": "evd-picturesque-canada-001",
+        "source": "ch14",
+        "page": 8,
+        "block": 63,
+        "quote": "图 14.05: 《风景如画的加拿大》，封面，1882 年左右。",
+        "zh": "图例收录了约1882年的封面。",
+        "en": "The book reproduces a cover dated to about 1882.",
+        "signature": "ca4772ce983129830ae357bd339518e396b6246e6f1e55c6b39cb6598f0cf1b2"
+      }
+    ],
+    "topics": [
+      "print"
+    ],
+    "path": "units/publications/picturesque-canada.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "obraje",
+    "title": "奥夫拉赫",
+    "en": "Obraje",
+    "type": "term",
+    "claims": [
+      {
+        "id": "claim-167ffeaa3604786a",
+        "ev": "evd-obraje-001",
+        "source": "ch15",
+        "page": 3,
+        "block": 16,
+        "quote": "最典型的殖民地工业企业是奥夫拉赫（obraje），这种工厂可以雇佣几百名工人。",
+        "zh": "书中以此词指殖民地工厂，一家可雇用数百名工人。",
+        "en": "The chapter uses the term for a colonial workshop that could employ hundreds of workers.",
+        "signature": "167ffeaa3604786aae11af0db762b2b147a2f92836835bf077cf1d66f07e06bc"
+      }
+    ],
+    "topics": [
+      "industrial"
+    ],
+    "path": "units/terms/obraje.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "mexico-album",
+    "title": "墨西哥专辑",
+    "en": "Mexican Album",
+    "type": "publication",
+    "claims": [
+      {
+        "id": "claim-36403ccff2955e2b",
+        "ev": "evd-mexico-album-001",
+        "source": "ch15",
+        "page": 4,
+        "block": 25,
+        "quote": "图 15.01: 伊格纳西奥·甘布里多，《墨西哥专辑》，扉页，1849 年。",
+        "zh": "书中收录了这部出版物的1849年扉页。",
+        "en": "The chapter illustrates the publication’s 1849 title page.",
+        "signature": "36403ccff2955e2bb0bdf41eea75e49d0bba8644d8d3b0fb716b37571d97efac"
+      }
+    ],
+    "topics": [
+      "print"
+    ],
+    "path": "units/publications/mexico-album.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "shakuntala",
+    "title": "沙坤塔拉的诞生",
+    "en": "Birth of Shakuntala",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-b9cd6f5dc7a11f0b",
+        "ev": "evd-shakuntala-001",
+        "source": "ch16",
+        "page": 13,
+        "block": 116,
+        "quote": "图 16.07: 拉亚·拉维·瓦尔玛，《沙坤塔拉的诞生》，绘画，约 1900 年。",
+        "zh": "书中图注将这幅绘画定在约1900年。",
+        "en": "The caption dates the painting to about 1900.",
+        "signature": "b9cd6f5dc7a11f0b6c32f8876c187267f7bba2382627d31344dc053b7ea3cdea"
+      }
+    ],
+    "topics": [
+      "painting"
+    ],
+    "path": "units/works/shakuntala.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "silver-ghost",
+    "title": "劳斯莱斯银魂",
+    "en": "Rolls-Royce Silver Ghost",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-b43532a7a6c74ab4",
+        "ev": "evd-silver-ghost-001",
+        "source": "ch17",
+        "page": 6,
+        "block": 49,
+        "quote": "图 17.04：劳斯莱斯，银魂，1907 年。",
+        "zh": "本章图注将银魂列为1907年的车型。",
+        "en": "The caption identifies the Silver Ghost as a 1907 model.",
+        "signature": "b43532a7a6c74ab4220048aadc6412be0d00b5a6111b706f1928cdcdccc5be28"
+      }
+    ],
+    "topics": [
+      "transport"
+    ],
+    "path": "units/works/silver-ghost.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "flyer",
+    "title": "莱特动力飞机",
+    "en": "Wright Flyer",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-01ae722907e27904",
+        "ev": "evd-flyer-001",
+        "source": "ch17",
+        "page": 10,
+        "block": 83,
+        "quote": "图 17.07：威尔伯和奥维尔·莱特，第一架动力飞机，1903 年。",
+        "zh": "图注将这架动力飞机定在1903年。",
+        "en": "The caption dates the powered aeroplane to 1903.",
+        "signature": "01ae722907e27904d2768bbd614cdf788b8cf3bc04b19b2107362e17575105e5"
+      }
+    ],
+    "topics": [
+      "transport"
+    ],
+    "path": "units/works/flyer.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "manoli",
+    "title": "玛诺利香烟海报",
+    "en": "Manoli cigarette poster",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-cad44aed8dda9b0e",
+        "ev": "evd-manoli-001",
+        "source": "ch17",
+        "page": 19,
+        "block": 169,
+        "quote": "图 17.12：卢西恩·伯恩哈德，玛诺利香烟，海报，1911 年。",
+        "zh": "这张香烟海报的图注年代为1911年。",
+        "en": "The caption dates the cigarette poster to 1911.",
+        "signature": "cad44aed8dda9b0e0760eb2dd3014882013736cef3d8b535935bfe98203c7742"
+      }
+    ],
+    "topics": [
+      "posters"
+    ],
+    "path": "units/works/manoli.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "abundance",
+    "title": "Abundance 座椅",
+    "en": "Abundance chair",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-31202a3bc90d8f39",
+        "ev": "evd-abundance-001",
+        "source": "ch17",
+        "page": 31,
+        "block": 280,
+        "quote": "图 17.18: 本杰明·弗莱彻设计，德律阿得斯公司的产“Abundance”款座椅，1907年。",
+        "zh": "图中座椅标为1907年，由德律阿得斯公司生产。",
+        "en": "The illustrated chair is dated to 1907 and identified as a Dryad product.",
+        "signature": "31202a3bc90d8f391f85fc0fa226bf6a24c76cb713c1bb0bdff473c2f9e8acea"
+      }
+    ],
+    "topics": [
+      "chairs"
+    ],
+    "path": "units/works/abundance.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "cubism",
+    "title": "立体主义",
+    "en": "Cubism",
+    "type": "culture",
+    "claims": [
+      {
+        "id": "claim-b3cac8cdea101122",
+        "ev": "evd-cubism-001",
+        "source": "ch18",
+        "page": 6,
+        "block": 41,
+        "quote": "立体主义是一场兴起于法国的运动，虽然不是所有参与运动的艺术家都来自法国。",
+        "zh": "立体主义兴起于法国，参与者来自多个国家。",
+        "en": "Cubism emerged in France and included artists from several countries.",
+        "signature": "b3cac8cdea1011226377abf70b426e453f8391db3868dc3face6cdc60ef74c2d"
+      }
+    ],
+    "topics": [
+      "avant"
+    ],
+    "path": "units/cultures/cubism.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "collage",
+    "title": "拼贴画",
+    "en": "Collage",
+    "type": "term",
+    "claims": [
+      {
+        "id": "claim-d0d2f359af357500",
+        "ev": "evd-collage-001",
+        "source": "ch18",
+        "page": 7,
+        "block": 48,
+        "quote": "这种把一块物体粘贴到油画布上的形式叫作“拼贴画”（collage）。",
+        "zh": "本章用“拼贴画”指把物体粘贴到画布上的创作形式。",
+        "en": "The chapter uses collage for a form of work made by attaching material objects to canvas.",
+        "signature": "d0d2f359af357500c2965cb4d4e92171aaeb2d30c45cb7c1e892c17655dee75e"
+      }
+    ],
+    "topics": [
+      "avant"
+    ],
+    "path": "units/terms/collage.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "still-life",
+    "title": "有藤椅的静物",
+    "en": "Still Life with Chair Caning",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-2beae28a373b844e",
+        "ev": "evd-still-life-001",
+        "source": "ch18",
+        "page": 7,
+        "block": 48,
+        "quote": "毕加索以他1912年的作品《有藤椅的静物》（Still Life With Chair Caning），进一步加强了立体主义画的物质性。",
+        "zh": "作者以这幅1912年的作品说明立体主义绘画对材料本身的关注。",
+        "en": "The author uses this 1912 work to illustrate materiality in Cubist painting.",
+        "signature": "2beae28a373b844eb75c29333be6cc856d5402cb23e8aba6a0b10141868826da"
+      }
+    ],
+    "topics": [
+      "avant"
+    ],
+    "path": "units/works/still-life.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "picasso",
+    "title": "巴勃罗·毕加索",
+    "en": "Pablo Picasso",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-6f69cf23b9197a6a",
+        "ev": "evd-picasso-001",
+        "source": "ch18",
+        "page": 7,
+        "block": 46,
+        "quote": "毕加索用多切面的方法描绘女性的身体，并把她们置于棱角分明的背景中。",
+        "zh": "本章分析了毕加索借助多切面表现人体的画法。",
+        "en": "The chapter examines Picasso’s use of multiple facets to depict the human figure.",
+        "signature": "6f69cf23b9197a6ab3dee1bc9fb85fdd44d808c2d1edffc731abd580861ef843"
+      }
+    ],
+    "topics": [
+      "avant",
+      "painting"
+    ],
+    "path": "units/persons/picasso.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "suze",
+    "title": "苏士酒的酒瓶",
+    "en": "Bottle of Suze",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-e1c4ba4dc4ea6855",
+        "ev": "evd-suze-001",
+        "source": "ch18",
+        "page": 9,
+        "block": 66,
+        "quote": "图 18.05：巴布罗·毕加索，《苏士酒的酒瓶》，1912 年。",
+        "zh": "图注将这件作品定在1912年。",
+        "en": "The caption dates this work to 1912.",
+        "signature": "e1c4ba4dc4ea6855ac41474082a8be6a3dd607a2c3a843b2b8089aa0e99c5595"
+      }
+    ],
+    "topics": [
+      "avant"
+    ],
+    "path": "units/works/suze.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "cubist-painters",
+    "title": "立体主义画家",
+    "en": "The Cubist Painters",
+    "type": "publication",
+    "claims": [
+      {
+        "id": "claim-89f5721f8de66abc",
+        "ev": "evd-cubist-painters-001",
+        "source": "ch18",
+        "page": 6,
+        "block": 41,
+        "quote": "他1913年出版的论文集《立体主义画家》（Les Peintres cubistes）（The Cubist Painters）",
+        "zh": "这部1913年出版的论文集讨论立体主义。",
+        "en": "This essay collection on Cubism appeared in 1913.",
+        "signature": "89f5721f8de66abc49d2e5f066d5437f0c8421acbe4cfcfda28b13efe15dc647"
+      }
+    ],
+    "topics": [
+      "avant"
+    ],
+    "path": "units/publications/cubist-painters.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "apollinaire",
+    "title": "纪尧姆·阿波利奈尔",
+    "en": "Guillaume Apollinaire",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-4e06b741bc501da0",
+        "ev": "evd-apollinaire-001",
+        "source": "ch18",
+        "page": 6,
+        "block": 41,
+        "quote": "正如诗人纪尧姆·阿波利奈尔（Guillaume Apollinaire），一个立体主义的领军支持者",
+        "zh": "这位诗人是立体主义的倡导者。",
+        "en": "The poet was a leading advocate of Cubism.",
+        "signature": "4e06b741bc501da01056487197e376d164179782a0b584cd94bdf14e5bc776a9"
+      }
+    ],
+    "topics": [
+      "avant",
+      "printed-covers"
+    ],
+    "path": "units/persons/apollinaire.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "prc",
+    "title": "英国议会招募委员会",
+    "en": "Parliamentary Recruiting Committee",
+    "type": "institution",
+    "claims": [
+      {
+        "id": "claim-f28ff7443a9183f4",
+        "ev": "evd-prc-001",
+        "source": "ch19",
+        "page": 7,
+        "block": 54,
+        "quote": "招募委员会（Parliamentary Recruiting Committee）为达到此目的，通过许多征兵海报进行宣传。",
+        "zh": "该委员会通过海报开展征兵宣传。",
+        "en": "The committee used posters in recruitment publicity.",
+        "signature": "f28ff7443a9183f4329d2b6b74c6018a010d85f87919853c242d654aba525fa3"
+      }
+    ],
+    "topics": [
+      "posters"
+    ],
+    "path": "units/institutions/prc.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "flagg",
+    "title": "詹姆斯·蒙哥马利·弗拉格",
+    "en": "James Montgomery Flagg",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-7dcbe6e723a6b77d",
+        "ev": "evd-flagg-001",
+        "source": "ch19",
+        "page": 8,
+        "block": 61,
+        "quote": "弗拉格的海报显示了这个厉害的人物将手指指向观者，召唤他去参军。",
+        "zh": "本章分析了弗拉格用指向观者的人物形象构成海报的做法。",
+        "en": "The chapter examines Flagg’s use of a figure pointing directly at the viewer in a poster.",
+        "signature": "7dcbe6e723a6b77de98d47ac13646230d14ebfa0d4ce4b94960b89f8f1692bfa"
+      }
+    ],
+    "topics": [
+      "posters"
+    ],
+    "path": "units/persons/flagg.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "red-wedge",
+    "title": "红色的楔子打击白色",
+    "en": "Beat the Whites with the Red Wedge",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-d4c62c7c1b3da346",
+        "ev": "evd-red-wedge-001",
+        "source": "ch20",
+        "page": 9,
+        "block": 67,
+        "quote": "图 20.06：埃尔·利西茨基，《红色的楔子打击白色》，海报，1920 年。",
+        "zh": "书中将这幅海报定在1920年。",
+        "en": "The book dates this poster to 1920.",
+        "signature": "d4c62c7c1b3da346f226f92d4e8f24b11586e80ddb83cc75b41eab11cae5d19e"
+      }
+    ],
+    "topics": [
+      "posters"
+    ],
+    "path": "units/works/red-wedge.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "volunteer",
+    "title": "你参加志愿军了吗？",
+    "en": "Have You Volunteered?",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-b3f4fc76fd72d7ca",
+        "ev": "evd-volunteer-001",
+        "source": "ch20",
+        "page": 5,
+        "block": 31,
+        "quote": "图 20.03：德米特里·莫尔，《你参加志愿军了吗？》，海报，1920 年。",
+        "zh": "这张1920年的海报以提问作标题。",
+        "en": "The 1920 poster takes a question as its title.",
+        "signature": "b3f4fc76fd72d7ca11fb4c5df0daf72b114959ae7a05bd81c6d63b709930b954"
+      }
+    ],
+    "topics": [
+      "posters"
+    ],
+    "path": "units/works/volunteer.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "constructivists",
+    "title": "构成主义第一小组",
+    "en": "First Working Group of Constructivists",
+    "type": "institution",
+    "claims": [
+      {
+        "id": "claim-c3bf0a45c465c0e4",
+        "ev": "evd-constructivists-001",
+        "source": "ch20",
+        "page": 10,
+        "block": 79,
+        "quote": "1921年3月，艺术文化学院内组建了构成主义第一小组。",
+        "zh": "小组于1921年3月在艺术文化学院内组成。",
+        "en": "The group formed at the Institute of Artistic Culture in March 1921.",
+        "signature": "c3bf0a45c465c0e4b7102af57767af92998c561323b0d67141d468c2fe84da85"
+      }
+    ],
+    "topics": [
+      "avant"
+    ],
+    "path": "units/institutions/constructivists.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "rodchenko",
+    "title": "亚历山大·罗德琴科",
+    "en": "Alexander Rodchenko",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-5f9839360644efe5",
+        "ev": "evd-rodchenko-001",
+        "source": "ch20",
+        "page": 10,
+        "block": 75,
+        "quote": "后来成为构成主义运动中心人物的亚历山大·罗德琴科（Alexander Rodchenko, 1891—1956）",
+        "zh": "书中将罗德琴科列为构成主义运动的核心人物。",
+        "en": "The book identifies Rodchenko as a central figure in Constructivism.",
+        "signature": "5f9839360644efe5a7c16ae4a484fc9be8da1060c873301aa2150e871acd8457"
+      }
+    ],
+    "topics": [
+      "avant",
+      "printed-covers"
+    ],
+    "path": "units/persons/rodchenko.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "bauhaus",
+    "title": "包豪斯",
+    "en": "Bauhaus",
+    "type": "institution",
+    "claims": [
+      {
+        "id": "claim-2d8fb6d531ee481e",
+        "ev": "evd-bauhaus-001",
+        "source": "ch21",
+        "page": 3,
+        "block": 18,
+        "quote": "他在1919年4月成为包豪斯的校长",
+        "zh": "本章通过1919年4月的校长任职记录叙述包豪斯早期校史。",
+        "en": "The chapter documents the school’s early history through the directorship in April 1919.",
+        "signature": "2d8fb6d531ee481e51d74ecbc382e8ea938c098b857cdfc5b6d7eb2eba978277"
+      }
+    ],
+    "topics": [
+      "education"
+    ],
+    "path": "units/institutions/bauhaus.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "gropius",
+    "title": "沃尔特·格罗皮乌斯",
+    "en": "Walter Gropius",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-8c43a3085e3914bb",
+        "ev": "evd-gropius-001",
+        "source": "ch21",
+        "page": 3,
+        "block": 18,
+        "quote": "沃尔特·格罗皮乌斯（Walter Gropius, 1883—1969）",
+        "zh": "本章记载格罗皮乌斯生于1883年，卒于1969年。",
+        "en": "The chapter gives Gropius’s dates as 1883–1969.",
+        "signature": "8c43a3085e3914bb93120837c6c5bcf2bae21cca3d499500bc0253ba6cfabaaf"
+      }
+    ],
+    "topics": [
+      "education"
+    ],
+    "path": "units/persons/gropius.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "taut",
+    "title": "布鲁诺·陶特",
+    "en": "Bruno Taut",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-fd2f523fd3e583d7",
+        "ev": "evd-taut-001",
+        "source": "ch21",
+        "page": 4,
+        "block": 21,
+        "quote": "建筑师布朗诺·陶特（Bruno Taut, 1880—1938）",
+        "zh": "陶特是建筑师，本章记载其生卒年为1880至1938年。",
+        "en": "The chapter identifies Taut as an architect who lived from 1880 to 1938.",
+        "signature": "fd2f523fd3e583d7158191859ff68dd3107f141084a0bb505f5508566b442a12"
+      }
+    ],
+    "topics": [
+      "education"
+    ],
+    "path": "units/persons/taut.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "werkbund",
+    "title": "德意志制造联盟",
+    "en": "Deutscher Werkbund",
+    "type": "institution",
+    "claims": [
+      {
+        "id": "claim-164783b6ea771fbd",
+        "ev": "evd-werkbund-001",
+        "source": "ch21",
+        "page": 3,
+        "block": 15,
+        "quote": "制造联盟在战后重建时，其中的一部分成员也开始倾向于手工生产方式。",
+        "zh": "战后重建期间，联盟内部有成员转向推崇手工生产。",
+        "en": "Some members of the association favoured hand production during its postwar reconstruction.",
+        "signature": "164783b6ea771fbd18a777c75011605e07457a603a76de7ea2028dac8b23087a"
+      }
+    ],
+    "topics": [
+      "industrial",
+      "education"
+    ],
+    "path": "units/institutions/werkbund.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "chaise",
+    "title": "1928年躺椅",
+    "en": "Reclining chaise longue, 1928",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-9a04e2595a5e158b",
+        "ev": "evd-chaise-001",
+        "source": "ch22",
+        "page": 13,
+        "block": 105,
+        "quote": "图22.09：夏洛特·贝里安、勒·柯布西耶、皮埃尔·纳雷，躺椅，1928年。",
+        "zh": "图注把这件躺椅定在1928年，并列出三人署名。",
+        "en": "The caption dates the chaise longue to 1928 and credits three designers.",
+        "signature": "9a04e2595a5e158bd0ca4c34c6b3151567ea2a1311ce47a1ae55571031b4eb97"
+      }
+    ],
+    "topics": [
+      "chairs"
+    ],
+    "path": "units/works/chaise.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "laughing-cow",
+    "title": "微笑的奶牛海报",
+    "en": "Laughing Cow poster",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-ef2ebf9dd2208a9c",
+        "ev": "evd-laughing-cow-001",
+        "source": "ch22",
+        "page": 28,
+        "block": 247,
+        "quote": "图22.19：本杰明·拉比耶，微笑的奶牛，带商标的海报，1921年。",
+        "zh": "这幅1921年的海报将商标纳入了画面。",
+        "en": "The 1921 poster incorporates a trademark.",
+        "signature": "ef2ebf9dd2208a9c33b4e3932cf7dbc64d3589671744d437d96caf8dbba587ce"
+      }
+    ],
+    "topics": [
+      "posters",
+      "graphic-identity"
+    ],
+    "path": "units/works/laughing-cow.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "east-coast",
+    "title": "东海岸铁路海报",
+    "en": "East Coast railway poster",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-904c0d789731cdf5",
+        "ev": "evd-east-coast-001",
+        "source": "ch23",
+        "page": 22,
+        "block": 189,
+        "quote": "图23.12：汤姆·珀维斯，伦敦与东北地区铁路公司的东海岸，海报，1928年。",
+        "zh": "本章收录了1928年为铁路公司设计的东海岸海报。",
+        "en": "The chapter illustrates a 1928 East Coast poster for a railway company.",
+        "signature": "904c0d789731cdf55415230051c2c3a88390e0db7ea9061181a97f6ec28c06d4"
+      }
+    ],
+    "topics": [
+      "transport",
+      "posters"
+    ],
+    "path": "units/works/east-coast.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "pick",
+    "title": "弗兰克·皮克",
+    "en": "Frank Pick",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-e1b291cab302d7db",
+        "ev": "evd-pick-001",
+        "source": "ch23",
+        "page": 2,
+        "block": 4,
+        "quote": "弗兰克·皮克（Frank Pick），他曾经是海报小组委员会（Poster Sub-Committee）的负责人。",
+        "zh": "皮克曾负责海报小组委员会。",
+        "en": "Pick headed the Poster Sub-Committee.",
+        "signature": "e1b291cab302d7dbb2a5575577e9de7f8d73beb0f2e006383e7ab0c33db46d7b"
+      }
+    ],
+    "topics": [
+      "posters"
+    ],
+    "path": "units/persons/pick.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "volvo",
+    "title": "沃尔沃 ÖV4",
+    "en": "Volvo ÖV4",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-c273b70d6c62e357",
+        "ev": "evd-volvo-001",
+        "source": "ch26",
+        "page": 5,
+        "block": 33,
+        "quote": "图 26.03：埃尔默·马斯·奥尔，沃尔沃 ÖV4，1927 年。",
+        "zh": "图中汽车标为1927年。",
+        "en": "The illustrated car is dated to 1927.",
+        "signature": "c273b70d6c62e35716e368a157426fcd5d25ae5a8de354767a9f33d0d390ba1a"
+      }
+    ],
+    "topics": [
+      "transport"
+    ],
+    "path": "units/works/volvo.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "aero",
+    "title": "与 Aero 航空一起飞",
+    "en": "Fly with Aero",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-b037e5268cfe137f",
+        "ev": "evd-aero-001",
+        "source": "ch26",
+        "page": 25,
+        "block": 231,
+        "quote": "图 26.17: 安德斯·贝克曼，《与 Aero 航空一起飞》，海报，1934 年。",
+        "zh": "这幅推介航空旅行的海报标为1934年。",
+        "en": "The air travel poster is dated to 1934.",
+        "signature": "b037e5268cfe137f0fdc31271e6645e9d8096e4fab7db34f23ef6a3f52aef273"
+      }
+    ],
+    "topics": [
+      "transport"
+    ],
+    "path": "units/works/aero.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "carlsberg",
+    "title": "嘉士伯啤酒标志",
+    "en": "Carlsberg beer logo",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-5d4e0035228ceb51",
+        "ev": "evd-carlsberg-001",
+        "source": "ch26",
+        "page": 26,
+        "block": 236,
+        "quote": "图 26.18：托瓦德·宾斯保尔，嘉士伯啤酒标志，1904 年。",
+        "zh": "图注将该啤酒标志的设计定在1904年。",
+        "en": "The caption dates the beer logo to 1904.",
+        "signature": "5d4e0035228ceb513523747929af4d27d101f004d3615922156a7fd7e8129d43"
+      }
+    ],
+    "topics": [
+      "graphic-identity"
+    ],
+    "path": "units/works/carlsberg.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "chile-letters",
+    "title": "智利土著绘画字母表",
+    "en": "Dibujos Indígenas de Chile alphabet",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-03e344e16d9d6736",
+        "ev": "evd-chile-letters-001",
+        "source": "ch30",
+        "page": 8,
+        "block": 68,
+        "quote": "图 30.01：亚伯·古铁雷斯（Abel Gutiérrez）。智利土著绘画（Dibujos Indigenas de Chile），字母表，1931年。",
+        "zh": "书中以1931年的一份字母表为智利图形设计举例。",
+        "en": "The book illustrates Chilean graphic design with an alphabet dated to 1931.",
+        "signature": "03e344e16d9d673697d920ceb020b233ac7c93dcb1929727c5aa3acf83a4f3bc"
+      }
+    ],
+    "topics": [
+      "graphic-identity"
+    ],
+    "path": "units/works/chile-letters.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "bkf",
+    "title": "BKF 椅",
+    "en": "BKF chair",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-1911bbdd8b5cc549",
+        "ev": "evd-bkf-001",
+        "source": "ch30",
+        "page": 20,
+        "block": 184,
+        "quote": "图 30.05: 南方集团，BKF 椅，1938.",
+        "zh": "图注记载这把椅子的设计年代为1938年。",
+        "en": "The caption dates the chair design to 1938.",
+        "signature": "1911bbdd8b5cc549152498276348e1e093945c5a78796349f61a4c85f62f2040"
+      }
+    ],
+    "topics": [
+      "chairs"
+    ],
+    "path": "units/works/bkf.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "fulani",
+    "title": "富拉尼葫芦器皿",
+    "en": "Fulani gourd vessel",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-ca2d14762b0457a4",
+        "ev": "evd-fulani-001",
+        "source": "ch33",
+        "page": 7,
+        "block": 58,
+        "quote": "图 33.01：富拉尼族妇女用于盛放奶制品的精美葫芦器皿，尼日利亚。",
+        "zh": "图注记录了尼日利亚富拉尼妇女用葫芦器皿盛放奶制品的用途。",
+        "en": "The caption documents the use of gourd vessels for dairy products by Fulani women in Nigeria.",
+        "signature": "ca2d14762b0457a4d1bf6c95b1f775f5340c1951a607e773ae19d61894ab6a82"
+      }
+    ],
+    "topics": [
+      "containers",
+      "local"
+    ],
+    "path": "units/works/fulani.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "colonial-rail",
+    "title": "殖民铁路的出口导向",
+    "en": "Export orientation of colonial railways",
+    "type": "concept",
+    "claims": [
+      {
+        "id": "claim-38db65bb337923f7",
+        "ev": "evd-colonial-rail-001",
+        "source": "ch33",
+        "page": 3,
+        "block": 16,
+        "quote": "在1870年至20世纪30年代期间，非洲铺设了数千英里的铁轨，其主要目的是确保任何偏远的地方或港口的原材料可以顺利运往欧洲。",
+        "zh": "作者从原料出口的目的解释殖民时期非洲铁路线的布局。",
+        "en": "The author interprets colonial railway routes in Africa in terms of the export of raw materials.",
+        "signature": "38db65bb337923f7d40db8cfd07ef1ea15cc1d498e4a929aabe0a83e4b87479d"
+      }
+    ],
+    "topics": [
+      "transport",
+      "industry-empire"
+    ],
+    "path": "units/concepts/colonial-rail.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "gandhi",
+    "title": "甘地",
+    "en": "Mahatma Gandhi",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-1cf7c84207196eea",
+        "ev": "evd-gandhi-001",
+        "source": "ch34",
+        "page": 2,
+        "block": 4,
+        "quote": "因甘地（Gandhi）提出以自给自足方式过简单生活的建议",
+        "zh": "本章记录了甘地倡导自给自足生活的主张。",
+        "en": "The chapter records Gandhi’s advocacy of a self-sufficient way of life.",
+        "signature": "1cf7c84207196eea91e04f9dd40a9020962684ab1d34b2a7bc1644b7116c8d1e"
+      }
+    ],
+    "topics": [
+      "local",
+      "industry-empire"
+    ],
+    "path": "units/persons/gandhi.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "swadeshi",
+    "title": "抵制英国货运动",
+    "en": "Swadeshi movement",
+    "type": "culture",
+    "claims": [
+      {
+        "id": "claim-b859d53ed13562fd",
+        "ev": "evd-swadeshi-001",
+        "source": "ch34",
+        "page": 2,
+        "block": 4,
+        "quote": "在孟加拉开展的“抵制英国货运动”（Swadeshi Movement）虽然短暂",
+        "zh": "本章以孟加拉为讨论该运动的地域背景。",
+        "en": "The chapter discusses the movement in its Bengali context.",
+        "signature": "b859d53ed13562fd6f708da1558b8963e9f3e11960914f8346a17222fd6bbfaf"
+      }
+    ],
+    "topics": [
+      "local",
+      "industry-empire"
+    ],
+    "path": "units/cultures/swadeshi.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "calendar",
+    "title": "月份牌",
+    "en": "Calendar poster",
+    "type": "term",
+    "claims": [
+      {
+        "id": "claim-0a5ffa68cab91474",
+        "ev": "evd-calendar-001",
+        "source": "ch34",
+        "page": 2,
+        "block": 6,
+        "quote": "中国内地创造的月份牌（Calendar posters）分布于香港的华人社区，并在东南亚地区有着广泛的广告影响力",
+        "zh": "中国内地的月份牌传播到香港华人社区，其广告影响及于东南亚。",
+        "en": "Calendar posters from mainland China circulated in Hong Kong’s Chinese communities and influenced advertising in Southeast Asia.",
+        "signature": "0a5ffa68cab91474c76c8fd58e83cc4a046deafad06331c31d25e894a3035b2e"
+      },
+      {
+        "id": "claim-c42e52bc6be2b8e9",
+        "ev": "evd-calendar-002",
+        "source": "ch35",
+        "page": 9,
+        "block": 82,
+        "quote": "月份牌所采用的西方绘制技法总是用以表现中国早期的视觉传统",
+        "zh": "作者把月份牌解读为用西方绘画技法表现中国视觉传统的一种媒介。",
+        "en": "The author interprets the calendar poster as a medium that used Western drawing techniques to express Chinese visual traditions.",
+        "signature": "c42e52bc6be2b8e92b4cb12ba2add2321853f748e3a59f518ba72b019909db58"
+      }
+    ],
+    "topics": [
+      "posters",
+      "graphic-identity",
+      "painting"
+    ],
+    "path": "units/terms/calendar.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "torch",
+    "title": "上海汇明电筒电池制造厂月份牌",
+    "en": "Calendar poster for a Shanghai battery manufacturer",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-17b38a150e55ec12",
+        "ev": "evd-torch-001",
+        "source": "ch35",
+        "page": 11,
+        "block": 110,
+        "quote": "图 35.07：郑曼陀，上海汇明电筒电池制造厂，月份牌，",
+        "zh": "该月份牌的广告对象为上海的电筒电池制造厂。",
+        "en": "This calendar poster advertises a Shanghai torch-battery manufacturer.",
+        "signature": "17b38a150e55ec126a873f0538532a275a9c07b3138b1b7523a48cc50af0bcc6"
+      }
+    ],
+    "topics": [
+      "posters",
+      "graphic-identity"
+    ],
+    "path": "units/works/torch.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "insurance",
+    "title": "天津益昌洋行保险月份牌",
+    "en": "Calendar poster for an insurance business",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-5d3833eb40edc835",
+        "ev": "evd-insurance-001",
+        "source": "ch35",
+        "page": 11,
+        "block": 104,
+        "quote": "图 35.06: 郑曼陀，“天津益昌洋行经理永保水火保险公司”月份牌，高建中收藏。",
+        "zh": "图注以天津益昌洋行经理永保水火保险公司的名称标识这张月份牌。",
+        "en": "The caption identifies the calendar poster by the name of the insurance business it publicizes.",
+        "signature": "5d3833eb40edc8353486726bd7e2739e927f529604c65fe2dfff6c311980e5ad"
+      }
+    ],
+    "topics": [
+      "posters",
+      "graphic-identity"
+    ],
+    "path": "units/works/insurance.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "moga",
+    "title": "现代女孩",
+    "en": "Moga",
+    "type": "term",
+    "claims": [
+      {
+        "id": "claim-661afe4f72e71fdd",
+        "ev": "evd-moga-001",
+        "source": "ch36",
+        "page": 2,
+        "block": 5,
+        "quote": "接受现代化精神的年轻人被称为现代男孩（mobo），他们的女朋友被称为现代女孩（moga）。",
+        "zh": "本章以 moga 说明日本现代城市文化中对年轻女性的称谓。",
+        "en": "The chapter presents moga as a term for young women in Japanese modern urban culture.",
+        "signature": "661afe4f72e71fdd6fb5e84ae71e22f67b9d25c16ceeef551b849cfcb2b74bd7"
+      }
+    ],
+    "topics": [
+      "industry-empire"
+    ],
+    "path": "units/terms/moga.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "zaibatsu",
+    "title": "财阀",
+    "en": "Zaibatsu",
+    "type": "term",
+    "claims": [
+      {
+        "id": "claim-afbc3c4b5dd79efe",
+        "ev": "evd-zaibatsu-001",
+        "source": "ch36",
+        "page": 2,
+        "block": 7,
+        "quote": "最初的“四大”财阀为三井、三菱、住友和安田",
+        "zh": "本章列举三井、三菱、住友和安田作为最早的四大财阀。",
+        "en": "The chapter names Mitsui, Mitsubishi, Sumitomo and Yasuda as the original four major zaibatsu.",
+        "signature": "afbc3c4b5dd79efea4756384f7e06089d4f19f7865c0a3856b5ec3209e354fd7"
+      }
+    ],
+    "topics": [
+      "industry-empire"
+    ],
+    "path": "units/terms/zaibatsu.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "akadama",
+    "title": "赤玉波特酒海报",
+    "en": "Akadama Port Wine poster",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-b6109c937632363b",
+        "ev": "evd-akadama-001",
+        "source": "ch36",
+        "page": 24,
+        "block": 209,
+        "quote": "图 36.06：艺术总监坂田俊雄（Kataoka Toshiro）和设计师井上茂（Inoue Mokuda），赤玉波特酒（Akadama Port），海报，1922 年。",
+        "zh": "图中葡萄酒海报的年代为1922年。",
+        "en": "The illustrated wine poster is dated to 1922.",
+        "signature": "b6109c937632363bc536623e5d792ff950853ab65fa8cd039472eaed1d0d5864"
+      }
+    ],
+    "topics": [
+      "posters",
+      "graphic-identity"
+    ],
+    "path": "units/works/akadama.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "cida",
+    "title": "中国工业设计协会",
+    "en": "China Industrial Design Association",
+    "type": "institution",
+    "claims": [
+      {
+        "id": "claim-79b6362f858fffca",
+        "ev": "evd-cida-001",
+        "source": "v1-主编序作者序",
+        "page": 1,
+        "block": 3,
+        "quote": "1987年成立“中国工业美术协会”（后改为“中国工业设计协会”）",
+        "zh": "序言记载该会于1987年以“中国工业美术协会”之名成立。",
+        "en": "The preface records the association’s founding under an earlier name in 1987.",
+        "signature": "79b6362f858fffca070c28c4217325b88addc7b8e9c5d291076e13fe35d79c07"
+      }
+    ],
+    "topics": [
+      "education"
+    ],
+    "path": "units/institutions/cida.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "design",
+    "title": "设计",
+    "en": "Design",
+    "type": "term",
+    "claims": [
+      {
+        "id": "claim-6693b4b929c0c0bb",
+        "ev": "evd-design-001",
+        "source": "v1-总论",
+        "page": 2,
+        "block": 8,
+        "quote": "《牛津英语词典》指出，设计是为执行进行的提前计划或安排。",
+        "zh": "总论引述词典，将设计解释为执行之前的计划或安排。",
+        "en": "The introduction cites a dictionary definition of design as planning or arranging before execution.",
+        "signature": "6693b4b929c0c0bb60f3ae255df18aa8b0e1990af952e99b8050c3bb2665d8f4"
+      }
+    ],
+    "topics": [
+      "writing-history"
+    ],
+    "path": "units/terms/design.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "state-history",
+    "title": "设计史状态",
+    "en": "The State of Design History",
+    "type": "publication",
+    "claims": [
+      {
+        "id": "claim-337ef42867057606",
+        "ev": "evd-state-history-001",
+        "source": "v1-个人附记",
+        "page": 2,
+        "block": 13,
+        "quote": "《设计史状态》（The State of Design History），这篇文章分两部分先后被登载于期刊最初发行的两期中",
+        "zh": "这篇文章分两部分刊载于《设计问题》最初两期。",
+        "en": "The article appeared in two parts in the first two issues of Design Issues.",
+        "signature": "337ef428670576064f61accb71d8971fd522245a3d3d4cab3ea7059ff0518e4b"
+      }
+    ],
+    "topics": [
+      "education",
+      "writing-history"
+    ],
+    "path": "units/publications/state-history.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "design-issues",
+    "title": "设计问题",
+    "en": "Design Issues",
+    "type": "publication",
+    "claims": [
+      {
+        "id": "claim-c645e8524dd03daf",
+        "ev": "evd-design-issues-001",
+        "source": "v1-个人附记",
+        "page": 2,
+        "block": 13,
+        "quote": "作为1982年《设计问题》的创始人之一和1984年此期刊出版发行后的一名编辑",
+        "zh": "作者在回忆中把1984年列为期刊开始发行的年份。",
+        "en": "The author’s recollection dates the journal’s first publication to 1984.",
+        "signature": "c645e8524dd03daffaf93e78743345029f71f8b7566eef5d52d2e2f07763bc42"
+      }
+    ],
+    "topics": [
+      "education",
+      "writing-history"
+    ],
+    "path": "units/publications/design-issues.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "wang",
+    "title": "王树良",
+    "en": "Wang Shuliang",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-9e0d2199e85fc5c5",
+        "ev": "evd-wang-001",
+        "source": "v1-译后记",
+        "page": 1,
+        "block": 2,
+        "quote": "本卷统稿兼主编王树良。",
+        "zh": "译后记记载王树良负责第一卷中文译本的统稿与主编工作。",
+        "en": "The translators’ postscript credits Wang with overall revision and editorship of the first Chinese volume.",
+        "signature": "9e0d2199e85fc5c5ba6c3a2846a8dccc5e45676d3c05456640cc767f285b2128"
+      }
+    ],
+    "topics": [
+      "writing-history"
+    ],
+    "path": "units/persons/wang.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "fourteen",
+    "title": "十四点和平原则",
+    "en": "Fourteen Points",
+    "type": "concept",
+    "claims": [
+      {
+        "id": "claim-40b61266bf68c3e6",
+        "ev": "evd-fourteen-001",
+        "source": "v2-导论",
+        "page": 1,
+        "block": 3,
+        "quote": "“十四点和平原则”倡导由一个国际机构来维护与实现集体安全",
+        "zh": "导论强调这一主张中通过国际机构维护集体安全的设想。",
+        "en": "The introduction emphasizes the proposal to secure collective security through an international institution.",
+        "signature": "40b61266bf68c3e682c334917a1c9cb7455adcc5a2a66eeeaf2c668515216f41"
+      }
+    ],
+    "topics": [
+      "industry-empire"
+    ],
+    "path": "units/concepts/fourteen.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "wilson",
+    "title": "伍德罗·威尔逊",
+    "en": "Woodrow Wilson",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-b52db4d5f0102e2c",
+        "ev": "evd-wilson-001",
+        "source": "v2-导论",
+        "page": 1,
+        "block": 3,
+        "quote": "美国总统伍德罗·威尔逊提出了重建欧洲的“十四点和平原则”",
+        "zh": "导论把威尔逊置于美国总统任内规划欧洲战后秩序的背景中。",
+        "en": "The introduction places Wilson in the context of presidential plans for Europe’s postwar order.",
+        "signature": "b52db4d5f0102e2c68c2a850070f8a17bbb5063d79586242fef1632e72f25480"
+      }
+    ],
+    "topics": [
+      "industry-empire"
+    ],
+    "path": "units/persons/wilson.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "zilbert",
+    "title": "阿尔伯特·斯佩尔和纳粹武装部队",
+    "en": "Albert Speer and the Nazi Ministry of Arms",
+    "type": "publication",
+    "claims": [
+      {
+        "id": "claim-d0867fe80959583a",
+        "ev": "evd-zilbert-001",
+        "source": "v2-参考文献",
+        "page": 1,
+        "block": 4,
+        "quote": "《阿尔伯特·斯佩尔和纳粹武装部队：德国战争经济中的经济制度和工业生产》是对德国如何组织武器生产的一个深入的说明。",
+        "zh": "文献综述用这部经济史研究说明德国战时生产的组织问题。",
+        "en": "The literature review uses this economic history to discuss the organization of German wartime production.",
+        "signature": "d0867fe80959583aa1e2118340b1712a7578a29ac465f0f5a004a6aa4b31fa83"
+      }
+    ],
+    "topics": [
+      "writing-history"
+    ],
+    "path": "units/publications/zilbert.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "uruk-bowl",
+    "title": "乌鲁克斜口碗",
+    "en": "Uruk bevel-rim bowl",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-e9dba7fad87b8d79",
+        "ev": "evd-uruk-bowl-001",
+        "source": "ch02",
+        "page": 3,
+        "block": 21,
+        "quote": "其用途至今仍然未知。一些学者推测它们是用来分发给大量人群以领取公共救济食物的。其他人则认为它们是用于在神庙中供奉神明或大祭司的。",
+        "zh": "原书并列了分发食物和用于神庙供奉两种解释，碗的确切用途仍未确定。",
+        "en": "The chapter presents food distribution and temple offerings as rival interpretations of the bowl’s uncertain use.",
+        "signature": "e9dba7fad87b8d79b59b4be09c6786e09885867a100fd63c127f01a1d17d6559"
+      }
+    ],
+    "topics": [
+      "containers"
+    ],
+    "path": "units/works/uruk-bowl.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "dream-pool",
+    "title": "梦溪笔谈",
+    "en": "Dream Pool Essays",
+    "type": "publication",
+    "claims": [
+      {
+        "id": "claim-a86a83d409313658",
+        "ev": "evd-dream-pool-001",
+        "source": "ch05",
+        "page": 7,
+        "block": 60,
+        "quote": "宋代的科学家和官员沈括（1031—1095年）在其1088年出版的《梦溪笔谈》手稿中记载了毕昇（990—1051年）在1045年左右发明的活字印刷术",
+        "zh": "本章以《梦溪笔谈》为毕昇活字印刷的文字记录。",
+        "en": "The chapter cites the Dream Pool Essays as a written account of Bi Sheng’s movable type.",
+        "signature": "a86a83d40931365835de581505c0e8ec1baae75e34a7b3acd88ab21c1885d31b"
+      }
+    ],
+    "topics": [
+      "print"
+    ],
+    "path": "units/publications/dream-pool.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "shen-kuo",
+    "title": "沈括",
+    "en": "Shen Kuo",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-57f5ca34d8d0eb53",
+        "ev": "evd-shen-kuo-001",
+        "source": "ch05",
+        "page": 7,
+        "block": 60,
+        "quote": "宋代的科学家和官员沈括（1031—1095年）",
+        "zh": "书中记载沈括是宋代科学家和官员，生卒年为1031至1095年。",
+        "en": "The text identifies Shen Kuo as a Song official and scientist who lived from 1031 to 1095.",
+        "signature": "57f5ca34d8d0eb53618b38b64dfcc08770b58da58841fc3dd21287990e6e33ab"
+      }
+    ],
+    "topics": [
+      "print"
+    ],
+    "path": "units/persons/shen-kuo.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "bi-sheng",
+    "title": "毕昇",
+    "en": "Bi Sheng",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-3fd4a402b42058d3",
+        "ev": "evd-bi-sheng-001",
+        "source": "ch05",
+        "page": 7,
+        "block": 60,
+        "quote": "毕昇（990—1051年）在1045年左右发明的活字印刷术",
+        "zh": "本章将约1045年的活字印刷发明归于毕昇。",
+        "en": "The chapter attributes the invention of movable-type printing around 1045 to Bi Sheng.",
+        "signature": "3fd4a402b42058d3a340b92787ec82712e29cff8038d649ff9124b502f66003f"
+      }
+    ],
+    "topics": [
+      "print"
+    ],
+    "path": "units/persons/bi-sheng.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "thonet",
+    "title": "迈克尔·索耐特",
+    "en": "Michael Thonet",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-8c4b76fa0e2fa5a0",
+        "ev": "evd-thonet-001",
+        "source": "ch11",
+        "page": 15,
+        "block": 126,
+        "quote": "1852年，他获得了关于弯曲木材方法的专利",
+        "zh": "书中记载索耐特于1852年取得弯曲木材方法的专利。",
+        "en": "The chapter records Thonet’s 1852 patent for a method of bending wood.",
+        "signature": "8c4b76fa0e2fa5a0b19b66ccae87873f4ebcc29d5a521d56ea3f9f5274bbaa98"
+      }
+    ],
+    "topics": [
+      "chairs"
+    ],
+    "path": "units/persons/thonet.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "chair14",
+    "title": "第14号椅",
+    "en": "Chair No. 14",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-31dd9e7c43cacd8a",
+        "ev": "evd-chair14-001",
+        "source": "ch11",
+        "page": 16,
+        "block": 136,
+        "quote": "它包含有6块弯曲木板，10个螺丝钉，以及两个垫圈，能够很容易生产并以便宜的价格销售。",
+        "zh": "作者用六块弯曲木件、十枚螺钉和两个垫圈说明这把椅子易于生产的原因。",
+        "en": "The author explains its ease of production in terms of six bentwood components, ten screws and two washers.",
+        "signature": "31dd9e7c43cacd8a5aa20af4577d065221c2d8b3c2c44950d5f4fb12350ab166"
+      }
+    ],
+    "topics": [
+      "chairs"
+    ],
+    "path": "units/works/chair14.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "thonet-firm",
+    "title": "索耐特兄弟公司",
+    "en": "Gebrüder Thonet",
+    "type": "institution",
+    "claims": [
+      {
+        "id": "claim-48b9047edbc14b84",
+        "ev": "evd-thonet-firm-001",
+        "source": "ch11",
+        "page": 16,
+        "block": 135,
+        "quote": "格布鲁德·索耐特公司最大的市场不是家庭而是咖啡馆和饭店",
+        "zh": "咖啡馆和饭店是该公司最重要的市场。",
+        "en": "Cafés and restaurants formed the company’s largest market.",
+        "signature": "48b9047edbc14b8452ef718c2efdb42dbf13bdcb8f1ec65e3d0954d4168cfb3a"
+      }
+    ],
+    "topics": [
+      "chairs"
+    ],
+    "path": "units/institutions/thonet-firm.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "ford",
+    "title": "亨利·福特",
+    "en": "Henry Ford",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-cc7ae95397a1c75e",
+        "ev": "evd-ford-001",
+        "source": "ch17",
+        "page": 8,
+        "block": 65,
+        "quote": "亨利·福特（Henry Ford, 1863—1947年），一个在1896年制作出了四轮机动车的自行车机械师",
+        "zh": "福特曾是自行车机械师，1896年制成四轮机动车。",
+        "en": "Ford worked as a bicycle mechanic and built a four-wheeled motor vehicle in 1896.",
+        "signature": "cc7ae95397a1c75e7da798efbbcdc918c074fb07a0fc84fc0bd76ef1932a9496"
+      }
+    ],
+    "topics": [
+      "industrial"
+    ],
+    "path": "units/persons/ford.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "assembly",
+    "title": "机械化流水线作业",
+    "en": "Mechanized assembly-line production",
+    "type": "procedure",
+    "claims": [
+      {
+        "id": "claim-61c201ac1d2f8540",
+        "ev": "evd-assembly-001",
+        "source": "ch17",
+        "page": 8,
+        "block": 65,
+        "quote": "一直保持独立并最终发展出机械化流水线作业模式，为汽车制造业做出了重大的贡献。",
+        "zh": "本章将机械化流水线视为福特对汽车制造作出的重要贡献。",
+        "en": "The chapter identifies mechanized assembly-line production as a major contribution Ford made to car manufacturing.",
+        "signature": "61c201ac1d2f85409805d6224aad0c97c3529dd7028990fa7bd32642c758596e"
+      }
+    ],
+    "topics": [
+      "industrial"
+    ],
+    "path": "units/procedures/assembly.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "model-t",
+    "title": "福特T型车",
+    "en": "Ford Model T",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-c1d75e92fb559398",
+        "ev": "evd-model-t-001",
+        "source": "ch17",
+        "page": 8,
+        "block": 66,
+        "quote": "1910年，福特在密歇根的高地公园开了一家新的工厂，在这里Model T型汽车",
+        "zh": "书中将T型车的生产与1910年开设的密歇根高地公园工厂联系起来。",
+        "en": "The chapter identifies the Highland Park plant opened in Michigan in 1910 as a Model T production site.",
+        "signature": "c1d75e92fb5593984f3e4695f665952cd1ef3e6137dbd29ec19b038b184cf0f4"
+      }
+    ],
+    "topics": [
+      "industrial",
+      "transport"
+    ],
+    "path": "units/works/model-t.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "scientific-management",
+    "title": "科学管理",
+    "en": "Scientific management",
+    "type": "concept",
+    "claims": [
+      {
+        "id": "claim-2cc2d3341b2c518b",
+        "ev": "evd-scientific-management-001",
+        "source": "ch17",
+        "page": 2,
+        "block": 9,
+        "quote": "调整人工劳动力的输出以提高机械化生产的效能，如弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）的“科学管理”",
+        "zh": "书中以科学管理为例，解释通过调配劳动提高机械化生产效率的主张。",
+        "en": "The book uses scientific management to illustrate attempts to raise mechanized productivity by organizing labour.",
+        "signature": "2cc2d3341b2c518b30c9bdbd1495593b35573b354ee9d16c26f7257d81708b67"
+      }
+    ],
+    "topics": [
+      "industrial"
+    ],
+    "path": "units/concepts/scientific-management.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "taylor",
+    "title": "弗雷德里克·温斯洛·泰勒",
+    "en": "Frederick Winslow Taylor",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-7c03d2e73b9c594b",
+        "ev": "evd-taylor-001",
+        "source": "ch17",
+        "page": 2,
+        "block": 9,
+        "quote": "弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）的“科学管理”",
+        "zh": "本章借泰勒的科学管理讨论美国制造业对效率的追求。",
+        "en": "The chapter discusses Taylor’s scientific management in the context of American manufacturing efficiency.",
+        "signature": "7c03d2e73b9c594bd29aada1af7ed297d8d5bd8808e1ef491ba17e82018a5fcc"
+      }
+    ],
+    "topics": [
+      "industrial"
+    ],
+    "path": "units/persons/taylor.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "klee",
+    "title": "保罗·克利",
+    "en": "Paul Klee",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-0c296d5224141384",
+        "ev": "evd-klee-001",
+        "source": "ch21",
+        "page": 11,
+        "block": 90,
+        "quote": "瑞士画家保罗·克利（Paul Klee, 1879—1940），他教授的基础设计课程是对伊顿基础课程的补充",
+        "zh": "这位瑞士画家的基础设计教学补充了伊顿的课程。",
+        "en": "The Swiss painter’s foundational design teaching supplemented Itten’s course.",
+        "signature": "0c296d52241413841e409c2672013da6df5e48d527641988faba3b3062c7b412"
+      }
+    ],
+    "topics": [
+      "education"
+    ],
+    "path": "units/persons/klee.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "kage",
+    "title": "威廉·科格",
+    "en": "Wilhelm Kåge",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-3fda6351c6ce8c83",
+        "ev": "evd-kage-001",
+        "source": "ch26",
+        "page": 3,
+        "block": 16,
+        "quote": "威廉·科格（Wilhelm Käge, 1889—1960），前海报设计师，1917年加入古斯塔夫斯贝里陶瓷厂",
+        "zh": "科格曾从事海报设计，1917年进入古斯塔夫斯贝里陶瓷厂工作。",
+        "en": "Kåge worked in poster design before joining the Gustavsberg porcelain works in 1917.",
+        "signature": "3fda6351c6ce8c83978fbc54de3b087120f2fd4b4d4d9cba51b27ab1b81e2c14"
+      }
+    ],
+    "topics": [
+      "local"
+    ],
+    "path": "units/persons/kage.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "lilies",
+    "title": "蓝色百合餐具",
+    "en": "Blue Lily tableware",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-2a8f82bfe45da7e0",
+        "ev": "evd-lilies-001",
+        "source": "ch26",
+        "page": 3,
+        "block": 16,
+        "quote": "尽管保持生产一直到20世纪40年代，它的购买者主要是进步的知识分子而不是最初设想的工人阶级。",
+        "zh": "章节指出这套餐具虽面向工人定价，实际购买者多为进步知识分子。",
+        "en": "The chapter contrasts the working-class target market with a customer base largely drawn from progressive intellectuals.",
+        "signature": "2a8f82bfe45da7e0e386cfac60c16dd46bcb3495066bf6df701fbb7f6ff5d20f"
+      }
+    ],
+    "topics": [
+      "local"
+    ],
+    "path": "units/works/lilies.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "rub-paint",
+    "title": "擦笔水彩画法",
+    "en": "Rub-and-paint technique",
+    "type": "procedure",
+    "claims": [
+      {
+        "id": "claim-350bb164e693aef8",
+        "ev": "evd-rub-paint-001",
+        "source": "ch35",
+        "page": 10,
+        "block": 96,
+        "quote": "这种画法使用黑色炭精粉做出明暗层次，然后覆盖上水彩颜色",
+        "zh": "月份牌画家先以炭精粉表现明暗，再施水彩。",
+        "en": "Calendar-poster artists used carbon powder to model light and shade before applying watercolour.",
+        "signature": "350bb164e693aef86c53f1af99ffb092a5c305a7760ee3ab2e7f156a14fca360"
+      }
+    ],
+    "topics": [
+      "painting"
+    ],
+    "path": "units/procedures/rub-paint.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "love-dream",
+    "title": "寻爱绮梦1499年版",
+    "en": "Dream of Love, 1499 edition",
+    "type": "publication",
+    "claims": [
+      {
+        "id": "claim-a047c7df23f0da74",
+        "ev": "evd-love-dream-001",
+        "source": "ch06",
+        "page": 23,
+        "block": 247,
+        "quote": "图6.08：阿尔都斯·马努蒂乌斯，《寻爱绮梦》，1499年。",
+        "zh": "本章图注将这部出版物定在1499年。",
+        "en": "The chapter dates the illustrated publication to 1499.",
+        "signature": "a047c7df23f0da74d428ea2d679e75a56ab9224a3ebbf0fa07af0bb4d523f051"
+      }
+    ],
+    "topics": [
+      "type-specimens"
+    ],
+    "path": "units/publications/love-dream.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "royal-roman",
+    "title": "皇家罗马字体字母图",
+    "en": "Royal Roman letter drawing",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-043853abb4cf97eb",
+        "ev": "evd-royal-roman-001",
+        "source": "ch06",
+        "page": 28,
+        "block": 312,
+        "quote": "图 6.12：路易斯·西蒙纽（Louis Simonneau），皇家罗马字体字母，1695 年。",
+        "zh": "图例中的字母图标为1695年。",
+        "en": "The illustrated letter drawing is dated to 1695.",
+        "signature": "043853abb4cf97ebc7a9fb921c89d0c32d18285a17cd2927b67963c7e1516502"
+      }
+    ],
+    "topics": [
+      "type-specimens"
+    ],
+    "path": "units/works/royal-roman.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "yatagan",
+    "title": "苏莱曼宫廷亚塔安弯刀",
+    "en": "Yatagan from Suleiman’s court",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-5ac98552194983cd",
+        "ev": "evd-yatagan-001",
+        "source": "ch06",
+        "page": 35,
+        "block": 380,
+        "quote": "图 6.15：亚塔安湾刀（Yatagan），出自苏莱曼大帝宫廷。",
+        "zh": "图注说明这把亚塔安弯刀出自苏莱曼大帝宫廷。",
+        "en": "The caption identifies this yatagan as an object from Suleiman’s court.",
+        "signature": "5ac98552194983cd7f634547962c82735087e06ca7462300d6bbf7a81321b9a0"
+      }
+    ],
+    "topics": [],
+    "path": "units/works/yatagan.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "america-history",
+    "title": "美洲大陆发现史1732年版",
+    "en": "History of the discovery of the Americas, 1732 edition",
+    "type": "publication",
+    "claims": [
+      {
+        "id": "claim-0fbb60b2fcf57b58",
+        "ev": "evd-america-history-001",
+        "source": "ch06",
+        "page": 40,
+        "block": 421,
+        "quote": "图6.18：易卜拉欣·穆特菲卡，《美洲大陆发现史》（Tarih-i Hind-i-garbi），1732年。",
+        "zh": "本章收录了这部出版物1732年的版本图例。",
+        "en": "The chapter illustrates an edition of the publication dated to 1732.",
+        "signature": "0fbb60b2fcf57b58da8f9717ff95d321b2f96bfa64ddaa74abb1fd2ab11101f7"
+      }
+    ],
+    "topics": [
+      "type-specimens"
+    ],
+    "path": "units/publications/america-history.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "william-mary-table",
+    "title": "威廉—玛丽风格雕花桌",
+    "en": "William and Mary carved table",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-fe98e884b4e70344",
+        "ev": "evd-william-mary-table-001",
+        "source": "ch07",
+        "page": 14,
+        "block": 129,
+        "quote": "图 7.09：威廉－玛丽风格的雕花桌，英国，约 1674 年。",
+        "zh": "这张英国雕花桌被断代为约1674年。",
+        "en": "The English carved table is dated to about 1674.",
+        "signature": "fe98e884b4e703446756b55e9ab3673d10e82c8ee7d26bba60278a31fb282fb9"
+      }
+    ],
+    "topics": [
+      "object-credit"
+    ],
+    "path": "units/works/william-mary-table.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "ormolu-ewer",
+    "title": "萤石镀金广口水壶",
+    "en": "Fluorspar and gilt ewer",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-03d27b9a2cb2ed59",
+        "ev": "evd-ormolu-ewer-001",
+        "source": "ch08",
+        "page": 8,
+        "block": 65,
+        "quote": "图 8.05: 马修·博尔顿与约翰·福瑟吉尔, 萤石镀金广口水壶, 约 1772 年。",
+        "zh": "图注将这件广口水壶定在约1772年。",
+        "en": "The caption dates the ewer to about 1772.",
+        "signature": "03d27b9a2cb2ed59105d738ef5e4d65c7a2cbb6acaa40c0e12f6b88c6f213d79"
+      }
+    ],
+    "topics": [
+      "object-credit"
+    ],
+    "path": "units/works/ormolu-ewer.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "caslon-specimen",
+    "title": "卡斯隆1734年排印样张",
+    "en": "Caslon type specimen, 1734",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-7f062719a2e849a7",
+        "ev": "evd-caslon-specimen-001",
+        "source": "ch08",
+        "page": 12,
+        "block": 188,
+        "quote": "图8.07：威廉·卡斯隆，第一份侧转排印样张，1734年。",
+        "zh": "本章所示排印样张标为1734年。",
+        "en": "The illustrated type specimen is dated to 1734.",
+        "signature": "7f062719a2e849a774a9b8b466d5b600b19b2b6cc280705f818d2a88d5925343"
+      }
+    ],
+    "topics": [
+      "type-specimens"
+    ],
+    "path": "units/works/caslon-specimen.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "virgil-titlepage",
+    "title": "维吉尔诗集1757年版扉页",
+    "en": "Virgil title page, 1757 edition",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-2ceef1375dcf5a7c",
+        "ev": "evd-virgil-titlepage-001",
+        "source": "ch08",
+        "page": 13,
+        "block": 200,
+        "quote": "图 8.08: 约翰·巴斯克维尔，维吉尔田园诗集（《牧歌》《农事诗集》和《埃涅阿斯纪》），维吉尔，扉页，1757 年。",
+        "zh": "这张扉页属于1757年出版的维吉尔诗集。",
+        "en": "The title page belongs to an edition of Virgil’s poems published in 1757.",
+        "signature": "2ceef1375dcf5a7c077fdfea0493b00a77c10f60149e7f3dfec8a707f258e214"
+      }
+    ],
+    "topics": [
+      "type-specimens"
+    ],
+    "path": "units/works/virgil-titlepage.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "curlew",
+    "title": "麻鹂木刻插图",
+    "en": "The Curlew illustration",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-0df8bcf410ebd828",
+        "ev": "evd-curlew-001",
+        "source": "ch08",
+        "page": 14,
+        "block": 213,
+        "quote": "图 8.09：托马斯·比威克，“麻鹂”（The Curlew），摘自《英国鸟类史》，1794—1804 年。",
+        "zh": "本章将这幅插图放在1794至1804年《英国鸟类史》的出版语境中。",
+        "en": "The caption presents the illustration in the context of A History of British Birds, 1794–1804.",
+        "signature": "0df8bcf410ebd828f329a770b02a24ec874a209218c83c772d346b727536a288"
+      }
+    ],
+    "topics": [
+      "type-specimens"
+    ],
+    "path": "units/works/curlew.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "astronomy-handbill",
+    "title": "米诺尔剧院天文学演讲传单",
+    "en": "Astronomy lecture handbill for the Minor Theatre",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-ebe2ca0901474c5b",
+        "ev": "evd-astronomy-handbill-001",
+        "source": "ch08",
+        "page": 16,
+        "block": 255,
+        "quote": "图8.12：1821年宣传在伦敦米诺尔剧院（Minor Theatre）举行的天文学演讲传单。",
+        "zh": "传单于1821年宣传在伦敦米诺尔剧院举行的天文学演讲。",
+        "en": "The 1821 handbill advertised an astronomy lecture at London’s Minor Theatre.",
+        "signature": "ebe2ca0901474c5b5b0650c0ff428f39510d738b71618ad7aa4c1770e41351c2"
+      }
+    ],
+    "topics": [
+      "regional-print"
+    ],
+    "path": "units/works/astronomy-handbill.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "cotton-gin",
+    "title": "惠特尼轧棉机",
+    "en": "Whitney cotton gin",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-a92ebd3939976271",
+        "ev": "evd-cotton-gin-001",
+        "source": "ch08",
+        "page": 29,
+        "block": 380,
+        "quote": "图 8.20：伊莱·惠特尼，轧棉机，1793 年。",
+        "zh": "图注将轧棉机标为1793年。",
+        "en": "The caption dates the cotton gin to 1793.",
+        "signature": "a92ebd3939976271e5efd2fb7e39889835527ff7de92e271994c7ae6419705c9"
+      }
+    ],
+    "topics": [
+      "object-credit"
+    ],
+    "path": "units/works/cotton-gin.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "ho-kansas",
+    "title": "冲向堪萨斯广告传单",
+    "en": "Ho for Kansas handbill",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-a1f233b484cbdbca",
+        "ev": "evd-ho-kansas-001",
+        "source": "ch08",
+        "page": 33,
+        "block": 426,
+        "quote": "图8.24：本杰明·辛格尔顿（Benjamin Singleton），《冲向堪萨斯》（Ho for Kansas），单面广告传单，1878年。",
+        "zh": "这份单面广告传单的年代为1878年。",
+        "en": "The one-sided advertising handbill is dated to 1878.",
+        "signature": "a1f233b484cbdbca502554e826804f6271cd80c7f358f9e0bec1a0b200094b37"
+      }
+    ],
+    "topics": [
+      "regional-print"
+    ],
+    "path": "units/works/ho-kansas.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "dresser-tea",
+    "title": "德雷瑟镀镍银茶具",
+    "en": "Dresser nickel-silver tea set",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-225fa2f57e2958d5",
+        "ev": "evd-dresser-tea-001",
+        "source": "ch09",
+        "page": 11,
+        "block": 98,
+        "quote": "图 9.04：克里斯托弗·德雷瑟，镀镍银茶具，1880 年。",
+        "zh": "本章所示镀镍银茶具标为1880年。",
+        "en": "The illustrated nickel-silver tea set is dated to 1880.",
+        "signature": "225fa2f57e2958d5c8b597e7c504d09ecc2a373664319930dfc8da16351917c1"
+      }
+    ],
+    "topics": [
+      "object-credit"
+    ],
+    "path": "units/works/dresser-tea.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "safety-cycle-ad",
+    "title": "1885年安全自行车广告",
+    "en": "Safety bicycle advertisement, 1885",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-363b569e35800c0d",
+        "ev": "evd-safety-cycle-ad-001",
+        "source": "ch09",
+        "page": 13,
+        "block": 116,
+        "quote": "图 9.05: “安全浸游者” 自行车，广告，1885 年。",
+        "zh": "这幅自行车广告被定在1885年。",
+        "en": "The bicycle advertisement is dated to 1885.",
+        "signature": "363b569e35800c0db0bc95d195dfb48994bb235e521700265b8cf60da6b10cba"
+      }
+    ],
+    "topics": [
+      "advertising-carriers"
+    ],
+    "path": "units/works/safety-cycle-ad.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "illustrated-london",
+    "title": "伦敦新闻画报创刊号",
+    "en": "The Illustrated London News, first issue",
+    "type": "publication",
+    "claims": [
+      {
+        "id": "claim-dcb3474b66c0e583",
+        "ev": "evd-illustrated-london-001",
+        "source": "ch09",
+        "page": 16,
+        "block": 170,
+        "quote": "图 9.07：《伦敦新闻画报》，第一期，1842 年 5 月 14 日，星期六。",
+        "zh": "图注将第一期的日期记为1842年5月14日。",
+        "en": "The caption dates the first issue to 14 May 1842.",
+        "signature": "dcb3474b66c0e5837411214aa77999a19f8c009d17545f37f77b991a9d19a61b"
+      }
+    ],
+    "topics": [
+      "regional-print"
+    ],
+    "path": "units/publications/illustrated-london.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "woman-white",
+    "title": "白衣女郎木刻海报",
+    "en": "The Woman in White wood-engraved poster",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-c210d12baabb2648",
+        "ev": "evd-woman-white-001",
+        "source": "ch09",
+        "page": 17,
+        "block": 179,
+        "quote": "图 9.09：弗雷德里克·沃克，《白衣女郎》，木刻雕版海报，1871 年。",
+        "zh": "这张木刻雕版海报标为1871年。",
+        "en": "The wood-engraved poster is dated to 1871.",
+        "signature": "c210d12baabb26480ad57bc4badcd7a199acc51e24ce7048a7f18c2fc195b499"
+      }
+    ],
+    "topics": [],
+    "path": "units/works/woman-white.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "tudric",
+    "title": "Tudric托盘与茶具",
+    "en": "Tudric tray and tea service",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-90e76f2f6a51ccd1",
+        "ev": "evd-tudric-001",
+        "source": "ch10",
+        "page": 21,
+        "block": 193,
+        "quote": "图 10.10：阿奇博·克诺斯，Tudric 托盘与茶具（白鐵），1903—1904 年，",
+        "zh": "图例中的托盘与茶具标为1903至1904年。",
+        "en": "The tray and tea service are dated to 1903–1904.",
+        "signature": "90e76f2f6a51ccd1a9f4a72f7b38b2b721fe00d9647702518325bd9a04e11031"
+      }
+    ],
+    "topics": [
+      "object-credit"
+    ],
+    "path": "units/works/tudric.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "doves-bible",
+    "title": "丹弗印刷厂英文圣经",
+    "en": "Doves Press Bible",
+    "type": "publication",
+    "claims": [
+      {
+        "id": "claim-af5a872c97e9ff15",
+        "ev": "evd-doves-bible-001",
+        "source": "ch10",
+        "page": 28,
+        "block": 254,
+        "quote": "图 10.15：库伯登－桑德森和艾莫瑞·沃克（设计师），爱德华·约翰斯顿（美术字），英文版《圣经》，丹弗印刷厂，1903—1905年。",
+        "zh": "图注将这部英文版圣经的印制年代列为1903至1905年。",
+        "en": "The caption dates the English Bible edition to 1903–1905.",
+        "signature": "af5a872c97e9ff157671c74c7dd61a34b8e8fcd3d9ee7149709cba92aa7857a2"
+      }
+    ],
+    "topics": [
+      "type-specimens"
+    ],
+    "path": "units/publications/doves-bible.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "skoda",
+    "title": "斯柯达机枪",
+    "en": "Škoda machine gun",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-531ca5c728720825",
+        "ev": "evd-skoda-001",
+        "source": "ch11",
+        "page": 19,
+        "block": 169,
+        "quote": "图 11.10：斯柯达机枪，1893 年。",
+        "zh": "本章图例中的机枪标为1893年。",
+        "en": "The machine gun illustrated in the chapter is dated to 1893.",
+        "signature": "531ca5c728720825f5bc002a5f7277a8af50925caeb18a14020178b11718df24"
+      }
+    ],
+    "topics": [
+      "object-credit"
+    ],
+    "path": "units/works/skoda.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "writing-ball",
+    "title": "马林—汉森写作球",
+    "en": "Malling-Hansen writing ball",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-6651cbbb97682639",
+        "ev": "evd-writing-ball-001",
+        "source": "ch11",
+        "page": 24,
+        "block": 219,
+        "quote": "图11.13：马林-汉森，写作球，1878年。",
+        "zh": "这台写作球的图注年代为1878年。",
+        "en": "The writing ball is dated to 1878.",
+        "signature": "6651cbbb976826399a393918a447ab0aa8396ca922e775b356a4fc5e9d16bca4"
+      }
+    ],
+    "topics": [
+      "object-credit"
+    ],
+    "path": "units/works/writing-ball.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "ericsson-handbill",
+    "title": "爱立信电话广告传单",
+    "en": "Ericsson telephone advertising handbill",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-9445ba5318d3135a",
+        "ev": "evd-ericsson-handbill-001",
+        "source": "ch11",
+        "page": 27,
+        "block": 248,
+        "quote": "图11.15：爱立信电话机，广告传单，1893年。",
+        "zh": "本章收录了1893年的电话机广告传单。",
+        "en": "The chapter illustrates an advertising handbill for a telephone from 1893.",
+        "signature": "9445ba5318d3135afcaf4a62397e90c599745db911a746ccdef8d91616b6f09f"
+      }
+    ],
+    "topics": [
+      "advertising-carriers"
+    ],
+    "path": "units/works/ericsson-handbill.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "canadian-news",
+    "title": "加拿大新闻画报封面",
+    "en": "Canadian Illustrated News cover",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-7c62840518ca5faa",
+        "ev": "evd-canadian-news-001",
+        "source": "ch14",
+        "page": 9,
+        "block": 71,
+        "quote": "图 14.06: 《加拿大新闻画报》，封面，1880 年。",
+        "zh": "图例中的期刊封面标为1880年。",
+        "en": "The illustrated periodical cover is dated to 1880.",
+        "signature": "7c62840518ca5faafbd509dab65bfe62363e0e61ce451c69019e711c2991b751"
+      }
+    ],
+    "topics": [
+      "regional-print"
+    ],
+    "path": "units/works/canadian-news.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "melbourne-punch",
+    "title": "墨尔本潘趣第一卷",
+    "en": "Melbourne Punch, volume one",
+    "type": "publication",
+    "claims": [
+      {
+        "id": "claim-8519540833e55ddf",
+        "ev": "evd-melbourne-punch-001",
+        "source": "ch14",
+        "page": 20,
+        "block": 182,
+        "quote": "图 14.11: 《墨尔本潘趣》，封面，卷一，1856 年。",
+        "zh": "图注将第一卷的封面定在1856年。",
+        "en": "The caption dates the cover of volume one to 1856.",
+        "signature": "8519540833e55ddf471a9f684a68801f0656800b0385d1d19713af530c55a5a2"
+      }
+    ],
+    "topics": [
+      "regional-print"
+    ],
+    "path": "units/publications/melbourne-punch.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "australian-news",
+    "title": "澳大利亚新闻画报封面",
+    "en": "Illustrated Australian News cover",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-18771d53ea605543",
+        "ev": "evd-australian-news-001",
+        "source": "ch14",
+        "page": 21,
+        "block": 190,
+        "quote": "图 14.12:《澳大利亚新闻画报》，封面，1833 年。",
+        "zh": "该封面的原书图注记为1833年，此断代仍待独立核实。",
+        "en": "The book caption dates this cover to 1833, a date awaiting independent verification.",
+        "signature": "18771d53ea60554314a8b760e87cad27c640845d6ba86d7c8bfce5937edd862e"
+      }
+    ],
+    "topics": [
+      "regional-print"
+    ],
+    "path": "units/works/australian-news.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "graziers-mark",
+    "title": "格雷齐尔肉类出口公司商标",
+    "en": "Grazier meat export trademark",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-730153449980cd30",
+        "ev": "evd-graziers-mark-001",
+        "source": "ch14",
+        "page": 24,
+        "block": 214,
+        "quote": "图 14.14: 格雷齐尔肉类出口公司，商标，1896 年。",
+        "zh": "图注记录该商标的年代为1896年。",
+        "en": "The caption dates the trademark to 1896.",
+        "signature": "730153449980cd30bd379a61b7f94e71cb42c5a681751ddd24b8cee17069cb14"
+      }
+    ],
+    "topics": [
+      "advertising-carriers"
+    ],
+    "path": "units/works/graziers-mark.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "nz-graphic",
+    "title": "新西兰图景和妇女杂志封面",
+    "en": "New Zealand Graphic and Ladies’ Journal cover",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-1b7d4b678758b2e0",
+        "ev": "evd-nz-graphic-001",
+        "source": "ch14",
+        "page": 30,
+        "block": 280,
+        "quote": "图14.17：《新西兰图景和妇女杂志》，封面，1901年。",
+        "zh": "本章以1901年的封面为刊物图例。",
+        "en": "The chapter illustrates the periodical with a cover from 1901.",
+        "signature": "1b7d4b678758b2e0ca4048b39e87df83303aeda4d2407800e856bbcc53f4bd1c"
+      }
+    ],
+    "topics": [
+      "regional-print"
+    ],
+    "path": "units/works/nz-graphic.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "typo-periodical",
+    "title": "排字错误月报第一卷",
+    "en": "Typo, volume one",
+    "type": "publication",
+    "claims": [
+      {
+        "id": "claim-3fd9c3d4f9fe7cf9",
+        "ev": "evd-typo-periodical-001",
+        "source": "ch14",
+        "page": 31,
+        "block": 291,
+        "quote": "图 14.18:《排字错误：月报和文学评论》，卷一，封面，1887 年。",
+        "zh": "图注所示为第一卷封面，标为1887年。",
+        "en": "The caption identifies the cover as volume one and dates it to 1887.",
+        "signature": "3fd9c3d4f9fe7cf9f2f3fd36ceff72f8a316c5b061b2fdf439bd2abc1d7358f3"
+      }
+    ],
+    "topics": [
+      "regional-print"
+    ],
+    "path": "units/publications/typo-periodical.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "illustrated-weekly",
+    "title": "图画周刊封面",
+    "en": "Illustrated Weekly cover",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-6b8038d8d406903d",
+        "ev": "evd-illustrated-weekly-001",
+        "source": "ch15",
+        "page": 7,
+        "block": 74,
+        "quote": "图 15.03: 《图画周刊》，封面，1869 年。",
+        "zh": "这幅周刊封面的图注年代为1869年。",
+        "en": "The caption dates this weekly’s cover to 1869.",
+        "signature": "6b8038d8d406903d9c1b5d3ce14d3c6750ad4ee5f10f0771b3e13689abf209bd"
+      }
+    ],
+    "topics": [
+      "regional-print"
+    ],
+    "path": "units/works/illustrated-weekly.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "faces-masks",
+    "title": "面孔和面具封面",
+    "en": "Faces and Masks cover",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-eb6f50f3a1389f0e",
+        "ev": "evd-faces-masks-001",
+        "source": "ch15",
+        "page": 9,
+        "block": 93,
+        "quote": "图 15.04: 《面孔和面具》，封面，1905 年。",
+        "zh": "本章收录了1905年的期刊封面。",
+        "en": "The chapter illustrates a periodical cover from 1905.",
+        "signature": "eb6f50f3a1389f0e7eee8843d5674c39c8d5cd41af3202e03a892e1d87e9b939"
+      }
+    ],
+    "topics": [
+      "regional-print"
+    ],
+    "path": "units/works/faces-masks.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "japan-rickshaw",
+    "title": "日本人力车图例",
+    "en": "Japanese rickshaw illustration",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-abfeb32084caec60",
+        "ev": "evd-japan-rickshaw-001",
+        "source": "ch15",
+        "page": 11,
+        "block": 119,
+        "quote": "图 15.05: 人力车，日本，1890 年左右。",
+        "zh": "原书图注将图中的日本人力车断代为约1890年。",
+        "en": "The caption dates the illustrated Japanese rickshaw to about 1890.",
+        "signature": "abfeb32084caec60e480862fd7ad3e825467934ed9a6aa01ede19b75f90d3d8d"
+      }
+    ],
+    "topics": [],
+    "path": "units/works/japan-rickshaw.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "india-court",
+    "title": "博览会印度会场图",
+    "en": "View of an exhibition’s India court",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-20f12dddec77276a",
+        "ev": "evd-india-court-001",
+        "source": "ch16",
+        "page": 3,
+        "block": 20,
+        "quote": "图 16.01：约瑟夫·纳什，博览会印度会场，1854 年。",
+        "zh": "本章将这幅印度会场图定在1854年。",
+        "en": "The chapter dates the view of an India court to 1854.",
+        "signature": "20f12dddec77276a930709f79cd4a8d5da766fa27d919bb4910fa2e4ec6a433c"
+      }
+    ],
+    "topics": [
+      "transport-images"
+    ],
+    "path": "units/works/india-court.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "pears",
+    "title": "皮尔斯肥皂广告",
+    "en": "Pears soap advertisement",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-5b67086c95233f06",
+        "ev": "evd-pears-001",
+        "source": "ch16",
+        "page": 16,
+        "block": 151,
+        "quote": "图 16.10: 皮尔斯肥皂广告，1887 年。",
+        "zh": "本章中的肥皂广告标为1887年。",
+        "en": "The soap advertisement in the chapter is dated to 1887.",
+        "signature": "5b67086c95233f060621d33e2e3c93f2b8aee8fef8972f1901a326087fbf8b2e"
+      }
+    ],
+    "topics": [
+      "advertising-carriers"
+    ],
+    "path": "units/works/pears.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "chocolate-siam",
+    "title": "朱拉隆功主题巧克力广告",
+    "en": "Chocolate advertisement featuring Chulalongkorn",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-3f197724f05a99f1",
+        "ev": "evd-chocolate-siam-001",
+        "source": "ch16",
+        "page": 21,
+        "block": 196,
+        "quote": "图 16.12: 以朱拉隆功国王为主题的巧克力广告，约 1868 年。",
+        "zh": "广告以朱拉隆功国王为主题，图注断代为约1868年。",
+        "en": "The advertisement features King Chulalongkorn and is dated to about 1868.",
+        "signature": "3f197724f05a99f1243c3188527c303970e96042822c3e599566d0c549492959"
+      }
+    ],
+    "topics": [
+      "advertising-carriers"
+    ],
+    "path": "units/works/chocolate-siam.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "iribe-fashion",
+    "title": "波烈服装设计插画",
+    "en": "Illustration of Poiret’s fashions",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-1da59ae81c08fc50",
+        "ev": "evd-iribe-fashion-001",
+        "source": "ch17",
+        "page": 28,
+        "block": 250,
+        "quote": "图 17.17: 保罗·艾里布，《保罗·艾里布讲述保罗·波烈的服装设计》，插画，1908 年。",
+        "zh": "本章把这幅服装插画定在1908年。",
+        "en": "The chapter dates the fashion illustration to 1908.",
+        "signature": "1da59ae81c08fc5018836af7c124b58fbbce69af9d28f8092d50d88533c97f83"
+      }
+    ],
+    "topics": [
+      "printed-covers"
+    ],
+    "path": "units/works/iribe-fashion.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "skegness",
+    "title": "斯凯格内斯旅游海报",
+    "en": "Skegness travel poster",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-003920e4ebfe2ce3",
+        "ev": "evd-skegness-001",
+        "source": "ch17",
+        "page": 33,
+        "block": 302,
+        "quote": "图 17.19：约翰·哈索尔，斯凯格内斯是如此令人心旷神怡，海报，1909 年。",
+        "zh": "这张旅游海报的图注年代为1909年。",
+        "en": "The caption dates the travel poster to 1909.",
+        "signature": "003920e4ebfe2ce3de5887c81a06e9158f32e8ce6bc3806f4b3aea3e44c25618"
+      }
+    ],
+    "topics": [
+      "advertising-carriers"
+    ],
+    "path": "units/works/skegness.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "bridge-manifesto",
+    "title": "桥派宣言木版画",
+    "en": "The Bridge manifesto woodcut",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-fecfa915dd11c47e",
+        "ev": "evd-bridge-manifesto-001",
+        "source": "ch18",
+        "page": 5,
+        "block": 28,
+        "quote": "图 18.03: 恩斯特·路德维希·基尔希纳，“‘桥’派宣言”，木版画，1906 年。",
+        "zh": "本章将这幅宣言木版画定在1906年。",
+        "en": "The chapter dates the manifesto woodcut to 1906.",
+        "signature": "fecfa915dd11c47e0bf1706a8f137981e00b07e9043a04d67a2322b079350460"
+      }
+    ],
+    "topics": [
+      "printed-covers"
+    ],
+    "path": "units/works/bridge-manifesto.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "trans-siberian",
+    "title": "跨西伯利亚和法国小珍妮的散文内页",
+    "en": "Interior page of the Trans-Siberian prose poem",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-68642e3a1cbd7b80",
+        "ev": "evd-trans-siberian-001",
+        "source": "ch18",
+        "page": 9,
+        "block": 71,
+        "quote": "图 18.06: 索尼娅·德拉奈－特克和布莱斯·桑德拉尔，《跨西伯利亚和法国小珍妮的散文》，书内页，1913 年。",
+        "zh": "图注所示书内页标为1913年。",
+        "en": "The illustrated interior page is dated to 1913.",
+        "signature": "68642e3a1cbd7b80a09c20cd308ed036440a666b33c8a437d9fd8b0df150477f"
+      }
+    ],
+    "topics": [
+      "printed-covers"
+    ],
+    "path": "units/works/trans-siberian.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "rain",
+    "title": "雨",
+    "en": "Rain",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-a93a6181cd8bf0c0",
+        "ev": "evd-rain-001",
+        "source": "ch18",
+        "page": 10,
+        "block": 79,
+        "quote": "图 18.07: 纪尧姆·阿波利奈尔，“雨”，《视觉诗》，1916 年。",
+        "zh": "本章图注将诗歌《雨》置于1916年《视觉诗》的语境。",
+        "en": "The caption presents Rain in the context of Calligrammes and dates it to 1916.",
+        "signature": "a93a6181cd8bf0c07395543067659057665d7fd650f08356d233ade727684bf1"
+      }
+    ],
+    "topics": [
+      "printed-covers"
+    ],
+    "path": "units/works/rain.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "poster-poem",
+    "title": "月亮诗集海报诗",
+    "en": "Poster poem from a moon-poem collection",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-20a5f4ccda1892f4",
+        "ev": "evd-poster-poem-001",
+        "source": "ch18",
+        "page": 11,
+        "block": 102,
+        "quote": "图 18.08：皮埃尔·阿尔伯特·比罗特，海报诗，《月亮诗集》，1924年。",
+        "zh": "图注记录这幅海报诗的年代为1924年。",
+        "en": "The caption dates this poster poem to 1924.",
+        "signature": "20a5f4ccda1892f47395ba94aef22c2577bd60efc5bf4976404bbb2eade64986"
+      }
+    ],
+    "topics": [
+      "printed-covers"
+    ],
+    "path": "units/works/poster-poem.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "futurist-manifesto",
+    "title": "未来主义宣言报纸版本",
+    "en": "Newspaper publication of the Futurist Manifesto",
+    "type": "publication",
+    "claims": [
+      {
+        "id": "claim-6021d71c2ce8fae3",
+        "ev": "evd-futurist-manifesto-001",
+        "source": "ch18",
+        "page": 13,
+        "block": 187,
+        "quote": "图 18.09：菲利波·托马索·马里内蒂，《费加罗报》上的“未来主义宣言”，1909 年 2 月 20 日。",
+        "zh": "图注记载《费加罗报》于1909年2月20日刊载该宣言。",
+        "en": "The caption dates the manifesto’s publication in Le Figaro to 20 February 1909.",
+        "signature": "6021d71c2ce8fae3459bfa6ebd307bccd8b6927c3ee95a2eb8284c418c6fbce7"
+      }
+    ],
+    "topics": [
+      "printed-covers"
+    ],
+    "path": "units/publications/futurist-manifesto.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "lacerba",
+    "title": "拉谢巴1914年封面",
+    "en": "Lacerba cover, 1914",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-ddc06514bf009fe5",
+        "ev": "evd-lacerba-001",
+        "source": "ch18",
+        "page": 16,
+        "block": 221,
+        "quote": "图 18.14: 乔凡尼帕皮尼和索菲奇,《拉谢巴》,封面,1914年。",
+        "zh": "这张期刊封面被定在1914年。",
+        "en": "The periodical cover is dated to 1914.",
+        "signature": "ddc06514bf009fe550e49178e3b37d3303e2215c1430b2195331369616f022a4"
+      }
+    ],
+    "topics": [
+      "printed-covers"
+    ],
+    "path": "units/works/lacerba.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "dada3",
+    "title": "达达第三期",
+    "en": "Dada, issue three",
+    "type": "publication",
+    "claims": [
+      {
+        "id": "claim-0d6254a0673df245",
+        "ev": "evd-dada3-001",
+        "source": "ch18",
+        "page": 23,
+        "block": 293,
+        "quote": "图 18.20: 特里斯坦·扎拉，《达达》，第 3 期，封面，1918 年。",
+        "zh": "本章收录第三期的封面，标为1918年。",
+        "en": "The chapter illustrates the third issue’s cover and dates it to 1918.",
+        "signature": "0d6254a0673df24572833565a85950fefb4a07f33af7c53b6db2f36a095bec48"
+      }
+    ],
+    "topics": [
+      "printed-covers"
+    ],
+    "path": "units/publications/dada3.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "antipyrine-cover",
+    "title": "安替比林先生的第一次天体冒险封面",
+    "en": "Cover of Mr Antipyrine’s First Celestial Adventure",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-3669eabf6792047d",
+        "ev": "evd-antipyrine-cover-001",
+        "source": "ch18",
+        "page": 24,
+        "block": 298,
+        "quote": "图 18.21：马塞尔·简科，为特里斯坦·扎拉设计的封面，《安替比林先生的第一次天体冒险》，1916 年。",
+        "zh": "书中所示封面的年代为1916年。",
+        "en": "The illustrated cover is dated to 1916.",
+        "signature": "3669eabf6792047d6ad0fd63723711a3c21af983db4508ea1457c7204c50b151"
+      }
+    ],
+    "topics": [
+      "printed-covers"
+    ],
+    "path": "units/works/antipyrine-cover.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "291-cover",
+    "title": "291第一期封面",
+    "en": "291, first-issue cover",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-10ae7175949ed692",
+        "ev": "evd-291-cover-001",
+        "source": "ch18",
+        "page": 26,
+        "block": 315,
+        "quote": "图 18.23: 弗朗西斯·皮比亚，《291》，第一期，封面，1915年。",
+        "zh": "本章图注明确这张封面属于1915年的第一期。",
+        "en": "The caption identifies the cover as the first issue, from 1915.",
+        "signature": "10ae7175949ed6922bdc8f60707970f4fe408bc2c2a51d4c80c12e433d813a60"
+      }
+    ],
+    "topics": [
+      "printed-covers"
+    ],
+    "path": "units/works/291-cover.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "dh4",
+    "title": "DH4双翼飞机",
+    "en": "DH4 biplane",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-e5eaf6ec176633bc",
+        "ev": "evd-dh4-001",
+        "source": "ch19",
+        "page": 5,
+        "block": 35,
+        "quote": "图 19.03: 德·哈维兰的 DH4 双翼飞机。",
+        "zh": "图注将所示飞机的型号标识为DH4双翼飞机。",
+        "en": "The caption identifies the aircraft as a DH4 biplane.",
+        "signature": "e5eaf6ec176633bcfd7553152107dea1ab07a95fa35401e25916ff600c8ced6c"
+      }
+    ],
+    "topics": [
+      "transport-images"
+    ],
+    "path": "units/works/dh4.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "zeppelin",
+    "title": "飞行中的齐柏林飞艇",
+    "en": "Zeppelin in flight",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-9d870d89d53a53f0",
+        "ev": "evd-zeppelin-001",
+        "source": "ch19",
+        "page": 6,
+        "block": 44,
+        "quote": "图 19.04：飞行中的齐柏林飞艇，1908 年。",
+        "zh": "本章收录1908年飞艇飞行的图例。",
+        "en": "The chapter illustrates a Zeppelin in flight in 1908.",
+        "signature": "9d870d89d53a53f06ffe1ba357df0d2a05dea96549d5a075eca084c7961ed577"
+      }
+    ],
+    "topics": [
+      "transport-images"
+    ],
+    "path": "units/works/zeppelin.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "ludendorff-poster",
+    "title": "卢顿多夫基金海报",
+    "en": "Ludendorff fund poster",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-b4890c72ee2343fe",
+        "ev": "evd-ludendorff-poster-001",
+        "source": "ch19",
+        "page": 10,
+        "block": 77,
+        "quote": "图 19.06: 路德维希·霍尔维恩，为战争致残人员设立的卢顿多夫基金，海报，1918 年。",
+        "zh": "该海报为战争致残人员基金宣传，图注年代为1918年。",
+        "en": "The poster publicizes a fund for disabled war veterans and is dated to 1918.",
+        "signature": "b4890c72ee2343fe0e24e3ffe88f8d0540537ec8aa8e8326219571adf060a165"
+      }
+    ],
+    "topics": [
+      "advertising-carriers"
+    ],
+    "path": "units/works/ludendorff-poster.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "agit-train",
+    "title": "苏联宣传列车",
+    "en": "Soviet propaganda train",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-035d2e2bebb43110",
+        "ev": "evd-agit-train-001",
+        "source": "ch20",
+        "page": 7,
+        "block": 50,
+        "quote": "图 20.05: 苏联宣传列车，约 1922 年。",
+        "zh": "本章将这列宣传列车断代为约1922年。",
+        "en": "The chapter dates the propaganda train to about 1922.",
+        "signature": "035d2e2bebb431106f5f8de3d5191b1576cf22a65d42cef114aa65bf3c190062"
+      }
+    ],
+    "topics": [
+      "transport-images"
+    ],
+    "path": "units/works/agit-train.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "lef3-cover",
+    "title": "左派艺术第三期封面",
+    "en": "LEF, issue-three cover",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-d01d5beda8a9a874",
+        "ev": "evd-lef3-cover-001",
+        "source": "ch20",
+        "page": 25,
+        "block": 215,
+        "quote": "图20.15：亚历山大·罗德琴科，《左派艺术3》的封面，1923年。梅里尔·C.伯尔曼（",
+        "zh": "本章将这张第三期封面定在1923年。",
+        "en": "The chapter dates the third-issue cover to 1923.",
+        "signature": "d01d5beda8a9a87461b9dabbf5e0f7f6c6b6a97bad2ec147a7ef3b8cfbaaa4f8"
+      }
+    ],
+    "topics": [
+      "printed-covers"
+    ],
+    "path": "units/works/lef3-cover.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "veshch-cover",
+    "title": "物象封面",
+    "en": "Veshch cover",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-dbb5034ebe436aef",
+        "ev": "evd-veshch-cover-001",
+        "source": "ch21",
+        "page": 8,
+        "block": 58,
+        "quote": "图21.04：埃尔·李西茨基，《物象》封面，1922年。",
+        "zh": "本章将这张封面定在1922年。",
+        "en": "The chapter dates the cover to 1922.",
+        "signature": "dbb5034ebe436aef61cdf28341ad7dee0dc61947e36dd4a3175ee8ac5a32e83e"
+      }
+    ],
+    "topics": [
+      "printed-covers"
+    ],
+    "path": "units/works/veshch-cover.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "mr10",
+    "title": "MR10悬臂钢管椅",
+    "en": "MR10 cantilever tubular-steel chair",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-c7b98aa853796ed8",
+        "ev": "evd-mr10-001",
+        "source": "ch21",
+        "page": 27,
+        "block": 254,
+        "quote": "图 21.21：米斯·凡·德·罗，MR10 型悬臂钢管椅，1927 年。",
+        "zh": "图注所示椅子采用悬臂钢管结构，标为1927年。",
+        "en": "The caption identifies a cantilever tubular-steel chair dated to 1927.",
+        "signature": "c7b98aa853796ed831fe1490ddd727532449c28eab9c3b139f4853de67540947"
+      }
+    ],
+    "topics": [
+      "object-credit"
+    ],
+    "path": "units/works/mr10.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "gaze-cover",
+    "title": "注视封面",
+    "en": "Gaze cover",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-817590af2ead8c8a",
+        "ev": "evd-gaze-cover-001",
+        "source": "ch21",
+        "page": 35,
+        "block": 329,
+        "quote": "图 21.25: 《注视》，封面，1930 年。",
+        "zh": "这张期刊封面的图注年代为1930年。",
+        "en": "The caption dates the periodical cover to 1930.",
+        "signature": "817590af2ead8c8aed72206a63a2c574a4df0ad4c7a9c70dc4cf9f5b83f68db5"
+      }
+    ],
+    "topics": [
+      "regional-print"
+    ],
+    "path": "units/works/gaze-cover.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "eclipse401",
+    "title": "标致日食401",
+    "en": "Peugeot Eclipse 401",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-5716ff8f47ddcc6e",
+        "ev": "evd-eclipse401-001",
+        "source": "ch22",
+        "page": 16,
+        "block": 133,
+        "quote": "图 22.11：马塞尔·普尔图，标致“日食 401”，1934 年。",
+        "zh": "图注所示汽车标为1934年。",
+        "en": "The illustrated car is dated to 1934.",
+        "signature": "5716ff8f47ddcc6ed8db28741ba193b0575b89b5575a99eff4a63296412bba19"
+      }
+    ],
+    "topics": [],
+    "path": "units/works/eclipse401.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "vu-victory",
+    "title": "他胜利了！杂志封面",
+    "en": "He Won! magazine cover",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-2ffebeebe95e9c0d",
+        "ev": "evd-vu-victory-001",
+        "source": "ch22",
+        "page": 25,
+        "block": 213,
+        "quote": "图22.15：他胜利了！Vu杂志封面，1933年。",
+        "zh": "本章收录Vu杂志1933年题为“他胜利了！”的封面。",
+        "en": "The chapter illustrates a Vu cover from 1933 headed He Won!",
+        "signature": "2ffebeebe95e9c0d5ec2d98b11cbc083587950b1195f4ad7c3f0134a24652660"
+      }
+    ],
+    "topics": [
+      "regional-print"
+    ],
+    "path": "units/works/vu-victory.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "anglepoise",
+    "title": "安格泡灯",
+    "en": "Anglepoise lamp",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-d2ce254dee3c5629",
+        "ev": "evd-anglepoise-001",
+        "source": "ch23",
+        "page": 15,
+        "block": 118,
+        "quote": "图 23.08：乔治·卡沃丹，安格泡灯，1933 年。",
+        "zh": "本章把这盏灯定在1933年。",
+        "en": "The chapter dates the lamp to 1933.",
+        "signature": "d2ce254dee3c562996fb4480219d4af6eb7c7189fc36bccc3980c071ed6d9024"
+      }
+    ],
+    "topics": [
+      "object-credit"
+    ],
+    "path": "units/works/anglepoise.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "imperial-airways",
+    "title": "帝国航空海报",
+    "en": "Imperial Airways poster",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-69fbebd6a4104f68",
+        "ev": "evd-imperial-airways-001",
+        "source": "ch23",
+        "page": 25,
+        "block": 223,
+        "quote": "图 23.15: 李-艾略特, 帝国航空海报, 1935 年。",
+        "zh": "图注所示航空海报标为1935年。",
+        "en": "The illustrated airline poster is dated to 1935.",
+        "signature": "69fbebd6a4104f6845d1228b0bb5a67f1086d92e698465a20e5eac4a6d7cfbdf"
+      }
+    ],
+    "topics": [
+      "advertising-carriers"
+    ],
+    "path": "units/works/imperial-airways.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "chrysler65",
+    "title": "向新克莱斯勒65致敬海报",
+    "en": "New Chrysler 65 poster",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-b4f9b9e58e0620cb",
+        "ev": "evd-chrysler65-001",
+        "source": "ch23",
+        "page": 29,
+        "block": 266,
+        "quote": "图 23.18: 艾希莉·哈文登，《脱帽向新克莱斯勒 65 致敬》海报（德国版本），1929 年。",
+        "zh": "本章收录该海报1929年的德国版本。",
+        "en": "The chapter illustrates the poster’s German version from 1929.",
+        "signature": "b4f9b9e58e0620cb2a14ea0c31b6b08fcb4e4ab740711f02a35b575f706400ad"
+      }
+    ],
+    "topics": [
+      "advertising-carriers"
+    ],
+    "path": "units/works/chrysler65.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "eva",
+    "title": "Eva椅",
+    "en": "Eva chair",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-27411cdfd840b1b7",
+        "ev": "evd-eva-001",
+        "source": "ch26",
+        "page": 8,
+        "block": 67,
+        "quote": "图 26.07：布鲁诺·马森，Eva 椅，1934 年。",
+        "zh": "图注将Eva椅定在1934年。",
+        "en": "The caption dates the Eva chair to 1934.",
+        "signature": "27411cdfd840b1b7b2b222e15a77a894da5527b4305c6406f1e08c4f69957674"
+      }
+    ],
+    "topics": [
+      "object-credit"
+    ],
+    "path": "units/works/eva.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "aalto-glass",
+    "title": "阿尔托螺纹玻璃器",
+    "en": "Aalto ribbed glassware",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-cfbf377258de8708",
+        "ev": "evd-aalto-glass-001",
+        "source": "ch26",
+        "page": 17,
+        "block": 157,
+        "quote": "图26.12：艾诺·阿尔托，螺纹玻璃，1932年。",
+        "zh": "图注将这件螺纹玻璃器定在1932年。",
+        "en": "The caption dates the ribbed glassware to 1932.",
+        "signature": "cfbf377258de870811b3f6474c96ffdd4121e6d7e058c03ea74b0599c4d125d3"
+      }
+    ],
+    "topics": [
+      "object-credit"
+    ],
+    "path": "units/works/aalto-glass.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "mysterious-woman",
+    "title": "神秘女人海报",
+    "en": "The Mysterious Woman poster",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-dc2da0b23d4c3ba2",
+        "ev": "evd-mysterious-woman-001",
+        "source": "ch26",
+        "page": 27,
+        "block": 245,
+        "quote": "图 26.19：司福尔·比特森，《神秘女人》，海报，1929 年。",
+        "zh": "本章所示海报标为1929年。",
+        "en": "The illustrated poster is dated to 1929.",
+        "signature": "dc2da0b23d4c3ba271ebd5182ae6f6a5fb10b3976181060800133958759e6ea4"
+      }
+    ],
+    "topics": [],
+    "path": "units/works/mysterious-woman.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "ramiro-illustration",
+    "title": "唐拉米罗的荣耀插画",
+    "en": "Illustration for The Glory of Don Ramiro",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-a8ae836dae9dc5c3",
+        "ev": "evd-ramiro-illustration-001",
+        "source": "ch30",
+        "page": 22,
+        "block": 201,
+        "quote": "图30.06：亚历杭德罗·西里奥，《唐拉米罗的荣耀》插画，1908年。",
+        "zh": "本章将这幅文学插图定在1908年。",
+        "en": "The chapter dates the literary illustration to 1908.",
+        "signature": "a8ae836dae9dc5c344742d15a877e6f4b8231d8f6b1f7ff1ae2ea1bbd0c55750"
+      }
+    ],
+    "topics": [
+      "printed-covers"
+    ],
+    "path": "units/works/ramiro-illustration.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "tripoli-exhibition",
+    "title": "的黎波里展览会海报",
+    "en": "Tripoli exhibition poster",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-54c1d053cea382ab",
+        "ev": "evd-tripoli-exhibition-001",
+        "source": "ch33",
+        "page": 17,
+        "block": 160,
+        "quote": "图 33.03：的黎波里的展览会，海报，1930 年。",
+        "zh": "图注所示展览会海报标为1930年。",
+        "en": "The illustrated exhibition poster is dated to 1930.",
+        "signature": "54c1d053cea382aba4861dd813af2dd9ead142486faeaa97d079f310a1b5b99b"
+      }
+    ],
+    "topics": [
+      "advertising-carriers"
+    ],
+    "path": "units/works/tripoli-exhibition.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "trek-wagon",
+    "title": "南非大迁徙棚车",
+    "en": "Covered wagon of the Great Trek",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-9422616fd33c3be5",
+        "ev": "evd-trek-wagon-001",
+        "source": "ch33",
+        "page": 20,
+        "block": 189,
+        "quote": "图33.04：棚车，大迁徙，南非。",
+        "zh": "图注将这辆棚车置于南非大迁徙的背景中。",
+        "en": "The caption identifies the covered wagon with the Great Trek in South Africa.",
+        "signature": "9422616fd33c3be57abafe96bd9b9064bb386367c7b3f47c3949d4efc4c06bfd"
+      }
+    ],
+    "topics": [
+      "transport-images"
+    ],
+    "path": "units/works/trek-wagon.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "sunlight",
+    "title": "阳光肥皂广告",
+    "en": "Sunlight soap advertisement",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-d72e52a0f776ad3a",
+        "ev": "evd-sunlight-001",
+        "source": "ch33",
+        "page": 36,
+        "block": 349,
+        "quote": "图 33.11：阳光肥皂，广告，1906 年。",
+        "zh": "这张肥皂广告的原书断代为1906年。",
+        "en": "The book dates the soap advertisement to 1906.",
+        "signature": "d72e52a0f776ad3ab9a97e12901e38014b9df29568676fbf18e99296fd2f8e5a"
+      }
+    ],
+    "topics": [
+      "advertising-carriers"
+    ],
+    "path": "units/works/sunlight.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "station-cart",
+    "title": "火车站零售车",
+    "en": "Railway-station retail cart",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-76558163c44aa0ff",
+        "ev": "evd-station-cart-001",
+        "source": "ch34",
+        "page": 3,
+        "block": 18,
+        "quote": "图 34.01：火车站零售车，20 世纪 20 年代。",
+        "zh": "本章以20世纪20年代的零售车展示火车站商业活动。",
+        "en": "The chapter illustrates railway-station retailing with a cart from the 1920s.",
+        "signature": "76558163c44aa0ffe6b2cae4976d4c3a8882ca03fc559d8e7cb0004030df78b8"
+      }
+    ],
+    "topics": [
+      "transport-images"
+    ],
+    "path": "units/works/station-cart.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "kali-cigarettes",
+    "title": "卡莉香烟月历",
+    "en": "Kali cigarettes calendar",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-32d72d673ba88427",
+        "ev": "evd-kali-cigarettes-001",
+        "source": "ch34",
+        "page": 16,
+        "block": 153,
+        "quote": "图34.04：加尔各答艺术工作室，卡莉香烟，月历，1908年。",
+        "zh": "图注记载该香烟月历为1908年的作品。",
+        "en": "The caption dates the cigarette calendar to 1908.",
+        "signature": "32d72d673ba8842770752d32829e664ade57e75408b65db7e334ddb6f042a935"
+      }
+    ],
+    "topics": [
+      "advertising-carriers"
+    ],
+    "path": "units/works/kali-cigarettes.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "flying-princess",
+    "title": "飞翔的王妃火柴盒封面",
+    "en": "Flying Princess matchbox cover",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-5a2e078ee84b67c6",
+        "ev": "evd-flying-princess-001",
+        "source": "ch34",
+        "page": 17,
+        "block": 159,
+        "quote": "图34.05：飞翔的王妃，火柴盒封面。",
+        "zh": "本章选用这幅名为“飞翔的王妃”的火柴盒封面作为图例。",
+        "en": "The chapter illustrates a matchbox cover identified as Flying Princess.",
+        "signature": "5a2e078ee84b67c66661b773261dcbb69f37e0fe34c1eb5c1febfb38453295e3"
+      }
+    ],
+    "topics": [
+      "advertising-carriers"
+    ],
+    "path": "units/works/flying-princess.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "woodcut-world",
+    "title": "木刻界1936年封面",
+    "en": "Woodcut World cover, 1936",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-5f8636f0a4acfa75",
+        "ev": "evd-woodcut-world-001",
+        "source": "ch35",
+        "page": 23,
+        "block": 231,
+        "quote": "图35.12：唐英伟，《木刻界》封面，1936年，中央美术学院图书馆收藏，周波（Zhou Bo）供图。",
+        "zh": "图注将这张期刊封面定在1936年。",
+        "en": "The caption dates this periodical cover to 1936.",
+        "signature": "5f8636f0a4acfa75e29d49890ce2113537ee7c6113491e102ec88c225464430b"
+      }
+    ],
+    "topics": [
+      "printed-covers"
+    ],
+    "path": "units/works/woodcut-world.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "goni-postcard",
+    "title": "纪念博览会新艺术明信片",
+    "en": "Art Nouveau commemorative postcard",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-16a75610760c8fb3",
+        "ev": "evd-goni-postcard-001",
+        "source": "ch36",
+        "page": 20,
+        "block": 174,
+        "quote": "图 36.02：新艺术风格明信片 Muse and Musical Score in Commemoration of the Goni Fair, 1906 年。",
+        "zh": "这张明信片采用新艺术风格，原书图注年代为1906年。",
+        "en": "The caption identifies an Art Nouveau postcard dated to 1906.",
+        "signature": "16a75610760c8fb3ff68600d1d631296a321f6372eb788a8e95c934d26bfba14"
+      }
+    ],
+    "topics": [
+      "advertising-carriers"
+    ],
+    "path": "units/works/goni-postcard.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "love-me-score",
+    "title": "请爱我乐谱封面",
+    "en": "Love Me score cover",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-b96f96d54f49f965",
+        "ev": "evd-love-me-score-001",
+        "source": "ch36",
+        "page": 21,
+        "block": 182,
+        "quote": "图 36.04：竹久梦二，《请爱我》，乐谱封面。",
+        "zh": "本章将“请爱我”标识为乐谱封面。",
+        "en": "The chapter identifies Love Me as a musical score cover.",
+        "signature": "b96f96d54f49f965429ede4c7d40f5c4c5722ff3db04e976232b5dd3a2008ce3"
+      }
+    ],
+    "topics": [
+      "printed-covers"
+    ],
+    "path": "units/works/love-me-score.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "kirin",
+    "title": "麒麟啤酒海报",
+    "en": "Kirin beer poster",
+    "type": "work",
+    "claims": [
+      {
+        "id": "claim-e155c727b40de273",
+        "ev": "evd-kirin-001",
+        "source": "ch36",
+        "page": 23,
+        "block": 204,
+        "quote": "图 36.05：多田北乌，麒麟啤酒，海报，1937 年。",
+        "zh": "本章所示啤酒海报标为1937年。",
+        "en": "The illustrated beer poster is dated to 1937.",
+        "signature": "e155c727b40de27326facdb45c76bb60367b1744e28b4ec72bd5859de250c184"
+      }
+    ],
+    "topics": [
+      "advertising-carriers"
+    ],
+    "path": "units/works/kirin.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "johannot",
+    "title": "托尼·约翰诺",
+    "en": "Tony Johannot",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-efc851120a7b4bf6",
+        "ev": "evd-johannot-001",
+        "source": "ch11",
+        "page": 7,
+        "block": 54,
+        "quote": "图 11.03: 托尼·约翰诺，《堂·吉诃德》，石版海报，1836 年。",
+        "zh": "本章以一幅1836年的石版海报展示其创作。",
+        "en": "The chapter illustrates his work with a lithographic poster from 1836.",
+        "signature": "efc851120a7b4bf6438951a6a42765a1c6c2e44f6ce60e50078d4c1f29c03370"
+      }
+    ],
+    "topics": [
+      "print"
+    ],
+    "path": "units/persons/johannot.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "varma",
+    "title": "拉亚·拉维·瓦尔玛",
+    "en": "Raja Ravi Varma",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-75c0c5281c2d09ff",
+        "ev": "evd-varma-001",
+        "source": "ch16",
+        "page": 13,
+        "block": 116,
+        "quote": "图 16.07: 拉亚·拉维·瓦尔玛，《沙坤塔拉的诞生》，绘画，约 1900 年。",
+        "zh": "图注以一件约1900年的绘画记录其创作。",
+        "en": "The caption documents his painting practice around 1900.",
+        "signature": "75c0c5281c2d09ff9eed2b7832687dc2e924d2ee1c3633f51c73379b42b37b9d"
+      }
+    ],
+    "topics": [
+      "painting"
+    ],
+    "path": "units/persons/varma.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "bernhard",
+    "title": "卢西恩·伯恩哈德",
+    "en": "Lucian Bernhard",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-d5991ddcde1cd9db",
+        "ev": "evd-bernhard-001",
+        "source": "ch17",
+        "page": 19,
+        "block": 169,
+        "quote": "图 17.12：卢西恩·伯恩哈德，玛诺利香烟，海报，1911 年。",
+        "zh": "其图例是一则1911年的香烟广告。",
+        "en": "The illustrated example of his work is a cigarette advertisement from 1911.",
+        "signature": "d5991ddcde1cd9db1cd3c26793daa6f4ffc393e34b7d4b042a8bfbb9124f5880"
+      }
+    ],
+    "topics": [
+      "posters"
+    ],
+    "path": "units/persons/bernhard.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "fletcher",
+    "title": "本杰明·弗莱彻",
+    "en": "Benjamin Fletcher",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-27c85b155e37577d",
+        "ev": "evd-fletcher-001",
+        "source": "ch17",
+        "page": 31,
+        "block": 280,
+        "quote": "图 17.18: 本杰明·弗莱彻设计，德律阿得斯公司的产“Abundance”款座椅，1907年。",
+        "zh": "本章以1907年座椅的署名记录其家具设计工作。",
+        "en": "The credit on a chair from 1907 documents his work in furniture design.",
+        "signature": "27c85b155e37577d3f2c99005e0b4aa12d79e772f3a26fa246b4afd5727e02bc"
+      }
+    ],
+    "topics": [
+      "chairs"
+    ],
+    "path": "units/persons/fletcher.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "lissitzky",
+    "title": "埃尔·利西茨基",
+    "en": "El Lissitzky",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-e00e536cd182726d",
+        "ev": "evd-lissitzky-001",
+        "source": "ch20",
+        "page": 9,
+        "block": 67,
+        "quote": "图 20.06：埃尔·利西茨基，《红色的楔子打击白色》，海报，1920 年。",
+        "zh": "本章以1920年的政治海报举例说明其平面创作。",
+        "en": "The chapter illustrates his graphic work with a political poster from 1920.",
+        "signature": "e00e536cd182726de27b1f15f284eabb04603ae3a3a64dfa6d21d4248f4122db"
+      }
+    ],
+    "topics": [
+      "posters",
+      "printed-covers"
+    ],
+    "path": "units/persons/lissitzky.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "moor",
+    "title": "德米特里·莫尔",
+    "en": "Dmitry Moor",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-fda94fee9d1893a1",
+        "ev": "evd-moor-001",
+        "source": "ch20",
+        "page": 5,
+        "block": 31,
+        "quote": "图 20.03：德米特里·莫尔，《你参加志愿军了吗？》，海报，1920 年。",
+        "zh": "图注记录了莫尔在1920年的海报创作。",
+        "en": "The caption documents Moor’s poster work in 1920.",
+        "signature": "fda94fee9d1893a106a795ad3cbbb73d70f41f5c9bd220e8b2148cc078e25c37"
+      }
+    ],
+    "topics": [
+      "posters"
+    ],
+    "path": "units/persons/moor.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "perriand",
+    "title": "夏洛特·贝里安",
+    "en": "Charlotte Perriand",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-81ce3515f96c5d29",
+        "ev": "evd-perriand-001",
+        "source": "ch22",
+        "page": 13,
+        "block": 105,
+        "quote": "图22.09：夏洛特·贝里安、勒·柯布西耶、皮埃尔·纳雷，躺椅，1928年。",
+        "zh": "她是1928年躺椅图注中共同署名的三人之一。",
+        "en": "She is one of three people credited in the caption for the 1928 chaise longue.",
+        "signature": "81ce3515f96c5d2929effba5a609e50e4d4ad97b59095f667d36fa567df3c6e9"
+      }
+    ],
+    "topics": [
+      "chairs"
+    ],
+    "path": "units/persons/perriand.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "corbusier",
+    "title": "勒·柯布西耶",
+    "en": "Le Corbusier",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-227fa327e6216b1e",
+        "ev": "evd-corbusier-001",
+        "source": "ch22",
+        "page": 13,
+        "block": 105,
+        "quote": "图22.09：夏洛特·贝里安、勒·柯布西耶、皮埃尔·纳雷，躺椅，1928年。",
+        "zh": "图注以共同署名记录其1928年的家具设计。",
+        "en": "The caption documents his participation in a furniture design in 1928.",
+        "signature": "227fa327e6216b1efb81555d26bf499d1492ca49ef42d4973309ff30b92836fa"
+      }
+    ],
+    "topics": [
+      "chairs"
+    ],
+    "path": "units/persons/corbusier.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "rabier",
+    "title": "本杰明·拉比耶",
+    "en": "Benjamin Rabier",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-2f642868cdafaf2a",
+        "ev": "evd-rabier-001",
+        "source": "ch22",
+        "page": 28,
+        "block": 247,
+        "quote": "图22.19：本杰明·拉比耶，微笑的奶牛，带商标的海报，1921年。",
+        "zh": "本章以1921年一幅带商标的海报呈现其商业美术工作。",
+        "en": "The chapter illustrates his commercial graphics with a trademark poster from 1921.",
+        "signature": "2f642868cdafaf2aaa267f70eafe16018f9126d65abb02a8c3599597915cac5f"
+      }
+    ],
+    "topics": [
+      "posters"
+    ],
+    "path": "units/persons/rabier.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "purvis",
+    "title": "汤姆·珀维斯",
+    "en": "Tom Purvis",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-eba485488ae8818f",
+        "ev": "evd-purvis-001",
+        "source": "ch23",
+        "page": 22,
+        "block": 189,
+        "quote": "图23.12：汤姆·珀维斯，伦敦与东北地区铁路公司的东海岸，海报，1928年。",
+        "zh": "本章收录其1928年的铁路旅行广告。",
+        "en": "The chapter illustrates his railway advertising work from 1928.",
+        "signature": "eba485488ae8818f32554a5b1ef28bed00f701b8d7aae1dc66790066bd3cc598"
+      }
+    ],
+    "topics": [
+      "transport"
+    ],
+    "path": "units/persons/purvis.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "beckman",
+    "title": "安德斯·贝克曼",
+    "en": "Anders Beckman",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-d3a812a8b823b12b",
+        "ev": "evd-beckman-001",
+        "source": "ch26",
+        "page": 25,
+        "block": 231,
+        "quote": "图 26.17: 安德斯·贝克曼，《与 Aero 航空一起飞》，海报，1934 年。",
+        "zh": "本章用1934年的航空海报记录其图形设计。",
+        "en": "The chapter documents his graphic work through an airline poster from 1934.",
+        "signature": "d3a812a8b823b12b457dc637c1344f885b2acbb76ac157e4fd17ecd9b27a0e9f"
+      }
+    ],
+    "topics": [
+      "transport"
+    ],
+    "path": "units/persons/beckman.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "bindesboll",
+    "title": "托瓦德·宾斯保尔",
+    "en": "Thorvald Bindesbøll",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-704a8b7fd96aeebc",
+        "ev": "evd-bindesboll-001",
+        "source": "ch26",
+        "page": 26,
+        "block": 236,
+        "quote": "图 26.18：托瓦德·宾斯保尔，嘉士伯啤酒标志，1904 年。",
+        "zh": "图注将其标志设计工作追溯到1904年。",
+        "en": "The caption documents his work in logo design in 1904.",
+        "signature": "704a8b7fd96aeebc69e2b060127f31bfd970ff97fbc3f127d9415e851d447d5f"
+      }
+    ],
+    "topics": [
+      "graphic-identity"
+    ],
+    "path": "units/persons/bindesboll.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "gutierrez",
+    "title": "亚伯·古铁雷斯",
+    "en": "Abel Gutiérrez",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-057c785627b69a97",
+        "ev": "evd-gutierrez-001",
+        "source": "ch30",
+        "page": 8,
+        "block": 68,
+        "quote": "图 30.01：亚伯·古铁雷斯（Abel Gutiérrez）。智利土著绘画（Dibujos Indigenas de Chile），字母表，1931年。",
+        "zh": "本章记录了他在1931年的字母设计。",
+        "en": "The chapter documents his alphabet design in 1931.",
+        "signature": "057c785627b69a97599781bdfebf9a0a7bb922713ffa568f16c174c065f51eb6"
+      }
+    ],
+    "topics": [
+      "graphic-identity"
+    ],
+    "path": "units/persons/gutierrez.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "zheng",
+    "title": "郑曼陀",
+    "en": "Zheng Mantuo",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-de2f75b1e522c86c",
+        "ev": "evd-zheng-001",
+        "source": "ch35",
+        "page": 10,
+        "block": 96,
+        "quote": "自1914年左右起，郑曼陀开始对设计、产品以及月份牌的主题进行改革，他将传统的“擦笔水彩画”（rub-and-paint）技法引入到海报的设计中",
+        "zh": "郑曼陀约从1914年起革新月份牌，将擦笔水彩技法用于海报。",
+        "en": "From about 1914 Zheng renewed the calendar poster by bringing a rubbing-and-watercolour technique to poster design.",
+        "signature": "de2f75b1e522c86c59d37f402a810f261e017de5e956d10e53d35da7900c8b19"
+      }
+    ],
+    "topics": [
+      "graphic-identity",
+      "painting"
+    ],
+    "path": "units/persons/zheng.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "caslon",
+    "title": "威廉·卡斯隆",
+    "en": "William Caslon",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-e41d634b5a35b6c5",
+        "ev": "evd-caslon-001",
+        "source": "ch08",
+        "page": 12,
+        "block": 188,
+        "quote": "图8.07：威廉·卡斯隆，第一份侧转排印样张，1734年。",
+        "zh": "本章记载了卡斯隆在1734年的排印工作。",
+        "en": "The chapter documents Caslon’s typographic work in 1734.",
+        "signature": "e41d634b5a35b6c590c94952fee59cd61c87d349b0f4c55954dc1af0686a4443"
+      }
+    ],
+    "topics": [
+      "type-specimens"
+    ],
+    "path": "units/persons/caslon.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "baskerville",
+    "title": "约翰·巴斯克维尔",
+    "en": "John Baskerville",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-8bc9e9c401217ae7",
+        "ev": "evd-baskerville-001",
+        "source": "ch08",
+        "page": 13,
+        "block": 200,
+        "quote": "图 8.08: 约翰·巴斯克维尔，维吉尔田园诗集（《牧歌》《农事诗集》和《埃涅阿斯纪》），维吉尔，扉页，1757 年。",
+        "zh": "本章以1757年的书籍扉页记录巴斯克维尔的排印实践。",
+        "en": "The chapter documents Baskerville’s typographic practice through a book title page dated to 1757.",
+        "signature": "8bc9e9c401217ae7fe4a4d7be17fac7a92e1b7ab6968834fbe080e20e085fd96"
+      }
+    ],
+    "topics": [
+      "type-specimens"
+    ],
+    "path": "units/persons/baskerville.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "bewick",
+    "title": "托马斯·比威克",
+    "en": "Thomas Bewick",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-dc41c26cc61ce3a5",
+        "ev": "evd-bewick-001",
+        "source": "ch08",
+        "page": 14,
+        "block": 213,
+        "quote": "图 8.09：托马斯·比威克，“麻鹂”（The Curlew），摘自《英国鸟类史》，1794—1804 年。",
+        "zh": "本章以鸟类图像记录比威克的插图创作。",
+        "en": "The chapter documents Bewick’s illustration through an image of a bird.",
+        "signature": "dc41c26cc61ce3a5808dfcd5aabda367f671850b305bde354b04371bfc6e5780"
+      }
+    ],
+    "topics": [
+      "type-specimens"
+    ],
+    "path": "units/persons/bewick.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "whitney",
+    "title": "伊莱·惠特尼",
+    "en": "Eli Whitney",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-70f9e7dc98ad128d",
+        "ev": "evd-whitney-001",
+        "source": "ch08",
+        "page": 29,
+        "block": 380,
+        "quote": "图 8.20：伊莱·惠特尼，轧棉机，1793 年。",
+        "zh": "本章以1793年的机械制品记录惠特尼的技术实践。",
+        "en": "The chapter documents Whitney’s technical work through a machine dated to 1793.",
+        "signature": "70f9e7dc98ad128de5025808e01145722da059cc1ff491477e97f83376401300"
+      }
+    ],
+    "topics": [
+      "object-credit"
+    ],
+    "path": "units/persons/whitney.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "dresser",
+    "title": "克里斯托弗·德雷瑟",
+    "en": "Christopher Dresser",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-0e81200d1a11d2ef",
+        "ev": "evd-dresser-001",
+        "source": "ch09",
+        "page": 11,
+        "block": 98,
+        "quote": "图 9.04：克里斯托弗·德雷瑟，镀镍银茶具，1880 年。",
+        "zh": "本章记载了德雷瑟在1880年的金属器具设计。",
+        "en": "The chapter documents Dresser’s metalware design in 1880.",
+        "signature": "0e81200d1a11d2ef519353857964004461bafc1a2ff0b564d0f394169711b708"
+      }
+    ],
+    "topics": [
+      "object-credit"
+    ],
+    "path": "units/persons/dresser.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "walker",
+    "title": "弗雷德里克·沃克",
+    "en": "Frederick Walker",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-3b92de678ecb64e2",
+        "ev": "evd-walker-001",
+        "source": "ch09",
+        "page": 17,
+        "block": 179,
+        "quote": "图 9.09：弗雷德里克·沃克，《白衣女郎》，木刻雕版海报，1871 年。",
+        "zh": "本章记录了沃克在1871年的木刻海报创作。",
+        "en": "The chapter documents Walker’s work on a wood-engraved poster in 1871.",
+        "signature": "3b92de678ecb64e27b26228c4ed34c2a66e33a4654ab683254bfaa174815b706"
+      }
+    ],
+    "topics": [],
+    "path": "units/persons/walker.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "knox",
+    "title": "阿奇博·克诺斯",
+    "en": "Archibald Knox",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-2fb0d9fa88bd2d14",
+        "ev": "evd-knox-001",
+        "source": "ch10",
+        "page": 21,
+        "block": 193,
+        "quote": "图 10.10：阿奇博·克诺斯，Tudric 托盘与茶具（白鐵），1903—1904 年，",
+        "zh": "本章用1903至1904年的金属器具记录克诺斯的设计。",
+        "en": "The chapter documents Knox’s design practice through metalware dated to 1903–1904.",
+        "signature": "2fb0d9fa88bd2d144c45fb923da3dd2173a6507cd58129884362e5d83f50e6fd"
+      }
+    ],
+    "topics": [
+      "object-credit"
+    ],
+    "path": "units/persons/knox.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "hassall",
+    "title": "约翰·哈索尔",
+    "en": "John Hassall",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-2df26fb8c2d65a8d",
+        "ev": "evd-hassall-001",
+        "source": "ch17",
+        "page": 33,
+        "block": 302,
+        "quote": "图 17.19：约翰·哈索尔，斯凯格内斯是如此令人心旷神怡，海报，1909 年。",
+        "zh": "本章记录了哈索尔在1909年的旅游海报创作。",
+        "en": "The chapter documents Hassall’s travel-poster work in 1909.",
+        "signature": "2df26fb8c2d65a8d1d92af006e814ba5ceb113218839a14ebaf092983fabc5c7"
+      }
+    ],
+    "topics": [
+      "advertising-carriers"
+    ],
+    "path": "units/persons/hassall.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "kirchner",
+    "title": "恩斯特·路德维希·基尔希纳",
+    "en": "Ernst Ludwig Kirchner",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-9f08b1613c926aea",
+        "ev": "evd-kirchner-001",
+        "source": "ch18",
+        "page": 5,
+        "block": 28,
+        "quote": "图 18.03: 恩斯特·路德维希·基尔希纳，“‘桥’派宣言”，木版画，1906 年。",
+        "zh": "本章记载了基尔希纳在1906年的宣言木版画创作。",
+        "en": "The chapter documents Kirchner’s manifesto woodcut in 1906.",
+        "signature": "9f08b1613c926aea8bef198691b92f07c9e07d3791d90101adbbca4f22978a48"
+      }
+    ],
+    "topics": [
+      "printed-covers"
+    ],
+    "path": "units/persons/kirchner.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "picabia",
+    "title": "弗朗西斯·皮比亚",
+    "en": "Francis Picabia",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-57e6f637ccb961e7",
+        "ev": "evd-picabia-001",
+        "source": "ch18",
+        "page": 26,
+        "block": 315,
+        "quote": "图 18.23: 弗朗西斯·皮比亚，《291》，第一期，封面，1915年。",
+        "zh": "本章记载了皮比亚在1915年的期刊封面工作。",
+        "en": "The chapter documents Picabia’s periodical-cover work in 1915.",
+        "signature": "57e6f637ccb961e7006b7b0d0b3483719e8825e6737d360399f022ab99083b0a"
+      }
+    ],
+    "topics": [
+      "printed-covers"
+    ],
+    "path": "units/persons/picabia.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "mies",
+    "title": "米斯·凡·德·罗",
+    "en": "Ludwig Mies van der Rohe",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-ae006ec6b863f4a4",
+        "ev": "evd-mies-001",
+        "source": "ch21",
+        "page": 27,
+        "block": 254,
+        "quote": "图 21.21：米斯·凡·德·罗，MR10 型悬臂钢管椅，1927 年。",
+        "zh": "本章记录了米斯在1927年的钢管家具设计。",
+        "en": "The chapter documents Mies’s tubular-steel furniture design in 1927.",
+        "signature": "ae006ec6b863f4a4a4333704c516c93c0d0a86bcd2417d9b2034745d3abc9ea2"
+      }
+    ],
+    "topics": [
+      "object-credit"
+    ],
+    "path": "units/persons/mies.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "carwardine",
+    "title": "乔治·卡沃丹",
+    "en": "George Carwardine",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-e8f3906c0b51f57b",
+        "ev": "evd-carwardine-001",
+        "source": "ch23",
+        "page": 15,
+        "block": 118,
+        "quote": "图 23.08：乔治·卡沃丹，安格泡灯，1933 年。",
+        "zh": "本章以1933年的灯具记录卡沃丹的产品设计工作。",
+        "en": "The chapter documents Carwardine’s product design through a lamp dated to 1933.",
+        "signature": "e8f3906c0b51f57b5e2ff09be6748c71b409d6daad30b02e8333c2937a506fcf"
+      }
+    ],
+    "topics": [
+      "object-credit"
+    ],
+    "path": "units/persons/carwardine.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "mathsson",
+    "title": "布鲁诺·马森",
+    "en": "Bruno Mathsson",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-e6d321516424c3a2",
+        "ev": "evd-mathsson-001",
+        "source": "ch26",
+        "page": 8,
+        "block": 67,
+        "quote": "图 26.07：布鲁诺·马森，Eva 椅，1934 年。",
+        "zh": "本章记载了马森在1934年的坐具设计。",
+        "en": "The chapter documents Mathsson’s chair design in 1934.",
+        "signature": "e6d321516424c3a24b846bde6578ca99b5907f2d0ee6538639c2a031771f4800"
+      }
+    ],
+    "topics": [
+      "object-credit"
+    ],
+    "path": "units/persons/mathsson.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "aino",
+    "title": "艾诺·阿尔托",
+    "en": "Aino Aalto",
+    "type": "person",
+    "claims": [
+      {
+        "id": "claim-91627f3a225c0eaa",
+        "ev": "evd-aino-001",
+        "source": "ch26",
+        "page": 17,
+        "block": 157,
+        "quote": "图26.12：艾诺·阿尔托，螺纹玻璃，1932年。",
+        "zh": "本章以1932年的玻璃器记录艾诺·阿尔托的器物设计。",
+        "en": "The chapter documents Aino Aalto’s object design through glassware dated to 1932.",
+        "signature": "91627f3a225c0eaac239ea2e22053b77c4a2ccb4f1fd7cde06b330ee8f1d31d0"
+      }
+    ],
+    "topics": [
+      "object-credit"
+    ],
+    "path": "units/persons/aino.md",
+    "status": "source_backed",
+    "confidence": "medium"
+  }
+]

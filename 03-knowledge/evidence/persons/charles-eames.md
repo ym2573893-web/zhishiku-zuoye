@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-charles-eames-001 | charles-eames | 知识主体 | ch28 | p.56 B1 | 一些曾经在克兰布鲁克学习过的学生，20世纪30年代开始在这里任教，其中包括沙里宁的儿子埃罗（Eero, 1910—1961）和他的女儿皮普姗·斯旺森（Pipsan Swanson, 1905—1979）、查尔斯·埃姆斯（Charles Eames, 1907—1978）、蕾·恺撒·埃姆斯（Ray Kaiser Eames, 1912—1988）、哈利·威斯（Harry Weese, 1915—1998）、本杰明·鲍德温（Benjamin Baldwin, 1913—1993）和哈里·贝尔托亚（Harry Bertoia, 1915—1978）。 | source_claim | book_world-design-history | — |
+| evd-charles-eames-002 | charles-eames | 知识主体 | survey | p.1 B2 | 在二战以后，产品设计师中的查尔斯和雷·伊姆斯（Charles and Ray Eames）、乔治·尼尔森（George Nelson）、小埃塔·索特萨斯（Ettore Sottsass Jr.）和迪特·拉姆斯（Dieter Rams），平面设计师中的保罗·兰德（Paul Rand）、阿米·霍夫曼（Armin Hoffmann）、亨里克·托马泽维奇（Henryk Tomaszewski）、龟仓雄策（Yusaku Kamekura）等人成了标志性的人物。 | source_claim | book_world-design-history | — |

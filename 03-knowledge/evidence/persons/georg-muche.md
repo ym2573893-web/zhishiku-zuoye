@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-georg-muche-001 | georg-muche | 知识主体 | ch21 | p.18 B8 | 魏玛包豪斯的部分教师也离开学校另寻工作，校长格罗皮乌斯起用了一些曾经的学生担任工作室导师，其中，马塞尔·布劳耶（Marcel Breuer, 1902—1981）掌管家具工作室，根塔·斯托尔兹（Gunta Stötzl, 1897—1983）协助乔格·穆赫管理纺织工作室，赫伯特·拜耳（Herbert Bayer, 1900—1985）将绘画工作室的工作重心转变为广告、展示设计和印刷，汉尼克·舍佩尔（Hinnerk Scheper, 1897—1957）则负责壁画工作室。 | source_claim | book_world-design-history | — |
+| evd-georg-muche-002 | georg-muche | 知识主体 | ch21 | p.13 B4 | 在格罗皮乌斯的建筑设计搭档阿道夫·迈耶的帮助下，乔格·穆赫（Georg Muche, 1895—1987）设计的这所屋舍运用了德国当时最新的材料和厨房设备，与萨默菲尔德别墅相比，这里使用了更多来自工作室中的家具产品，来自家具工作室的马塞尔·布劳耶和埃里希·迪克曼（Erich Dieckmann, 1896—1944）为住宅设计了现代风格的家具作品，莫霍利·纳吉运用荧光灯管设计了灯光效果，这里还摆放了其他一些独特的设计，如地毯、瓷砖、暖气以及厨房陶瓷容器。 | source_claim | book_world-design-history | — |

@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-anne-claude-lelieur-001 | anne-claude-lelieur | 知识主体 | ch33 | p.40 B1 | 关于非洲图像研究的文章并不多。有关非洲书法和音节的信息，我几乎完全依赖于Saki Mafundikwa的《非洲字母表：非洲的书写历史》（Afrikan Alphabets: The Story of Writing in Afrika），这是一部开创性的著作。斯拉维（Abderrahman Slaoui）的《东方主义海报》：通过斯拉维基金会收藏的世纪广告》， | source_claim | book_world-design-history | — |
+| evd-anne-claude-lelieur-002 | anne-claude-lelieur | 知识主体 | ch16 | p.23 B0 | 然而，由雷蒙德·巴肖莱（Raymond Bachollet）、吉恩-巴什密·德博（Jean-Barthélmie Debost）、安妮-克洛德列里尔（Anne-Claude Lelieur）和玛丽-克里斯蒂娜佩里埃（Marie-Christine Peyrière）合作的《NégriPub:广告中的黑人形象》（NégriPub: L'Image des Noirs dansla Publicité）为我们提供了一些宝贵的例子，这些例子都是关于非洲处于殖民时期及之后法国广告中是如何表现非洲人的。 | source_claim | book_world-design-history | — |

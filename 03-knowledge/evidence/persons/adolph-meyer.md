@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-adolph-meyer-001 | adolph-meyer | 知识主体 | ch21 | p.13 B4 | 在格罗皮乌斯的建筑设计搭档阿道夫·迈耶的帮助下，乔格·穆赫（Georg Muche, 1895—1987）设计的这所屋舍运用了德国当时最新的材料和厨房设备，与萨默菲尔德别墅相比，这里使用了更多来自工作室中的家具产品，来自家具工作室的马塞尔·布劳耶和埃里希·迪克曼（Erich Dieckmann, 1896—1944）为住宅设计了现代风格的家具作品，莫霍利·纳吉运用荧光灯管设计了灯光效果，这里还摆放了其他一些独特的设计，如地毯、瓷砖、暖气以及厨房陶瓷容器。 | source_claim | book_world-design-history | — |
+| evd-adolph-meyer-002 | adolph-meyer | 知识主体 | ch23 | p.17 B2 | 1937年，他出版了关于英国工业商品的批评之作，即《英格兰工业艺术调查》，他在德国本来在艺术史学方面钻营过，早期还出版了专著《现代运动的先驱者》，在这本书中他建立了现代设计的线索，即从水晶宫展览中所展出的折中性质商品到沃尔特·格罗皮乌斯早期的朴素现代设计作品，再由阿道夫·迈耶（Adolf Meyer）在德国的阿尔费尔德开办法古斯工厂（Fagus Factory）。 | source_claim | book_world-design-history | — |

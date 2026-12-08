@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-simon-jackson-001 | simon-jackson | 知识主体 | ch31 | p.63 B2 | 迈克尔·博格（Michael Bogle）的《澳大利亚的设计，1880—1970》（Design in Australia, 1880—1970）和博格（Bogle）编辑的书册《澳大利亚的设计：设计历史的读物》（Designing Australia: Readings in the History of Design），以及西蒙·杰克逊（Simon Jackson）的博士论文《没有名字的学科：澳大利亚的工业设计史》（The Discipline Without a Name: A History of Industrial Design in Australia）是工业设计方面材料的重要来源。 | source_claim | book_world-design-history | — |
+| evd-simon-jackson-002 | simon-jackson | 知识主体 | ch14 | p.33 B0 | 如伯格编辑的《设计澳大利亚：设计史读物》（Designing Australia: Readings in the History of Design）以及西蒙·杰克逊（Simon Jackson）的博士论文《无名的学科：澳大利亚工业设计史》（The Discipline Without a Name: A History of Industrial Design in Australia）。 | source_claim | book_world-design-history | — |

@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-sumit-sarkar-001 | sumit-sarkar | 知识主体 | ch34 | p.24 B2 | 拉贾特·康塔雷（Rajat Kanta Ray）等人的《印度的企业与工业，1800—1947》（Entrepreneurship and Industry in India, 1800—1947）以及雷的自述《印度的工业化：私人企业的增长与冲突，1914—1947》（Industrialization in India: Growth and Conflict in the Private Corporate Sector, 1914—1947）、萨米特·萨卡尔（Sumit Sarkar）的《“抵制英国货运动”在孟加拉，1903—1908》（The Swadeshi Movement in Bengal, 1903—1908）以及苏尼尔·库马尔·森（Sunil Kumar Sen）的《印度经济政策与发展研究（1848—1939）》（Studies in Economic Policy and Development of India 1848—1939）。 | source_claim | book_world-design-history | — |
+| evd-sumit-sarkar-002 | sumit-sarkar | 知识主体 | ch16 | p.23 B0 | 萨米特·萨卡尔（Sumit Sarkar）的《孟加拉的抵制英货运动，1903—1908年》（The Swadeshi Movement in Bengal, 1903—1908）描述了一场在本章时间框架外发生的运动，但这场运动仍然根植于19世纪。 | source_claim | book_world-design-history | — |

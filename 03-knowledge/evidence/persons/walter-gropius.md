@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-walter-gropius-001 | walter-gropius | 知识主体 | survey | p.3 B6 | 早期的叙述，比如尼古拉·佩夫斯纳（Nikolaus Pevsner）的《现代运动的先驱——从威廉·莫里斯到沃尔特·格罗皮乌斯》（Pioneers of the Modern Movement from William Morris to Walter Gropius）和齐格弗里德·吉迪恩（Siegfried Giedion）的《机械至上》（Mechanization Takes Command）分别于20世纪30年代和40年代出版，但是这些都是专题著作，在出版时并没有与设计史这一学科的发展情况相联系。 | source_claim | book_world-design-history | — |
+| evd-walter-gropius-002 | walter-gropius | 知识主体 | ch23 | p.17 B2 | 1937年，他出版了关于英国工业商品的批评之作，即《英格兰工业艺术调查》，他在德国本来在艺术史学方面钻营过，早期还出版了专著《现代运动的先驱者》，在这本书中他建立了现代设计的线索，即从水晶宫展览中所展出的折中性质商品到沃尔特·格罗皮乌斯早期的朴素现代设计作品，再由阿道夫·迈耶（Adolf Meyer）在德国的阿尔费尔德开办法古斯工厂（Fagus Factory）。 | source_claim | book_world-design-history | — |

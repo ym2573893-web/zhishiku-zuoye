@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-kensington-museum-001 | kensington-museum | 知识主体 | ch09 | p.19 B5 | 佩伯里克还在她的文章《南肯辛顿博物馆：亨利·科尔家族的建筑》（The South Kensington Museum: The Building of the House of Henry Cole）中研究了南肯辛顿博物馆，文章发表在玛西亚·波因顿（Marcia Pointon）编辑的《艺术分化：英国和北美的艺术机构与意识形态》（Art Apart: Art Institutions and Ideology Across England and North America）。 | source_claim | book_world-design-history | — |
+| evd-kensington-museum-002 | kensington-museum | 知识主体 | postscript | p.6 B3 | 第一个领悟到并将这个观点付诸实施的是亨利·科尔（Henry Cole），他是一名公务员，是为许多之后的展览树立标杆的1851年水晶宫展览（Crystal Palace Exhibition）的组织者，同时也是设计期刊的编辑、设计公司的创立者、设计教育的发起人、肯辛顿博物馆（Kensington Museum）的创始人。 | source_claim | book_world-design-history | — |

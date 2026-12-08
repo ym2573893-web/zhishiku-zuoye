@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-india-industrial-commission-001 | india-industrial-commission | 知识主体 | ch34 | p.12 B5 | 1900 年，印度国民大会党成立了一个工业委员会，次年开始以工业展览作为每次会议的一部分，1904 年，科学与工业教育促进协会的出现对于工业企业而言是一项重要的刺激，其主要任务是提供资金将印度学生送到海外接受技术教育，它提供了一大笔奖学金，许多学生学成回国后便开始创业，与 E. B. 哈弗尔以及其他英国的艺术教育者不同，民族主义者依然批评艺术学校将重心放在工匠技术的提高上，他们宣称，印度已经拥有足够的工匠训练了，培植大型工厂显然比技术教育更为重要，工厂中应当招聘设计师和工程师，生产出足以与英国进口商品抗衡的产品。 | source_claim | book_world-design-history | — |
+| evd-india-industrial-commission-002 | india-industrial-commission | 知识主体 | ch34 | p.11 B7 | 这刺激了包括棉纺织、皮革鞣制以及造船业在内的众多工业项目，为了适应这一现实状况，尤其是为了强化印度的生产力，英国政府于1916年成立了印度工业委员会（India Industrial Commission），其主要责权在于探寻印度未来工业发展的可能性，以及为开展长久的工业政策打好基础工作。 | source_claim | book_world-design-history | — |

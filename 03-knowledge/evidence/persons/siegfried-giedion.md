@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-siegfried-giedion-001 | siegfried-giedion | 知识主体 | survey | p.3 B6 | 早期的叙述，比如尼古拉·佩夫斯纳（Nikolaus Pevsner）的《现代运动的先驱——从威廉·莫里斯到沃尔特·格罗皮乌斯》（Pioneers of the Modern Movement from William Morris to Walter Gropius）和齐格弗里德·吉迪恩（Siegfried Giedion）的《机械至上》（Mechanization Takes Command）分别于20世纪30年代和40年代出版，但是这些都是专题著作，在出版时并没有与设计史这一学科的发展情况相联系。 | source_claim | book_world-design-history | — |
+| evd-siegfried-giedion-002 | siegfried-giedion | 知识主体 | ch13 | p.56 B5 | 1860—1910》（The Rise of Big Business, 1860—1910）揭示了业务的扩展在19世纪时期成为设计发展的动力。希格弗来德·基顿（Siegfried Giedion）的经典之作《机械化指挥：对匿名历史的贡献》（Mechanization Takes Command: A Contribution to Anonymous Hi | source_claim | book_world-design-history | — |

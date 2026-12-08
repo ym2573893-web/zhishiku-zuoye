@@ -1,0 +1,3 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-jack-lindsay-001 | jack-lindsay | 知识主体 | ch10 | p.31 B4 | 有很多关于个人的专著，包括沃尔夫冈·坎普（Wolfgang Kemp）的《眼睛的渴望：约翰·拉斯金的生活和工作》（The Desire of My Eyes: The Life and Work of John Ruskin）、杰克·林德斯（Jack Lindsay）的《威廉·莫里斯传记》（William Morris: A Biography）、雷·瓦特金森（Ray Watkinson）的《作为设计师的威廉·莫里斯》（William Morris as Designer）、伊莎贝尔·斯宾塞（Isabel Spencer）的《瓦尔特·克兰》（Walter Crane）、菲奥娜·麦克凯西（Fiona McCarthy）的《简单生活：阿什比在科茨沃尔德》（The Simple Life: C. R. Ashbee in the Cotswolds）、艾伦·克罗弗德的《阿什比：一位建筑师、设计师和浪漫主义者》以及提尔布鲁克（A. J. Tilbrook）的《阿奇博尔德·诺克斯为自由行会做的设计》（The Designs of Archibald Knox for Liberty & Co.）。 | source_claim | book_world-design-history | — |

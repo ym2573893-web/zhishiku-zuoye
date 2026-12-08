@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-mario-sironi-001 | mario-sironi | 知识主体 | ch27 | p.3 B2 | 报社也出版一本法西斯主义年鉴和一本周刊《意大利人民画报》（La Rivista Illustrata del Popolo d'Italia），它的封面由意大利最优秀的现代插画家、设计师创作，其中包括桑迪·沙文斯基（Xanti Schawinsky）、福尔图纳托·德佩罗（Fortunato Depero）、安里科·普兰波利尼（Enrico Prampolini）、马里奥·西罗尼（Mario Sironi）和布鲁诺·莫那（Bruno Munari）等大师。 | source_claim | book_world-design-history | — |
+| evd-mario-sironi-002 | mario-sironi | 知识主体 | ch27 | p.6 B1 | 特拉尼强烈有力地展示得到了引人注目的“法斯克画廊”和“烈士纪念堂”的补充，“法斯克画廊”由保守的“20世纪艺术运动”（Novecento Art Movement）的领袖、画家马里奥·西罗尼（Mario Sironi, 1885—1961）创作，“烈士纪念堂”则由理性主义建筑师阿戴尔博托·里贝拉（Adalberto Libera, 1903—1963）和剧院电影院设计师安东尼奥·瓦伦特（生卒不详）设计。 | source_claim | book_world-design-history | — |

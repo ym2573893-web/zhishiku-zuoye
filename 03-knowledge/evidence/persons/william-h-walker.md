@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-william-h-walker-001 | william-h-walker | 知识主体 | ch24 | p.66 B0 | 在此期间，关于荷兰平面设计师的专著包括弗利普·布尔（Flip Bool）、威廉·迪尔帕姆（Willem Diepraam）、阿迪·马蒂斯（Adi Martis）以及安尼克·凡·贝恩（Anneke van Veen）主编的《皮特·兹瓦特：1885—1977》（Piet Zwart, 1885—1977）以及迪克·马安（Dick Maan）的《保罗·舒特马：视觉组织者》（Paul Schuitema: Visual Organizer），还有阿尔斯通·W.珀维斯（Alston W. Purvis）的《H.N.沃克曼》（H. N. Werkman）。 | source_claim | book_world-design-history | — |
+| evd-william-h-walker-002 | william-h-walker | 知识主体 | ch15 | p.27 B0 | S.A.M.阿兹黑德（S.A.M. Adshead）编辑的《世界史中的中国（第三版）》（China in World History, 3rd ed.）是一部正史，而经济发展的情况则收录在艾伯特·福伊尔沃克（Albert Feuerwerker）的《中国经济，约1870—1911》（The Chinese Economy, ca. 1870—1911）和维克多·D.立普特（Victor D. Lippit）的《中国经济发展》（The Economic Development of China）。 | source_claim | book_world-design-history | — |

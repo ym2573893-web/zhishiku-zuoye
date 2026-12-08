@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-charlotte-benton-001 | charlotte-benton | 知识主体 | ch27 | p.63 B0 | 蒂姆·本顿（Tim Benton）的《意大利建筑和设计》，收录在夏洛特·本顿（Charlotte Benton）、蒂姆·本顿（Tim Benton）和吉莱纳·伍德（Ghislaine Wood）编写的《装饰艺术风格：1919—1939》以及罗萨那·帕斯托雷（Rosanna Bossaglia）的《意大利装饰艺术运动》（收入《欧洲装饰艺术：1925年应用装饰艺术趋势》（L'Art Deco en Europe: Tendances Décoratives dans les Arts Appliqués vers 1925）。 | source_claim | book_world-design-history | — |
+| evd-charlotte-benton-002 | charlotte-benton | 知识主体 | ch24 | p.65 B2 | 两个以“装饰艺术”和“欧洲装饰艺术：1925年应用艺术装饰的发展趋势”（L'Art Deco en Europe: Tendances Décoratives dans les Arts Appliqués vers 1925）为主题的展览目录，以及夏洛特·本顿（Charlotte Benton）、蒂姆·本顿（Tim Benton）和吉思莲·伍德（Ghislaine Wood）合编的《装饰艺术：1910—1939》（Art Deco 1910—1939）； | source_claim | book_world-design-history | — |

@@ -1,0 +1,238 @@
+{
+  "text_blocks": 7900,
+  "recorded_blocks": 966,
+  "sources": {
+    "ch02": {
+      "title": "6第2章早期文明",
+      "text_blocks": 171,
+      "reading_records": 171,
+      "remaining_blocks": 0,
+      "reading_coverage_complete": true
+    },
+    "ch04": {
+      "title": "第4章 中世纪欧洲和伊斯兰世界",
+      "text_blocks": 158,
+      "reading_records": 158,
+      "remaining_blocks": 0,
+      "reading_coverage_complete": true
+    },
+    "ch05": {
+      "title": "第5章亚洲、非洲和美洲",
+      "text_blocks": 164,
+      "reading_records": 164,
+      "remaining_blocks": 0,
+      "reading_coverage_complete": true
+    },
+    "ch06": {
+      "title": "第6章 欧洲文艺复兴与奥斯曼帝国",
+      "text_blocks": 383,
+      "reading_records": 0,
+      "remaining_blocks": 383,
+      "reading_coverage_complete": false
+    },
+    "ch07": {
+      "title": "第7章文化的交汇",
+      "text_blocks": 315,
+      "reading_records": 0,
+      "remaining_blocks": 315,
+      "reading_coverage_complete": false
+    },
+    "ch08": {
+      "title": "第8章 欧洲与美国的工业革命",
+      "text_blocks": 438,
+      "reading_records": 0,
+      "remaining_blocks": 438,
+      "reading_coverage_complete": false
+    },
+    "ch09": {
+      "title": "第9章博览会时代：英国",
+      "text_blocks": 207,
+      "reading_records": 0,
+      "remaining_blocks": 207,
+      "reading_coverage_complete": false
+    },
+    "ch10": {
+      "title": "第10章手工艺理想与艺术运动：英国及其他地区",
+      "text_blocks": 287,
+      "reading_records": 0,
+      "remaining_blocks": 287,
+      "reading_coverage_complete": false
+    },
+    "ch11": {
+      "title": "第11章 博览会时代：英国之外的欧洲",
+      "text_blocks": 293,
+      "reading_records": 0,
+      "remaining_blocks": 293,
+      "reading_coverage_complete": false
+    },
+    "ch14": {
+      "title": "第14章 加拿大、澳大利亚和新西兰",
+      "text_blocks": 325,
+      "reading_records": 61,
+      "remaining_blocks": 264,
+      "reading_coverage_complete": false
+    },
+    "ch15": {
+      "title": "第15章其他各个地区的初步工业化",
+      "text_blocks": 298,
+      "reading_records": 0,
+      "remaining_blocks": 298,
+      "reading_coverage_complete": false
+    },
+    "ch16": {
+      "title": "第16章亚非地区及前工业化国家",
+      "text_blocks": 213,
+      "reading_records": 0,
+      "remaining_blocks": 213,
+      "reading_coverage_complete": false
+    },
+    "ch17": {
+      "title": "第17章 欧美现代设计",
+      "text_blocks": 512,
+      "reading_records": 63,
+      "remaining_blocks": 449,
+      "reading_coverage_complete": false
+    },
+    "ch18": {
+      "title": "第18章 先锋派的艺术与文学",
+      "text_blocks": 348,
+      "reading_records": 0,
+      "remaining_blocks": 348,
+      "reading_coverage_complete": false
+    },
+    "ch19": {
+      "title": "第19章第一次世界大战",
+      "text_blocks": 83,
+      "reading_records": 0,
+      "remaining_blocks": 83,
+      "reading_coverage_complete": false
+    },
+    "ch20": {
+      "title": "第20章苏联",
+      "text_blocks": 256,
+      "reading_records": 66,
+      "remaining_blocks": 190,
+      "reading_coverage_complete": false
+    },
+    "ch21": {
+      "title": "第21章魏玛德国",
+      "text_blocks": 359,
+      "reading_records": 0,
+      "remaining_blocks": 359,
+      "reading_coverage_complete": false
+    },
+    "ch22": {
+      "title": "第22章法国",
+      "text_blocks": 262,
+      "reading_records": 201,
+      "remaining_blocks": 61,
+      "reading_coverage_complete": false
+    },
+    "ch23": {
+      "title": "第23章英国",
+      "text_blocks": 325,
+      "reading_records": 65,
+      "remaining_blocks": 260,
+      "reading_coverage_complete": false
+    },
+    "ch26": {
+      "title": "第26章 斯堪的纳维亚",
+      "text_blocks": 266,
+      "reading_records": 0,
+      "remaining_blocks": 266,
+      "reading_coverage_complete": false
+    },
+    "ch30": {
+      "title": "第30章 拉丁美洲：智利、阿根廷",
+      "text_blocks": 394,
+      "reading_records": 0,
+      "remaining_blocks": 394,
+      "reading_coverage_complete": false
+    },
+    "ch33": {
+      "title": "第33章非洲",
+      "text_blocks": 444,
+      "reading_records": 0,
+      "remaining_blocks": 444,
+      "reading_coverage_complete": false
+    },
+    "ch34": {
+      "title": "第34章 亚洲：印度、缅甸及其他地区",
+      "text_blocks": 273,
+      "reading_records": 0,
+      "remaining_blocks": 273,
+      "reading_coverage_complete": false
+    },
+    "ch35": {
+      "title": "第35章亚洲：中国和暹罗",
+      "text_blocks": 306,
+      "reading_records": 0,
+      "remaining_blocks": 306,
+      "reading_coverage_complete": false
+    },
+    "ch36": {
+      "title": "第36章亚洲：日本",
+      "text_blocks": 446,
+      "reading_records": 0,
+      "remaining_blocks": 446,
+      "reading_coverage_complete": false
+    },
+    "v1-个人附记": {
+      "title": "4个人附记",
+      "text_blocks": 45,
+      "reading_records": 0,
+      "remaining_blocks": 45,
+      "reading_coverage_complete": false
+    },
+    "v1-主编序作者序": {
+      "title": "2主编序作者序",
+      "text_blocks": 31,
+      "reading_records": 0,
+      "remaining_blocks": 31,
+      "reading_coverage_complete": false
+    },
+    "v1-总论": {
+      "title": "3总论",
+      "text_blocks": 43,
+      "reading_records": 0,
+      "remaining_blocks": 43,
+      "reading_coverage_complete": false
+    },
+    "v1-目录": {
+      "title": "1目录",
+      "text_blocks": 18,
+      "reading_records": 0,
+      "remaining_blocks": 18,
+      "reading_coverage_complete": false
+    },
+    "v1-译后记": {
+      "title": "译后记",
+      "text_blocks": 8,
+      "reading_records": 0,
+      "remaining_blocks": 8,
+      "reading_coverage_complete": false
+    },
+    "v2-参考文献": {
+      "title": "参考文献",
+      "text_blocks": 192,
+      "reading_records": 0,
+      "remaining_blocks": 192,
+      "reading_coverage_complete": false
+    },
+    "v2-导论": {
+      "title": "导论",
+      "text_blocks": 17,
+      "reading_records": 17,
+      "remaining_blocks": 0,
+      "reading_coverage_complete": true
+    },
+    "v2-目录": {
+      "title": "目录",
+      "text_blocks": 20,
+      "reading_records": 0,
+      "remaining_blocks": 20,
+      "reading_coverage_complete": false
+    }
+  },
+  "scope": "阅读覆盖按段块台账计算；知识元准入及关系放行另行核对"
+}

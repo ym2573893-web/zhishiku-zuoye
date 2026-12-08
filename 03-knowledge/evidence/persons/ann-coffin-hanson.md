@@ -1,0 +1,3 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-ann-coffin-hanson-001 | ann-coffin-hanson | 知识主体 | ch18 | p.27 B6 | 玛乔丽·佩洛夫（Marjorie Perloff）的《未来主义时刻：先锋派，战前和破裂的语言》（The Futurist Moment: Avant-Garde, Avant Guerre, and the Language of Rupture）和安棺汉森（Ann Coffin Hanson）的《未来主义想象力：意大利未来主义绘画，图纸，拼贴和自由诗中的词+形象》（The Futurist Imagination: Word + Image in Italian Futurist Painting, Drawing, Collage and Free-Word Poetry）从理论层面探讨了意大利未来主义绘画及印刷品。 | source_claim | book_world-design-history | — |

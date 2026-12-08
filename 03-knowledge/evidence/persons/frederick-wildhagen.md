@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-frederick-wildhagen-001 | frederick-wildhagen | 知识主体 | ch23 | p.33 B4 | 在这一时期，伍德汉姆还写了其他随笔和论文，其中有《1935年工业中的英国艺术》，该文刊载于《设计与工业：工业化的影响与设计中的技术变化》，还有一篇论文《两次大战期间的英国现代主义：历史性的考察》，该文刊在维克多·马格林（Victor Margolin）、安蒂·潘塞拉（Anty Pansera）和弗雷德里克·维德哈根(Frederick Wildhagen)所主编的《传统的现代：1918—1940之间的设计/传统与现代主义：两次大战之间的设计》。 | source_claim | book_world-design-history | — |
+| evd-frederick-wildhagen-002 | frederick-wildhagen | 知识主体 | ch26 | p.29 B2 | 这一阶段关于斯堪的纳维亚设计的早期调查包括大卫·麦克法登（David McFadden）主编的《斯堪的纳维亚现代设计1880—1980》（Scandinavian Modern Design, 1880—1980），存放于纽约Cooper-Hewitt博物馆的展览目录中；夏洛特（Charlotte）与彼得·菲尔（Peter Fiell）合著的《斯堪的那维亚设 | source_claim | book_world-design-history | — |

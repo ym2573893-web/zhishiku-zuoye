@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-ku-1d71b3fa-001 | ku-1d71b3fa | 知识主体 | ch31 | p.63 B2 | 迈克尔·博格（Michael Bogle）的《澳大利亚的设计，1880—1970》（Design in Australia, 1880—1970）和博格（Bogle）编辑的书册《澳大利亚的设计：设计历史的读物》（Designing Australia: Readings in the History of Design），以及西蒙·杰克逊（Simon Jackson）的博士论文《没有名字的学科：澳大利亚的工业设计史》（The Discipline Without a Name: A History of Industrial Design in Australia）是工业设计方面材料的重要来源。 | source_claim | book_world-design-history | — |
+| evd-ku-1d71b3fa-002 | ku-1d71b3fa | 知识主体 | ch17 | p.52 B5 | 这个时期涵盖了很多设计历史，比如维多利奥·格里高蒂（Vittorio Gregotti）的《工业产品设计1860—1980年》（Il Disegno del Prodotto Industriale, 1860—1980）、《工业设计史》（History of Industrial Design）、《1851—1918年：世界的大商场》（1851—1918: The Great Emporium of the World）、三卷《工业设计史》（History of Industrial Design）中的第二卷，这些史料由雷克塔（Electa）在意大利出版。 | source_claim | book_world-design-history | — |

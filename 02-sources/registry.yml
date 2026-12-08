@@ -1,3921 +1,442 @@
-{
-  "sources": {
-    "ch02": {
-      "match": "逐页渲染像素一致（0.35 倍）",
-      "title": "6第2章早期文明",
-      "volume": 1,
-      "pdf": "世界设计史I_章节切分/6第2章早期文明.pdf",
-      "sha256": "87ece0bbeca68ec50c20ebdae55a8811da788ce3a12d5375135860d7578f8082",
-      "markdown_sha256": "c788d894a1d45e6d3c9b93f2fe11b8eca7920d2b1843df095c8c4aa6cd6a7e22",
-      "content_sha256": "fde9c19133d8550d03b07352e8da417726406c211afef23ac77167c4a001b87f",
-      "markdown_file": "世界设计史I_章节切分__6第2章早期文明/full.md",
-      "content_file": "4b00f256-53d5-45b9-8e6e-aad658c925e1_content_list.json",
-      "base": "02-识别结果",
-      "pages": 20,
-      "group": "book_world-design-history",
-      "blocks": 171,
-      "sections": [
-        {
-          "title": "简介",
-          "p": 2,
-          "b": 3
-        },
-        {
-          "title": "美索不达米亚",
-          "p": 2,
-          "b": 5
-        },
-        {
-          "title": "腓尼基",
-          "p": 6,
-          "b": 53
-        },
-        {
-          "title": "埃及",
-          "p": 8,
-          "b": 72
-        },
-        {
-          "title": "爱琴海文明",
-          "p": 11,
-          "b": 100
-        },
-        {
-          "title": "印度河流域文明",
-          "p": 12,
-          "b": 108
-        },
-        {
-          "title": "中国",
-          "p": 14,
-          "b": 127
-        },
-        {
-          "title": "中国汉字",
-          "p": 17,
-          "b": 160
-        },
-        {
-          "title": "其他早期文化",
-          "p": 17,
-          "b": 163
-        },
-        {
-          "title": "参考文献",
-          "p": 19,
-          "b": 178
-        },
-        {
-          "title": "文献综述",
-          "p": 19,
-          "b": 179
-        },
-        {
-          "title": "著作",
-          "p": 19,
-          "b": 182
-        },
-        {
-          "title": "论文",
-          "p": 19,
-          "b": 190
-        },
-        {
-          "title": "网络资料",
-          "p": 20,
-          "b": 197
-        }
-      ]
-    },
-    "ch04": {
-      "match": "逐页渲染像素一致（0.35 倍）",
-      "title": "第4章 中世纪欧洲和伊斯兰世界",
-      "volume": 1,
-      "pdf": "世界设计史I_章节切分/第4章 中世纪欧洲和伊斯兰世界.pdf",
-      "sha256": "0b18d0ae7b65e05e83689fb4965b842d2088295c0e650119ff7838ba0682035c",
-      "markdown_sha256": "a492f0fde4fe4f46e18ddb4c9c653a0dac0006e85500bd5b49ca518b98d04dae",
-      "content_sha256": "15a72469b71653c5459625a420c0933431ba330ff7f579b1bb653e83cdb578de",
-      "markdown_file": "第4章 中世纪欧洲和伊斯兰世界_解析/full.md",
-      "content_file": "3b29e7b1-88ac-4174-83ec-1e428f94c4f4_content_list.json",
-      "base": "02解析结果",
-      "pages": 20,
-      "group": "book_world-design-history",
-      "blocks": 158,
-      "sections": [
-        {
-          "title": "第 4 章 中世纪欧洲和伊斯兰世界 (800—1200)",
-          "p": 1,
-          "b": 2
-        },
-        {
-          "title": "简介",
-          "p": 2,
-          "b": 3
-        },
-        {
-          "title": "中世纪欧洲",
-          "p": 2,
-          "b": 5
-        },
-        {
-          "title": "手工艺与科技",
-          "p": 2,
-          "b": 6
-        },
-        {
-          "title": "艺术集大成之作——大教堂",
-          "p": 9,
-          "b": 73
-        },
-        {
-          "title": "泥金手抄本",
-          "p": 11,
-          "b": 90
-        },
-        {
-          "title": "公共标志和徽章",
-          "p": 13,
-          "b": 107
-        },
-        {
-          "title": "伊斯兰世界",
-          "p": 13,
-          "b": 110
-        },
-        {
-          "title": "伊斯兰书写艺术、手工艺品和发明",
-          "p": 13,
-          "b": 111
-        },
-        {
-          "title": "伊斯兰手工艺品",
-          "p": 16,
-          "b": 133
-        },
-        {
-          "title": "伊斯兰的工程建造",
-          "p": 17,
-          "b": 143
-        },
-        {
-          "title": "参考文献",
-          "p": 19,
-          "b": 160
-        },
-        {
-          "title": "文献综述",
-          "p": 19,
-          "b": 161
-        },
-        {
-          "title": "著作",
-          "p": 19,
-          "b": 164
-        },
-        {
-          "title": "论文",
-          "p": 20,
-          "b": 183
-        },
-        {
-          "title": "网络资料",
-          "p": 20,
-          "b": 185
-        }
-      ]
-    },
-    "ch05": {
-      "match": "逐页渲染像素一致（0.35 倍）",
-      "title": "第5章亚洲、非洲和美洲",
-      "volume": 1,
-      "pdf": "世界设计史I_章节切分/第5章亚洲、非洲和美洲.pdf",
-      "sha256": "ec4a0c9ad2c93050fb65324e9fd142d17005c3a50bc0d33f9812b5ef936e2a14",
-      "markdown_sha256": "54b0bf8830069ba5e57bbf1969081111cb39971e3f2c7d0b32eb6860bad7ff54",
-      "content_sha256": "084f736e7619ce92f653dc4b182573df9811565efe211e199b2506efeabb1a4b",
-      "markdown_file": "第5章亚洲、非洲和美洲_解析/full.md",
-      "content_file": "4b60e899-1c15-4444-9871-135796f9f9f9_content_list.json",
-      "base": "02解析结果",
-      "pages": 19,
-      "group": "book_world-design-history",
-      "blocks": 164,
-      "sections": [
-        {
-          "title": "简介",
-          "p": 2,
-          "b": 3
-        },
-        {
-          "title": "中国",
-          "p": 2,
-          "b": 9
-        },
-        {
-          "title": "早期系列生产和发明",
-          "p": 2,
-          "b": 10
-        },
-        {
-          "title": "印刷和书法",
-          "p": 6,
-          "b": 50
-        },
-        {
-          "title": "日本",
-          "p": 8,
-          "b": 69
-        },
-        {
-          "title": "写作和书法",
-          "p": 9,
-          "b": 81
-        },
-        {
-          "title": "印度",
-          "p": 10,
-          "b": 89
-        },
-        {
-          "title": "非洲",
-          "p": 13,
-          "b": 112
-        },
-        {
-          "title": "拉丁美洲",
-          "p": 15,
-          "b": 135
-        },
-        {
-          "title": "北美洲",
-          "p": 17,
-          "b": 150
-        },
-        {
-          "title": "参考文献",
-          "p": 17,
-          "b": 153
-        },
-        {
-          "title": "文献综述",
-          "p": 17,
-          "b": 154
-        },
-        {
-          "title": "著作",
-          "p": 18,
-          "b": 162
-        },
-        {
-          "title": "综合",
-          "p": 18,
-          "b": 163
-        },
-        {
-          "title": "中国",
-          "p": 18,
-          "b": 165
-        },
-        {
-          "title": "日本",
-          "p": 18,
-          "b": 168
-        },
-        {
-          "title": "印度",
-          "p": 18,
-          "b": 171
-        },
-        {
-          "title": "非洲",
-          "p": 18,
-          "b": 174
-        },
-        {
-          "title": "拉丁美洲",
-          "p": 18,
-          "b": 178
-        },
-        {
-          "title": "网络资料",
-          "p": 19,
-          "b": 188
-        }
-      ]
-    },
-    "ch06": {
-      "match": "逐页渲染像素一致（0.35 倍）",
-      "title": "第6章 欧洲文艺复兴与奥斯曼帝国",
-      "volume": 1,
-      "pdf": "世界设计史I_章节切分/第6章 欧洲文艺复兴与奥斯曼帝国.pdf",
-      "sha256": "5284a00a4fb4f00db2fdac6f5d2c73df9a001dadba6de3d61f4cb838151ff134",
-      "markdown_sha256": "42d5d38d99f846682309f83e5d09fb300cc329ee3b93c70fcdd29b4efa22831f",
-      "content_sha256": "06d1dbd082ab2c4900b1ca96049a01e379b2cc6b1572cbca93b9b7a372535239",
-      "markdown_file": "第6章 欧洲文艺复兴与奥斯曼帝国_解析/full.md",
-      "content_file": "69ed17ca-2c42-439a-95bc-b397ef277638_content_list.json",
-      "base": "02解析结果",
-      "pages": 44,
-      "group": "book_world-design-history",
-      "blocks": 383,
-      "sections": [
-        {
-          "title": "第6章 欧洲文艺复兴与奥斯曼帝国(1200—1750)",
-          "p": 1,
-          "b": 2
-        },
-        {
-          "title": "10) · 简介",
-          "p": 2,
-          "b": 3
-        },
-        {
-          "title": "意大利",
-          "p": 4,
-          "b": 28
-        },
-        {
-          "title": "葡萄牙和西班牙",
-          "p": 9,
-          "b": 71
-        },
-        {
-          "title": "荷兰",
-          "p": 10,
-          "b": 85
-        },
-        {
-          "title": "法国",
-          "p": 11,
-          "b": 93
-        },
-        {
-          "title": "英国",
-          "p": 14,
-          "b": 121
-        },
-        {
-          "title": "印刷业与文艺复兴理念的传播",
-          "p": 15,
-          "b": 139
-        },
-        {
-          "title": "德国",
-          "p": 15,
-          "b": 140
-        },
-        {
-          "title": "Secunda eras mundi",
-          "p": 19,
-          "b": 180
-        },
-        {
-          "title": "Folium XII",
-          "p": 19,
-          "b": 197
-        },
-        {
-          "title": "意大利",
-          "p": 21,
-          "b": 225
-        },
-        {
-          "title": "法国",
-          "p": 25,
-          "b": 268
-        },
-        {
-          "title": "OPPIANI DE VENATIONE",
-          "p": 27,
-          "b": 299
-        },
-        {
-          "title": "英国",
-          "p": 28,
-          "b": 310
-        },
-        {
-          "title": "低地国家",
-          "p": 30,
-          "b": 325
-        },
-        {
-          "title": "希伯来排版与印刷行业",
-          "p": 31,
-          "b": 333
-        },
-        {
-          "title": "后续进展",
-          "p": 32,
-          "b": 342
-        },
-        {
-          "title": "奥斯曼帝国",
-          "p": 32,
-          "b": 350
-        },
-        {
-          "title": "伊兹尼克瓷砖与陶瓷",
-          "p": 34,
-          "b": 368
-        },
-        {
-          "title": "金属工艺",
-          "p": 35,
-          "b": 375
-        },
-        {
-          "title": "武器和船舶",
-          "p": 35,
-          "b": 378
-        },
-        {
-          "title": "书法、图书装饰与印刷",
-          "p": 37,
-          "b": 395
-        },
-        {
-          "title": "ALPHABETVM ARABICVM",
-          "p": 41,
-          "b": 424
-        },
-        {
-          "title": "参考文献",
-          "p": 42,
-          "b": 430
-        },
-        {
-          "title": "文献综述",
-          "p": 42,
-          "b": 431
-        },
-        {
-          "title": "著作",
-          "p": 43,
-          "b": 438
-        },
-        {
-          "title": "著作章节",
-          "p": 44,
-          "b": 456
-        },
-        {
-          "title": "论文",
-          "p": 44,
-          "b": 458
-        },
-        {
-          "title": "网络资料",
-          "p": 44,
-          "b": 460
-        }
-      ]
-    },
-    "ch07": {
-      "match": "逐页渲染像素一致（0.35 倍）",
-      "title": "第7章文化的交汇",
-      "volume": 1,
-      "pdf": "世界设计史I_章节切分/第7章文化的交汇.pdf",
-      "sha256": "d3bbfd32254f1241bf925fd4c476a5fb94559312c00fbe71d83fa32f889daa10",
-      "markdown_sha256": "da76c05c645b1570018d23cfdca68f6fd6c22bf495b19b7e1855b7254942ec22",
-      "content_sha256": "4fe9e45f57b964f8e4d4d6750fb75dd37010adf399d0b38627a1eed9521bca95",
-      "markdown_file": "第7章文化的交汇_解析/full.md",
-      "content_file": "b3022b43-6e85-4e5d-b89b-dbd370f10cd7_content_list.json",
-      "base": "02解析结果",
-      "pages": 29,
-      "group": "book_world-design-history",
-      "blocks": 315,
-      "sections": [
-        {
-          "title": "简介",
-          "p": 2,
-          "b": 3
-        },
-        {
-          "title": "拉丁美洲",
-          "p": 4,
-          "b": 30
-        },
-        {
-          "title": "土著人的手稿和手抄本",
-          "p": 6,
-          "b": 48
-        },
-        {
-          "title": "11070",
-          "p": 7,
-          "b": 58
-        },
-        {
-          "title": "美洲的印刷业",
-          "p": 9,
-          "b": 71
-        },
-        {
-          "title": "美洲殖民地",
-          "p": 10,
-          "b": 84
-        },
-        {
-          "title": "第一代美国人",
-          "p": 10,
-          "b": 85
-        },
-        {
-          "title": "Lintrium conficiendorum ratio.",
-          "p": 11,
-          "b": 92
-        },
-        {
-          "title": "英国殖民者的到来",
-          "p": 12,
-          "b": 109
-        },
-        {
-          "title": "美国殖民地的书籍与报纸",
-          "p": 14,
-          "b": 132
-        },
-        {
-          "title": "印度",
-          "p": 17,
-          "b": 200
-        },
-        {
-          "title": "中国：明代和清代",
-          "p": 20,
-          "b": 226
-        },
-        {
-          "title": "日本：镰仓时代到江户时代早期",
-          "p": 21,
-          "b": 243
-        },
-        {
-          "title": "宝剑与火枪",
-          "p": 22,
-          "b": 254
-        },
-        {
-          "title": "陶瓷",
-          "p": 23,
-          "b": 261
-        },
-        {
-          "title": "印刷与书法",
-          "p": 24,
-          "b": 271
-        },
-        {
-          "title": "日本的贸易",
-          "p": 26,
-          "b": 293
-        },
-        {
-          "title": "朝鲜",
-          "p": 26,
-          "b": 297
-        },
-        {
-          "title": "参考文献",
-          "p": 27,
-          "b": 304
-        },
-        {
-          "title": "文献综述",
-          "p": 27,
-          "b": 305
-        },
-        {
-          "title": "著作",
-          "p": 27,
-          "b": 308
-        },
-        {
-          "title": "综合",
-          "p": 27,
-          "b": 309
-        },
-        {
-          "title": "非洲",
-          "p": 28,
-          "b": 315
-        },
-        {
-          "title": "拉丁美洲",
-          "p": 28,
-          "b": 319
-        },
-        {
-          "title": "美洲殖民地",
-          "p": 28,
-          "b": 329
-        },
-        {
-          "title": "印度",
-          "p": 28,
-          "b": 332
-        },
-        {
-          "title": "中国",
-          "p": 29,
-          "b": 340
-        },
-        {
-          "title": "日本",
-          "p": 29,
-          "b": 345
-        },
-        {
-          "title": "论文",
-          "p": 29,
-          "b": 348
-        },
-        {
-          "title": "网络资料",
-          "p": 29,
-          "b": 350
-        }
-      ]
-    },
-    "ch08": {
-      "match": "逐页渲染像素一致（0.35 倍）",
-      "title": "第8章 欧洲与美国的工业革命",
-      "volume": 1,
-      "pdf": "世界设计史I_章节切分/第8章 欧洲与美国的工业革命.pdf",
-      "sha256": "651fc92ee1ed7af9fd99e950348e6277b8eef7cac96e707f3189cbee15719f6b",
-      "markdown_sha256": "bf3c54d61b53404cc51b80a21628bb7009c0708a897ea9aa03d633f9841df3d9",
-      "content_sha256": "7a3023ea7afae955cd230ffcbb935c1b82cfa8e8383999bf74e33322e901300f",
-      "markdown_file": "第8章 欧洲与美国的工业革命_解析/full.md",
-      "content_file": "291c47f5-07c9-47b5-9a54-02bf875843f5_content_list.json",
-      "base": "02解析结果",
-      "pages": 38,
-      "group": "book_world-design-history",
-      "blocks": 438,
-      "sections": [
-        {
-          "title": "起源于英国",
-          "p": 2,
-          "b": 2
-        },
-        {
-          "title": "排版、印刷与广告",
-          "p": 10,
-          "b": 84
-        },
-        {
-          "title": "A SPECIMEN",
-          "p": 12,
-          "b": 99
-        },
-        {
-          "title": "By W. CASLON, Letter-Founder, in Ironmonger-Row, Old-Street, LONDON.",
-          "p": 12,
-          "b": 100
-        },
-        {
-          "title": "French Casser. Quofque tandem abutere, Catilina, pati-",
-          "p": 12,
-          "b": 102
-        },
-        {
-          "title": "Two Lines Great Prison.",
-          "p": 12,
-          "b": 104
-        },
-        {
-          "title": "Two Lines English",
-          "p": 12,
-          "b": 107
-        },
-        {
-          "title": "DOUBLE PICA ROMAN.",
-          "p": 12,
-          "b": 109
-        },
-        {
-          "title": "GREAT PRIMER ROMAN.",
-          "p": 12,
-          "b": 111
-        },
-        {
-          "title": "ENGLISH ROMAN.",
-          "p": 12,
-          "b": 113
-        },
-        {
-          "title": "Ріса Коман.",
-          "p": 12,
-          "b": 115
-        },
-        {
-          "title": "SMALL PICA ROMAN, No.1.",
-          "p": 12,
-          "b": 117
-        },
-        {
-          "title": "Emaa Pica Roman, No. 1",
-          "p": 12,
-          "b": 119
-        },
-        {
-          "title": "Long Palmer Roway No1.",
-          "p": 12,
-          "b": 121
-        },
-        {
-          "title": "Luo Faimer Nvua. Nv a.",
-          "p": 12,
-          "b": 123
-        },
-        {
-          "title": "Bacchis Bonay.",
-          "p": 12,
-          "b": 125
-        },
-        {
-          "title": "Nepond Bana.",
-          "p": 12,
-          "b": 127
-        },
-        {
-          "title": "Port Station",
-          "p": 12,
-          "b": 129
-        },
-        {
-          "title": "[Unreadable]",
-          "p": 12,
-          "b": 131
-        },
-        {
-          "title": "Double Pica Italick.",
-          "p": 12,
-          "b": 132
-        },
-        {
-          "title": "Great Primer Italick.",
-          "p": 12,
-          "b": 134
-        },
-        {
-          "title": "English Italick.",
-          "p": 12,
-          "b": 136
-        },
-        {
-          "title": "Pura Indut.",
-          "p": 12,
-          "b": 138
-        },
-        {
-          "title": "(###) Put Inbld. No 1,",
-          "p": 12,
-          "b": 140
-        },
-        {
-          "title": "Small Plus Italy, No. 2.",
-          "p": 12,
-          "b": 142
-        },
-        {
-          "title": "Leg Prime Idid. No 1.",
-          "p": 12,
-          "b": 144
-        },
-        {
-          "title": "Long Primer Stellich. No 2.",
-          "p": 12,
-          "b": 146
-        },
-        {
-          "title": "Bryar",
-          "p": 12,
-          "b": 148
-        },
-        {
-          "title": "Fepes: Iddel.",
-          "p": 12,
-          "b": 150
-        },
-        {
-          "title": "Long Private Sector.",
-          "p": 12,
-          "b": 152
-        },
-        {
-          "title": "Pica Sexor.",
-          "p": 12,
-          "b": 153
-        },
-        {
-          "title": "Pica Black.",
-          "p": 12,
-          "b": 155
-        },
-        {
-          "title": "Dana Black",
-          "p": 12,
-          "b": 157
-        },
-        {
-          "title": "Pia Godash.",
-          "p": 12,
-          "b": 159
-        },
-        {
-          "title": "Fiat Copyick.",
-          "p": 12,
-          "b": 161
-        },
-        {
-          "title": "Pia Arsenin.",
-          "p": 12,
-          "b": 163
-        },
-        {
-          "title": "English Syriack.",
-          "p": 12,
-          "b": 165
-        },
-        {
-          "title": "Pica Sampa-2014.",
-          "p": 12,
-          "b": 167
-        },
-        {
-          "title": "English Antibl.",
-          "p": 12,
-          "b": 169
-        },
-        {
-          "title": "[Unreadable]",
-          "p": 12,
-          "b": 171
-        },
-        {
-          "title": "Heave with a Point.",
-          "p": 12,
-          "b": 173
-        },
-        {
-          "title": "Brevir Helene.",
-          "p": 12,
-          "b": 175
-        },
-        {
-          "title": "English Greek.",
-          "p": 12,
-          "b": 177
-        },
-        {
-          "title": "Pics Creek.",
-          "p": 12,
-          "b": 179
-        },
-        {
-          "title": "Long Primer Creek.",
-          "p": 12,
-          "b": 181
-        },
-        {
-          "title": "Device Creek.",
-          "p": 12,
-          "b": 183
-        },
-        {
-          "title": "262. First Broadside Specimen issued by William Caslon, 1734 (reduced)",
-          "p": 12,
-          "b": 185
-        },
-        {
-          "title": "THE LOTTERY DRAWS Numidian time £123456789",
-          "p": 15,
-          "b": 226
-        },
-        {
-          "title": "THEATRE OF ASTRONOMY,",
-          "p": 16,
-          "b": 233
-        },
-        {
-          "title": "MR. LLOYD",
-          "p": 16,
-          "b": 237
-        },
-        {
-          "title": "2nd. GRAND SCENE.",
-          "p": 16,
-          "b": 243
-        },
-        {
-          "title": "4th. GRAND SCENE.",
-          "p": 16,
-          "b": 246
-        },
-        {
-          "title": "ALL THE SPLENDID SCENERY,",
-          "p": 16,
-          "b": 252
-        },
-        {
-          "title": "威廉·普莱费尔的统计图表",
-          "p": 17,
-          "b": 264
-        },
-        {
-          "title": "印刷技术",
-          "p": 18,
-          "b": 273
-        },
-        {
-          "title": "欧洲大陆",
-          "p": 20,
-          "b": 290
-        },
-        {
-          "title": "法国",
-          "p": 20,
-          "b": 291
-        },
-        {
-          "title": "排版与书籍设计",
-          "p": 22,
-          "b": 311
-        },
-        {
-          "title": "德国与奥地利",
-          "p": 25,
-          "b": 335
-        },
-        {
-          "title": "家具",
-          "p": 25,
-          "b": 337
-        },
-        {
-          "title": "排版",
-          "p": 25,
-          "b": 341
-        },
-        {
-          "title": "意大利",
-          "p": 26,
-          "b": 347
-        },
-        {
-          "title": "排版",
-          "p": 26,
-          "b": 348
-        },
-        {
-          "title": "俄罗斯",
-          "p": 27,
-          "b": 356
-        },
-        {
-          "title": "排版、印刷与出版",
-          "p": 28,
-          "b": 368
-        },
-        {
-          "title": "北美殖民地和美国",
-          "p": 29,
-          "b": 376
-        },
-        {
-          "title": "传单、海报与木制活字",
-          "p": 33,
-          "b": 421
-        },
-        {
-          "title": "Ho for Kansas!",
-          "p": 33,
-          "b": 424
-        },
-        {
-          "title": "参考文献",
-          "p": 35,
-          "b": 439
-        },
-        {
-          "title": "文献综述",
-          "p": 35,
-          "b": 440
-        },
-        {
-          "title": "著作",
-          "p": 36,
-          "b": 447
-        },
-        {
-          "title": "综合",
-          "p": 36,
-          "b": 448
-        },
-        {
-          "title": "英国",
-          "p": 37,
-          "b": 469
-        },
-        {
-          "title": "德国和奥地利",
-          "p": 37,
-          "b": 477
-        },
-        {
-          "title": "俄国",
-          "p": 37,
-          "b": 479
-        },
-        {
-          "title": "美国",
-          "p": 37,
-          "b": 483
-        },
-        {
-          "title": "论文",
-          "p": 37,
-          "b": 488
-        },
-        {
-          "title": "网络资料",
-          "p": 38,
-          "b": 494
-        }
-      ]
-    },
-    "ch09": {
-      "match": "逐页渲染像素一致（0.35 倍）",
-      "title": "第9章博览会时代：英国",
-      "volume": 1,
-      "pdf": "世界设计史I_章节切分/第9章博览会时代：英国.pdf",
-      "sha256": "2fa60700cffaf3c66b813d4e3f02561b46821916ceaa8b87534c8dbf3cbc10a6",
-      "markdown_sha256": "29f7bc7a87a6216e1307f90988831c9e3527f12144eb47529762cf6af345b862",
-      "content_sha256": "712cf979bcf41229b7ed3caf3c65279f83da756996c9619a444793f6b57a3ada",
-      "markdown_file": "第9章博览会时代：英国_解析/full.md",
-      "content_file": "3eea39ce-efa9-419c-af82-1772b32ff1e4_content_list.json",
-      "base": "02解析结果",
-      "pages": 22,
-      "group": "book_world-design-history",
-      "blocks": 207,
-      "sections": [
-        {
-          "title": "简介",
-          "p": 2,
-          "b": 3
-        },
-        {
-          "title": "1835—1836 年特选委员会与设计学校",
-          "p": 2,
-          "b": 7
-        },
-        {
-          "title": "费列克斯·萨默利的艺术产品公司",
-          "p": 3,
-          "b": 19
-        },
-        {
-          "title": "A. W. N. 普金与哥特风格的复兴",
-          "p": 4,
-          "b": 30
-        },
-        {
-          "title": "水晶宫展览",
-          "p": 6,
-          "b": 47
-        },
-        {
-          "title": "水晶宫展览之后",
-          "p": 8,
-          "b": 63
-        },
-        {
-          "title": "戈特弗里德·森佩尔的理论",
-          "p": 8,
-          "b": 69
-        },
-        {
-          "title": "欧文·琼斯与《装饰法则》",
-          "p": 9,
-          "b": 78
-        },
-        {
-          "title": "克里斯托弗 · 德雷瑟的艺术",
-          "p": 10,
-          "b": 89
-        },
-        {
-          "title": "自行车革命",
-          "p": 12,
-          "b": 105
-        },
-        {
-          "title": "造船与武器",
-          "p": 13,
-          "b": 118
-        },
-        {
-          "title": "大众传媒的成长",
-          "p": 14,
-          "b": 129
-        },
-        {
-          "title": "THE ILLUSTRATED",
-          "p": 16,
-          "b": 148
-        },
-        {
-          "title": "OUR ADDRESS.",
-          "p": 16,
-          "b": 154
-        },
-        {
-          "title": "DESTRICTION OF THE CITY OF HAMBURCH BY FIRE.",
-          "p": 16,
-          "b": 167
-        },
-        {
-          "title": "参考文献",
-          "p": 19,
-          "b": 191
-        },
-        {
-          "title": "文献综述",
-          "p": 19,
-          "b": 192
-        },
-        {
-          "title": "著作",
-          "p": 20,
-          "b": 202
-        },
-        {
-          "title": "著作章节",
-          "p": 22,
-          "b": 236
-        }
-      ]
-    },
-    "ch10": {
-      "match": "逐页渲染像素一致（0.35 倍）",
-      "title": "第10章手工艺理想与艺术运动：英国及其他地区",
-      "volume": 1,
-      "pdf": "世界设计史I_章节切分/第10章手工艺理想与艺术运动：英国及其他地区.pdf",
-      "sha256": "3ce7f160676aa56b42aab4a6752673f1ebcf4265d2cc6adabe62a8891c00c05f",
-      "markdown_sha256": "3aeaa0a966a2df9d02c7a4da9d7509f89de647b2a8cffd66fad11f739a388a49",
-      "content_sha256": "30c5805aa41a6d5e1621bc9cbb80d17228a510dfc6cb566706307f5f2e1adfa7",
-      "markdown_file": "第10章手工艺理想与艺术运动：英国及其他地区_解析/full.md",
-      "content_file": "14aa5f1e-8841-48fc-8fad-66597271048d_content_list.json",
-      "base": "02解析结果",
-      "pages": 34,
-      "group": "book_world-design-history",
-      "blocks": 287,
-      "sections": [
-        {
-          "title": "简介",
-          "p": 2,
-          "b": 2
-        },
-        {
-          "title": "英国艺术与手工艺运动",
-          "p": 4,
-          "b": 28
-        },
-        {
-          "title": "世纪行会",
-          "p": 10,
-          "b": 90
-        },
-        {
-          "title": "艺术运动",
-          "p": 12,
-          "b": 107
-        },
-        {
-          "title": "新的美学与书籍插图",
-          "p": 15,
-          "b": 132
-        },
-        {
-          "title": "其他行会和工作室",
-          "p": 16,
-          "b": 147
-        },
-        {
-          "title": "利伯提公司",
-          "p": 20,
-          "b": 182
-        },
-        {
-          "title": "木马行会，凯尔姆斯哥特印刷厂以及私人出版运动",
-          "p": 21,
-          "b": 195
-        },
-        {
-          "title": "IN THE BEGINNING",
-          "p": 28,
-          "b": 250
-        },
-        {
-          "title": "设计教育和艺术与手工艺",
-          "p": 29,
-          "b": 258
-        },
-        {
-          "title": "英国之外的艺术与手工艺运动",
-          "p": 30,
-          "b": 268
-        },
-        {
-          "title": "参考文献",
-          "p": 31,
-          "b": 276
-        },
-        {
-          "title": "文献综述",
-          "p": 31,
-          "b": 277
-        },
-        {
-          "title": "著作",
-          "p": 32,
-          "b": 286
-        },
-        {
-          "title": "著作章节",
-          "p": 33,
-          "b": 322
-        },
-        {
-          "title": "论文",
-          "p": 34,
-          "b": 328
-        },
-        {
-          "title": "学位论文",
-          "p": 34,
-          "b": 332
-        }
-      ]
-    },
-    "ch11": {
-      "match": "逐页渲染像素一致（0.35 倍）",
-      "title": "第11章 博览会时代：英国之外的欧洲",
-      "volume": 1,
-      "pdf": "世界设计史I_章节切分/第11章 博览会时代：英国之外的欧洲.pdf",
-      "sha256": "49ab73d8aa601677762d2112cf4564e80c0b06634173a0faf5eb7613b5c49e67",
-      "markdown_sha256": "6d161b832f3f0ad8e1bc34a7deb1e5e973384836a9e42b959ccdb66c7935955f",
-      "content_sha256": "d28a73e026ffc46a1216b2ddbab7c8b73f7d5a5554cb24a9a33a404827d32420",
-      "markdown_file": "第11章 博览会时代：英国之外的欧洲_解析/full.md",
-      "content_file": "6852c63e-cb56-4524-969a-9a2d0fe2b66e_content_list.json",
-      "base": "02解析结果",
-      "pages": 33,
-      "group": "book_world-design-history",
-      "blocks": 293,
-      "sections": [
-        {
-          "title": "简介",
-          "p": 2,
-          "b": 3
-        },
-        {
-          "title": "期刊、书籍和招贴",
-          "p": 6,
-          "b": 43
-        },
-        {
-          "title": "德国",
-          "p": 10,
-          "b": 79
-        },
-        {
-          "title": "奥匈帝国",
-          "p": 14,
-          "b": 116
-        },
-        {
-          "title": "奥地利",
-          "p": 14,
-          "b": 120
-        },
-        {
-          "title": "匈牙利",
-          "p": 18,
-          "b": 156
-        },
-        {
-          "title": "捷克王室领地",
-          "p": 19,
-          "b": 167
-        },
-        {
-          "title": "意大利",
-          "p": 20,
-          "b": 175
-        },
-        {
-          "title": "工业化的开始",
-          "p": 20,
-          "b": 176
-        },
-        {
-          "title": "杂志设计",
-          "p": 22,
-          "b": 197
-        },
-        {
-          "title": "斯堪的纳维亚",
-          "p": 23,
-          "b": 207
-        },
-        {
-          "title": "L. M. ERICSSON & CO., Telegraphic Address: \"MIKKOFOR, STOCKHOLM.\" STOCKHOLM.",
-          "p": 27,
-          "b": 242
-        },
-        {
-          "title": "希腊",
-          "p": 27,
-          "b": 250
-        },
-        {
-          "title": "工业化尝试",
-          "p": 28,
-          "b": 259
-        },
-        {
-          "title": "印刷、报纸和广告",
-          "p": 29,
-          "b": 273
-        },
-        {
-          "title": "参考文献",
-          "p": 31,
-          "b": 296
-        },
-        {
-          "title": "文献综述",
-          "p": 31,
-          "b": 297
-        },
-        {
-          "title": "著作",
-          "p": 32,
-          "b": 303
-        },
-        {
-          "title": "一般书籍",
-          "p": 32,
-          "b": 304
-        },
-        {
-          "title": "法国",
-          "p": 32,
-          "b": 314
-        },
-        {
-          "title": "德国",
-          "p": 32,
-          "b": 316
-        },
-        {
-          "title": "奥匈帝国",
-          "p": 33,
-          "b": 323
-        },
-        {
-          "title": "意大利",
-          "p": 33,
-          "b": 325
-        },
-        {
-          "title": "希腊",
-          "p": 33,
-          "b": 328
-        },
-        {
-          "title": "著作章节",
-          "p": 33,
-          "b": 331
-        },
-        {
-          "title": "论文",
-          "p": 33,
-          "b": 335
-        },
-        {
-          "title": "学位论文",
-          "p": 33,
-          "b": 338
-        },
-        {
-          "title": "网络资料",
-          "p": 33,
-          "b": 340
-        }
-      ]
-    },
-    "ch14": {
-      "match": "逐页渲染像素一致（0.35 倍）",
-      "title": "第14章 加拿大、澳大利亚和新西兰",
-      "volume": 1,
-      "pdf": "世界设计史I_章节切分/第14章 加拿大、澳大利亚和新西兰.pdf",
-      "sha256": "cab9779424dd941c0c34749041d20296e702c051936568a2218891ead9d27084",
-      "markdown_sha256": "24a1e4b0f506ba3fa124dfcc6b4d80ac36d8aa5b40ed54398e4bdfd4d04c3407",
-      "content_sha256": "bf33f88520b38d64b6fde65ee38bea6799da014229922788f359c6532e8bb686",
-      "markdown_file": "第14章 加拿大、澳大利亚和新西兰_解析/full.md",
-      "content_file": "32ff0e65-369e-4fe5-acd3-bf4635c84562_content_list.json",
-      "base": "02解析结果",
-      "pages": 36,
-      "group": "book_world-design-history",
-      "blocks": 325,
-      "sections": [
-        {
-          "title": "第 14 章 加拿大、澳大利亚和新西兰 (1300--1900)",
-          "p": 1,
-          "b": 1
-        },
-        {
-          "title": "简介",
-          "p": 2,
-          "b": 2
-        },
-        {
-          "title": "加拿大",
-          "p": 2,
-          "b": 4
-        },
-        {
-          "title": "印刷，报纸，杂志，书籍，海报",
-          "p": 7,
-          "b": 54
-        },
-        {
-          "title": "加拿大太平洋铁路公司的早期宣传",
-          "p": 11,
-          "b": 85
-        },
-        {
-          "title": "澳大利亚",
-          "p": 12,
-          "b": 96
-        },
-        {
-          "title": "引言",
-          "p": 12,
-          "b": 97
-        },
-        {
-          "title": "产品设计",
-          "p": 13,
-          "b": 108
-        },
-        {
-          "title": "家具和家居用品",
-          "p": 16,
-          "b": 134
-        },
-        {
-          "title": "马车和铁路",
-          "p": 17,
-          "b": 146
-        },
-        {
-          "title": "实用美术教育",
-          "p": 18,
-          "b": 159
-        },
-        {
-          "title": "报纸和期刊",
-          "p": 19,
-          "b": 172
-        },
-        {
-          "title": "商业艺术",
-          "p": 23,
-          "b": 202
-        },
-        {
-          "title": "新西兰",
-          "p": 25,
-          "b": 223
-        },
-        {
-          "title": "早期的印刷业、出版业和广告业",
-          "p": 29,
-          "b": 262
-        },
-        {
-          "title": "The New Zealand Graphir",
-          "p": 30,
-          "b": 273
-        },
-        {
-          "title": "TYPO",
-          "p": 31,
-          "b": 284
-        },
-        {
-          "title": "A Monthly Newspaper and Literary Review",
-          "p": 31,
-          "b": 285
-        },
-        {
-          "title": "参考文献",
-          "p": 32,
-          "b": 295
-        },
-        {
-          "title": "文献综述",
-          "p": 32,
-          "b": 296
-        },
-        {
-          "title": "著作",
-          "p": 34,
-          "b": 307
-        },
-        {
-          "title": "加拿大",
-          "p": 34,
-          "b": 308
-        },
-        {
-          "title": "澳大利亚",
-          "p": 34,
-          "b": 324
-        },
-        {
-          "title": "新西兰",
-          "p": 36,
-          "b": 355
-        },
-        {
-          "title": "著作章节",
-          "p": 36,
-          "b": 365
-        },
-        {
-          "title": "论文",
-          "p": 36,
-          "b": 370
-        },
-        {
-          "title": "学位论文",
-          "p": 36,
-          "b": 373
-        }
-      ]
-    },
-    "ch15": {
-      "match": "逐页渲染像素一致（0.35 倍）",
-      "title": "第15章其他各个地区的初步工业化",
-      "volume": 1,
-      "pdf": "世界设计史I_章节切分/第15章其他各个地区的初步工业化.pdf",
-      "sha256": "5ca6e98dd9bbe1d873bba18d5873fc6923d9d0ea4848cdf6c048fd8c6acf272a",
-      "markdown_sha256": "f12bf392669d7e1a5f2a60208fdf7d378d371ce63efa9597bccb9813a78d9f5a",
-      "content_sha256": "7059d1561cc2bd46e9e006378790ad611babb0c172ca33e41e02a2dc49d892a3",
-      "markdown_file": "第15章其他各个地区的初步工业化_解析/full.md",
-      "content_file": "f3825d19-dadd-46f8-8dc1-2f4c1dc15304_content_list.json",
-      "base": "02解析结果",
-      "pages": 30,
-      "group": "book_world-design-history",
-      "blocks": 298,
-      "sections": [
-        {
-          "title": "简介",
-          "p": 2,
-          "b": 3
-        },
-        {
-          "title": "平面艺术",
-          "p": 3,
-          "b": 19
-        },
-        {
-          "title": "墨西哥",
-          "p": 4,
-          "b": 26
-        },
-        {
-          "title": "NUMERO 1. CALAVERAS DEL MONTON.",
-          "p": 6,
-          "b": 41
-        },
-        {
-          "title": "巴西",
-          "p": 7,
-          "b": 69
-        },
-        {
-          "title": "阿根廷",
-          "p": 8,
-          "b": 85
-        },
-        {
-          "title": "古巴",
-          "p": 9,
-          "b": 99
-        },
-        {
-          "title": "德川时代晚期和明治时代早期的日本",
-          "p": 10,
-          "b": 106
-        },
-        {
-          "title": "版画和书籍",
-          "p": 13,
-          "b": 139
-        },
-        {
-          "title": "羽饰、招牌、招贴",
-          "p": 14,
-          "b": 152
-        },
-        {
-          "title": "中国",
-          "p": 16,
-          "b": 169
-        },
-        {
-          "title": "中国工业化之初",
-          "p": 16,
-          "b": 170
-        },
-        {
-          "title": "印刷、出版、广告",
-          "p": 18,
-          "b": 194
-        },
-        {
-          "title": "广告",
-          "p": 19,
-          "b": 206
-        },
-        {
-          "title": "香港地区",
-          "p": 20,
-          "b": 214
-        },
-        {
-          "title": "奥斯曼土耳其帝国和阿拉伯世界",
-          "p": 21,
-          "b": 221
-        },
-        {
-          "title": "印刷、期刊和书法",
-          "p": 23,
-          "b": 246
-        },
-        {
-          "title": "波斯",
-          "p": 26,
-          "b": 274
-        },
-        {
-          "title": "参考文献",
-          "p": 26,
-          "b": 277
-        },
-        {
-          "title": "文献综述",
-          "p": 26,
-          "b": 278
-        },
-        {
-          "title": "著作",
-          "p": 28,
-          "b": 290
-        },
-        {
-          "title": "拉丁美洲",
-          "p": 28,
-          "b": 291
-        },
-        {
-          "title": "日本",
-          "p": 28,
-          "b": 298
-        },
-        {
-          "title": "中国",
-          "p": 29,
-          "b": 308
-        },
-        {
-          "title": "奥斯曼帝国",
-          "p": 29,
-          "b": 314
-        },
-        {
-          "title": "著作章节",
-          "p": 29,
-          "b": 325
-        },
-        {
-          "title": "论文",
-          "p": 30,
-          "b": 330
-        },
-        {
-          "title": "学位论文",
-          "p": 30,
-          "b": 340
-        },
-        {
-          "title": "网络资料",
-          "p": 30,
-          "b": 342
-        }
-      ]
-    },
-    "ch16": {
-      "match": "逐页渲染像素一致（0.35 倍）",
-      "title": "第16章亚非地区及前工业化国家",
-      "volume": 1,
-      "pdf": "世界设计史I_章节切分/第16章亚非地区及前工业化国家.pdf",
-      "sha256": "92bcd8e5265c99645adde1ed25efebd25d7bbf2aaf055a47596e2690fdf90f37",
-      "markdown_sha256": "44468d1ea29cf9658287d32a7ab1e0e2d9a982d31eac3a3790bbd6036223cf98",
-      "content_sha256": "7b2206247c75651aa042e3f3b8ffd1c6544627869df5b18c813e6eb9ffa95873",
-      "markdown_file": "第16章亚非地区及前工业化国家_解析/full.md",
-      "content_file": "44198071-e116-4bba-a7cf-d517a2dcecd8_content_list.json",
-      "base": "02解析结果",
-      "pages": 25,
-      "group": "book_world-design-history",
-      "blocks": 213,
-      "sections": [
-        {
-          "title": "第 16 章 亚非地区及前工业化国家 (1750—1900)",
-          "p": 1,
-          "b": 2
-        },
-        {
-          "title": "简介",
-          "p": 2,
-          "b": 3
-        },
-        {
-          "title": "印度",
-          "p": 2,
-          "b": 9
-        },
-        {
-          "title": "Railways of the Indian Empire.",
-          "p": 5,
-          "b": 37
-        },
-        {
-          "title": "印度的设计教育",
-          "p": 6,
-          "b": 45
-        },
-        {
-          "title": "会展",
-          "p": 8,
-          "b": 67
-        },
-        {
-          "title": "对工业化的兴趣",
-          "p": 9,
-          "b": 77
-        },
-        {
-          "title": "出版和广告",
-          "p": 11,
-          "b": 90
-        },
-        {
-          "title": "非洲",
-          "p": 14,
-          "b": 122
-        },
-        {
-          "title": "南非",
-          "p": 15,
-          "b": 138
-        },
-        {
-          "title": "殖民地图形",
-          "p": 16,
-          "b": 146
-        },
-        {
-          "title": "越南和荷属东印度群岛",
-          "p": 17,
-          "b": 157
-        },
-        {
-          "title": "越南",
-          "p": 17,
-          "b": 158
-        },
-        {
-          "title": "荷属东印度群岛",
-          "p": 18,
-          "b": 166
-        },
-        {
-          "title": "暹罗",
-          "p": 19,
-          "b": 177
-        },
-        {
-          "title": "参考文献",
-          "p": 22,
-          "b": 199
-        },
-        {
-          "title": "文献综述",
-          "p": 22,
-          "b": 200
-        },
-        {
-          "title": "著作",
-          "p": 23,
-          "b": 207
-        },
-        {
-          "title": "综合",
-          "p": 23,
-          "b": 208
-        },
-        {
-          "title": "印度",
-          "p": 24,
-          "b": 220
-        },
-        {
-          "title": "非洲",
-          "p": 24,
-          "b": 232
-        },
-        {
-          "title": "荷属东印度群岛",
-          "p": 24,
-          "b": 236
-        },
-        {
-          "title": "暹罗",
-          "p": 25,
-          "b": 241
-        },
-        {
-          "title": "著作章节",
-          "p": 25,
-          "b": 243
-        },
-        {
-          "title": "网络资料",
-          "p": 25,
-          "b": 246
-        }
-      ]
-    },
-    "ch17": {
-      "match": "逐页渲染像素一致（0.35 倍）",
-      "title": "第17章 欧美现代设计",
-      "volume": 1,
-      "pdf": "世界设计史I_章节切分/第17章 欧美现代设计.pdf",
-      "sha256": "9decd82715f0673f49e18d8a01122c525f4942405a8411dc2cc6d5d5ca72361b",
-      "markdown_sha256": "4eab29fdfbb801f73d271032cc83258bef78791d50909a69475a033b2fb6fb17",
-      "content_sha256": "6a7884d660a6d830e3851b8041fe25f1812c69cf2ff58598664f17cce5f230ee",
-      "markdown_file": "第17章 欧美现代设计_解析/full.md",
-      "content_file": "a3deb5f0-407b-461c-ba7c-6f93ab4e9eaf_content_list.json",
-      "base": "02解析结果",
-      "pages": 58,
-      "group": "book_world-design-history",
-      "blocks": 512,
-      "sections": [
-        {
-          "title": "简介",
-          "p": 2,
-          "b": 3
-        },
-        {
-          "title": "汽车与飞机",
-          "p": 3,
-          "b": 16
-        },
-        {
-          "title": "欧洲汽车的起源",
-          "p": 3,
-          "b": 17
-        },
-        {
-          "title": "早期美国汽车",
-          "p": 7,
-          "b": 53
-        },
-        {
-          "title": "亨利·福特与美式大规模生产",
-          "p": 8,
-          "b": 64
-        },
-        {
-          "title": "汽车设计的其他改进",
-          "p": 9,
-          "b": 75
-        },
-        {
-          "title": "飞机的发明",
-          "p": 10,
-          "b": 81
-        },
-        {
-          "title": "德国",
-          "p": 10,
-          "b": 87
-        },
-        {
-          "title": "德意志制造联盟及其影响",
-          "p": 10,
-          "b": 88
-        },
-        {
-          "title": "商业艺术",
-          "p": 18,
-          "b": 158
-        },
-        {
-          "title": "Dredolino et Dinko",
-          "p": 23,
-          "b": 209
-        },
-        {
-          "title": "法国",
-          "p": 25,
-          "b": 228
-        },
-        {
-          "title": "装饰与纯艺术之间的相互作用",
-          "p": 25,
-          "b": 229
-        },
-        {
-          "title": "英国",
-          "p": 30,
-          "b": 269
-        },
-        {
-          "title": "适用性",
-          "p": 30,
-          "b": 270
-        },
-        {
-          "title": "伦敦地铁、海报和排版",
-          "p": 33,
-          "b": 297
-        },
-        {
-          "title": "SKEGNESS",
-          "p": 33,
-          "b": 299
-        },
-        {
-          "title": "ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijk lmnopqrstuvwxyz £1234567890 &,,;:\"\"\"?!-\\*()",
-          "p": 35,
-          "b": 315
-        },
-        {
-          "title": "意大利",
-          "p": 35,
-          "b": 320
-        },
-        {
-          "title": "工业的发展",
-          "p": 35,
-          "b": 321
-        },
-        {
-          "title": "海报与排版",
-          "p": 38,
-          "b": 351
-        },
-        {
-          "title": "MASSIMO D'AZEGLIO DINAMOMETRI SICUREZZA ROMANI",
-          "p": 39,
-          "b": 356
-        },
-        {
-          "title": "批量生产与工艺品",
-          "p": 40,
-          "b": 371
-        },
-        {
-          "title": "斯堪的纳维亚",
-          "p": 40,
-          "b": 373
-        },
-        {
-          "title": "荷兰",
-          "p": 41,
-          "b": 380
-        },
-        {
-          "title": "俄罗斯",
-          "p": 41,
-          "b": 383
-        },
-        {
-          "title": "美国",
-          "p": 42,
-          "b": 390
-        },
-        {
-          "title": "科学的管理",
-          "p": 42,
-          "b": 391
-        },
-        {
-          "title": "审美标准的缺乏",
-          "p": 47,
-          "b": 432
-        },
-        {
-          "title": "广告、商业艺术以及印刷",
-          "p": 48,
-          "b": 442
-        },
-        {
-          "title": "插图",
-          "p": 49,
-          "b": 453
-        },
-        {
-          "title": "排版与印刷",
-          "p": 50,
-          "b": 461
-        },
-        {
-          "title": "参考文献",
-          "p": 52,
-          "b": 492
-        },
-        {
-          "title": "文献综述",
-          "p": 52,
-          "b": 493
-        },
-        {
-          "title": "著作",
-          "p": 55,
-          "b": 515
-        },
-        {
-          "title": "综合",
-          "p": 55,
-          "b": 516
-        },
-        {
-          "title": "德国",
-          "p": 56,
-          "b": 533
-        },
-        {
-          "title": "法国",
-          "p": 56,
-          "b": 550
-        },
-        {
-          "title": "英国",
-          "p": 57,
-          "b": 559
-        },
-        {
-          "title": "意大利",
-          "p": 57,
-          "b": 571
-        },
-        {
-          "title": "俄国",
-          "p": 57,
-          "b": 577
-        },
-        {
-          "title": "美国",
-          "p": 57,
-          "b": 579
-        },
-        {
-          "title": "论文",
-          "p": 58,
-          "b": 603
-        }
-      ]
-    },
-    "ch18": {
-      "match": "逐页渲染像素一致（0.35 倍）",
-      "title": "第18章 先锋派的艺术与文学",
-      "volume": 1,
-      "pdf": "世界设计史I_章节切分/第18章 先锋派的艺术与文学.pdf",
-      "sha256": "d878c04d96bac50ad7822612a83601d59c66f731f7121463855600748e2e8609",
-      "markdown_sha256": "47210d20ed6aea1da30c6f0043a1fcff95e34962d8a2065cb1bcfb4d7e7734c5",
-      "content_sha256": "78cc85e4058cd6f14dc2f76cafaaac8c143e72bf7589fe5e0320161c710d1eaa",
-      "markdown_file": "第18章 先锋派的艺术与文学_解析/full.md",
-      "content_file": "4dfedfcc-eba4-471a-a01b-3ed7be6faa2f_content_list.json",
-      "base": "02解析结果",
-      "pages": 30,
-      "group": "book_world-design-history",
-      "blocks": 348,
-      "sections": [
-        {
-          "title": "简介",
-          "p": 2,
-          "b": 3
-        },
-        {
-          "title": "表现主义",
-          "p": 4,
-          "b": 21
-        },
-        {
-          "title": "立体主义和俄耳甫斯主义",
-          "p": 6,
-          "b": 40
-        },
-        {
-          "title": "LE FIGARO",
-          "p": 13,
-          "b": 124
-        },
-        {
-          "title": "SOMMAIRE",
-          "p": 13,
-          "b": 127
-        },
-        {
-          "title": "PACUP 1.2 ST.3",
-          "p": 13,
-          "b": 128
-        },
-        {
-          "title": "PAGE 4, 5 ET 8",
-          "p": 13,
-          "b": 130
-        },
-        {
-          "title": "Le Futurisme",
-          "p": 13,
-          "b": 135
-        },
-        {
-          "title": "Manifesto da Futurisme",
-          "p": 13,
-          "b": 138
-        },
-        {
-          "title": "Les Courses",
-          "p": 13,
-          "b": 164
-        },
-        {
-          "title": "A Travers Paris",
-          "p": 13,
-          "b": 167
-        },
-        {
-          "title": "[Unreadable]",
-          "p": 13,
-          "b": 169
-        },
-        {
-          "title": "E. DE VILLIEMERANT Poulaire",
-          "p": 13,
-          "b": 173
-        },
-        {
-          "title": "1. 2014年1月1日",
-          "p": 13,
-          "b": 175
-        },
-        {
-          "title": "ARCHITECT",
-          "p": 13,
-          "b": 176
-        },
-        {
-          "title": "www.csc.com",
-          "p": 13,
-          "b": 184
-        },
-        {
-          "title": "LACERBA",
-          "p": 16,
-          "b": 220
-        },
-        {
-          "title": "俄国的未来主义",
-          "p": 18,
-          "b": 237
-        },
-        {
-          "title": "旋涡主义画派",
-          "p": 21,
-          "b": 266
-        },
-        {
-          "title": "达达主义",
-          "p": 22,
-          "b": 281
-        },
-        {
-          "title": "起源于苏黎世",
-          "p": 22,
-          "b": 282
-        },
-        {
-          "title": "纽约的杜尚与皮卡比亚",
-          "p": 24,
-          "b": 303
-        },
-        {
-          "title": "苏黎世达达主义的衰落",
-          "p": 26,
-          "b": 319
-        },
-        {
-          "title": "参考文献",
-          "p": 27,
-          "b": 326
-        },
-        {
-          "title": "文献综述",
-          "p": 27,
-          "b": 327
-        },
-        {
-          "title": "著作",
-          "p": 28,
-          "b": 338
-        },
-        {
-          "title": "综合",
-          "p": 28,
-          "b": 339
-        },
-        {
-          "title": "意大利未来主义",
-          "p": 30,
-          "b": 375
-        },
-        {
-          "title": "俄罗斯未来主义",
-          "p": 30,
-          "b": 383
-        },
-        {
-          "title": "旋涡主义画派",
-          "p": 30,
-          "b": 387
-        },
-        {
-          "title": "著作章节",
-          "p": 30,
-          "b": 389
-        }
-      ]
-    },
-    "ch19": {
-      "match": "逐页渲染像素一致（0.35 倍）",
-      "title": "第19章第一次世界大战",
-      "volume": 1,
-      "pdf": "世界设计史I_章节切分/第19章第一次世界大战.pdf",
-      "sha256": "2882f777d748a314cb015004cdc34a8aae886c84a184e0c93b3ad62fd857b232",
-      "markdown_sha256": "3064decca23f2723dea986ef4b8d11e1c7fe1608abec6f92e91e529ed7897a4b",
-      "content_sha256": "1364df1accdf34f9c35e3324923ad81abc773a41e845c59e4828b54d15ecae63",
-      "markdown_file": "第19章第一次世界大战_解析/full.md",
-      "content_file": "50ad2e92-1f2b-4327-88ac-4a31f978a824_content_list.json",
-      "base": "02解析结果",
-      "pages": 12,
-      "group": "book_world-design-history",
-      "blocks": 83,
-      "sections": [
-        {
-          "title": "简介",
-          "p": 2,
-          "b": 3
-        },
-        {
-          "title": "武器与火炮",
-          "p": 2,
-          "b": 7
-        },
-        {
-          "title": "海上战争",
-          "p": 3,
-          "b": 15
-        },
-        {
-          "title": "空中战争",
-          "p": 3,
-          "b": 18
-        },
-        {
-          "title": "宣传",
-          "p": 7,
-          "b": 49
-        },
-        {
-          "title": "参考文献",
-          "p": 11,
-          "b": 80
-        },
-        {
-          "title": "文献综述",
-          "p": 11,
-          "b": 81
-        },
-        {
-          "title": "著作",
-          "p": 11,
-          "b": 85
-        },
-        {
-          "title": "论文",
-          "p": 12,
-          "b": 96
-        },
-        {
-          "title": "网络资料",
-          "p": 12,
-          "b": 98
-        }
-      ]
-    },
-    "ch20": {
-      "match": "逐页渲染像素一致（0.35 倍）",
-      "title": "第20章苏联",
-      "volume": 2,
-      "pdf": "世界设计史II_章节切分/第20章苏联.pdf",
-      "sha256": "686e0c1ed79417ae087dc53849735302813530f7fcd35b712a99815c3bc23573",
-      "markdown_sha256": "540b5c6998b7569315bb3773291b60506aa8bad257b6720b004f580047ab0bd2",
-      "content_sha256": "8904befe03bb5373c9b43c1069f0058d5c1085f844bfde26fbc34e7a4b966f07",
-      "markdown_file": "第20章苏联_解析/full.md",
-      "content_file": "e134849d-707f-43bd-b4e1-67e5355dd19e_content_list.json",
-      "base": "02解析结果",
-      "pages": 33,
-      "group": "book_world-design-history",
-      "blocks": 256,
-      "sections": [
-        {
-          "title": "1905 年革命",
-          "p": 2,
-          "b": 3
-        },
-        {
-          "title": "十月革命与内战",
-          "p": 3,
-          "b": 14
-        },
-        {
-          "title": "维特伯斯克艺术学院",
-          "p": 8,
-          "b": 58
-        },
-        {
-          "title": "艺术部、人民教育委员会",
-          "p": 10,
-          "b": 74
-        },
-        {
-          "title": "1921—1928年新经济政策(NEP)",
-          "p": 12,
-          "b": 95
-        },
-        {
-          "title": "莫斯科高等艺术暨技术学院",
-          "p": 13,
-          "b": 103
-        },
-        {
-          "title": "服装、家具和陶瓷",
-          "p": 15,
-          "b": 125
-        },
-        {
-          "title": "电影、戏剧和展览",
-          "p": 17,
-          "b": 145
-        },
-        {
-          "title": "交通运输",
-          "p": 20,
-          "b": 169
-        },
-        {
-          "title": "广告和包装",
-          "p": 21,
-          "b": 178
-        },
-        {
-          "title": "书籍和杂志",
-          "p": 24,
-          "b": 205
-        },
-        {
-          "title": "ПРО ЭТО",
-          "p": 26,
-          "b": 221
-        },
-        {
-          "title": "参考文献",
-          "p": 29,
-          "b": 243
-        },
-        {
-          "title": "文献综述",
-          "p": 29,
-          "b": 244
-        },
-        {
-          "title": "著作",
-          "p": 31,
-          "b": 256
-        }
-      ]
-    },
-    "ch21": {
-      "match": "逐页渲染像素一致（0.35 倍）",
-      "title": "第21章魏玛德国",
-      "volume": 2,
-      "pdf": "世界设计史II_章节切分/第21章魏玛德国.pdf",
-      "sha256": "2dc9fa1a385d3439f893f236985efb381087b7c1a59376049234ee94bbafb6f3",
-      "markdown_sha256": "260b91eb09aed66d8bbeaef888214314de2ee2f7bf5591bcc123961019a44c4d",
-      "content_sha256": "ee99dc17b5e768295ae983972c74f885a85a4d01f673cb2a1b32a9f12020fb8c",
-      "markdown_file": "第21章魏玛德国_解析/full.md",
-      "content_file": "b066ef12-e376-4261-9e77-9591a4249c0b_content_list.json",
-      "base": "02解析结果",
-      "pages": 44,
-      "group": "book_world-design-history",
-      "blocks": 359,
-      "sections": [
-        {
-          "title": "简介",
-          "p": 2,
-          "b": 3
-        },
-        {
-          "title": "制造联盟，艺术委员会和十一月学社",
-          "p": 3,
-          "b": 13
-        },
-        {
-          "title": "前卫艺术：达达主义与构成派",
-          "p": 4,
-          "b": 23
-        },
-        {
-          "title": "魏玛时期的包豪斯",
-          "p": 10,
-          "b": 76
-        },
-        {
-          "title": "合理化设计和更新生产力",
-          "p": 14,
-          "b": 119
-        },
-        {
-          "title": "国产货",
-          "p": 15,
-          "b": 126
-        },
-        {
-          "title": "德绍及柏林时期的包豪斯",
-          "p": 18,
-          "b": 162
-        },
-        {
-          "title": "格罗皮乌斯时代",
-          "p": 18,
-          "b": 163
-        },
-        {
-          "title": "迈耶时期",
-          "p": 22,
-          "b": 202
-        },
-        {
-          "title": "米斯时代",
-          "p": 23,
-          "b": 212
-        },
-        {
-          "title": "其他设计院校",
-          "p": 23,
-          "b": 215
-        },
-        {
-          "title": "建筑与新室内",
-          "p": 24,
-          "b": 227
-        },
-        {
-          "title": "资本主义广告、大众传播媒体和共产主义宣传",
-          "p": 28,
-          "b": 267
-        },
-        {
-          "title": "商业艺术",
-          "p": 29,
-          "b": 274
-        },
-        {
-          "title": "字体设计",
-          "p": 32,
-          "b": 301
-        },
-        {
-          "title": "新版式",
-          "p": 33,
-          "b": 313
-        },
-        {
-          "title": "画报出版社",
-          "p": 35,
-          "b": 333
-        },
-        {
-          "title": "左翼平面设计",
-          "p": 36,
-          "b": 343
-        },
-        {
-          "title": "ADOLF-DER ÜBERMENSCH",
-          "p": 39,
-          "b": 366
-        },
-        {
-          "title": "参考文献",
-          "p": 40,
-          "b": 371
-        },
-        {
-          "title": "文献综述",
-          "p": 40,
-          "b": 372
-        },
-        {
-          "title": "著作",
-          "p": 42,
-          "b": 386
-        }
-      ]
-    },
-    "ch22": {
-      "match": "逐页渲染像素一致（0.35 倍）",
-      "title": "第22章法国",
-      "volume": 2,
-      "pdf": "世界设计史II_章节切分/第22章法国.pdf",
-      "sha256": "113caea28fc19c225d2ff92f486186fbbf748d170ec9c10858c47deff5d52da1",
-      "markdown_sha256": "0956482c9327aa49c7807f183885d3e62c76800ed923ba9e8599569d1ae306d5",
-      "content_sha256": "59366cc8e258a8db4dff421d626319aa2bce7e83da8fcb8e77851cbc80ab3d80",
-      "markdown_file": "第22章法国_解析/full.md",
-      "content_file": "fca8cb96-2676-4be1-afae-1a8c2a0c3ba8_content_list.json",
-      "base": "02解析结果",
-      "pages": 34,
-      "group": "book_world-design-history",
-      "blocks": 262,
-      "sections": [
-        {
-          "title": "简介",
-          "p": 2,
-          "b": 3
-        },
-        {
-          "title": "法国风格派先锋艺术",
-          "p": 7,
-          "b": 50
-        },
-        {
-          "title": "荷兰风格派",
-          "p": 7,
-          "b": 51
-        },
-        {
-          "title": "新精神和纯粹主义",
-          "p": 8,
-          "b": 60
-        },
-        {
-          "title": "达达主义",
-          "p": 9,
-          "b": 73
-        },
-        {
-          "title": "艺术家 - 装饰家协会和现代艺术联盟",
-          "p": 10,
-          "b": 83
-        },
-        {
-          "title": "家居艺术沙龙",
-          "p": 14,
-          "b": 113
-        },
-        {
-          "title": "火车、汽车和飞机",
-          "p": 15,
-          "b": 124
-        },
-        {
-          "title": "国际殖民地展览",
-          "p": 19,
-          "b": 161
-        },
-        {
-          "title": "海洋大客轮",
-          "p": 21,
-          "b": 173
-        },
-        {
-          "title": "1937年巴黎展",
-          "p": 23,
-          "b": 190
-        },
-        {
-          "title": "平面设计",
-          "p": 23,
-          "b": 194
-        },
-        {
-          "title": "杂志和广告",
-          "p": 23,
-          "b": 195
-        },
-        {
-          "title": "IL A GAGNÉ!",
-          "p": 25,
-          "b": 209
-        },
-        {
-          "title": "商标和标志",
-          "p": 27,
-          "b": 239
-        },
-        {
-          "title": "平面设计和排版",
-          "p": 28,
-          "b": 249
-        },
-        {
-          "title": "参考文献",
-          "p": 32,
-          "b": 275
-        },
-        {
-          "title": "文献综述",
-          "p": 32,
-          "b": 276
-        },
-        {
-          "title": "著作",
-          "p": 32,
-          "b": 280
-        }
-      ]
-    },
-    "ch23": {
-      "match": "逐页渲染像素一致（0.35 倍）",
-      "title": "第23章英国",
-      "volume": 2,
-      "pdf": "世界设计史II_章节切分/第23章英国.pdf",
-      "sha256": "ea0fe5f1b134c16e9a7dad86feb77edb4cfbf82d26877668d518845e7f19badd",
-      "markdown_sha256": "aa4df6205404ae70f9d3525c68a56c4b26c1331c3a4dfa2a728b87bfc79270e0",
-      "content_sha256": "597b1b929b0a1cc868acbed0ae9d6139876dae71f32fcccb18202b15222deec5",
-      "markdown_file": "第23章英国_解析/full.md",
-      "content_file": "910b332b-ca40-4b8e-a3ce-fecf11004136_content_list.json",
-      "base": "02解析结果",
-      "pages": 38,
-      "group": "book_world-design-history",
-      "blocks": 325,
-      "sections": [
-        {
-          "title": "室内设计的状况",
-          "p": 3,
-          "b": 12
-        },
-        {
-          "title": "英国现代主义设计的开端",
-          "p": 7,
-          "b": 46
-        },
-        {
-          "title": "戈雷尔报告及其影响",
-          "p": 9,
-          "b": 65
-        },
-        {
-          "title": "现代主义运动继续",
-          "p": 10,
-          "b": 75
-        },
-        {
-          "title": "现代主义和工业艺术传统",
-          "p": 13,
-          "b": 100
-        },
-        {
-          "title": "交通",
-          "p": 17,
-          "b": 140
-        },
-        {
-          "title": "汽车",
-          "p": 17,
-          "b": 141
-        },
-        {
-          "title": "铁路",
-          "p": 20,
-          "b": 171
-        },
-        {
-          "title": "英国大型客轮",
-          "p": 23,
-          "b": 196
-        },
-        {
-          "title": "帝国航空",
-          "p": 24,
-          "b": 208
-        },
-        {
-          "title": "平面设计",
-          "p": 26,
-          "b": 228
-        },
-        {
-          "title": "排版印刷",
-          "p": 26,
-          "b": 229
-        },
-        {
-          "title": "Aa Bb Cc Dd Ee Ff Gg Hh li JJj Kk Ll Mm Nn Oo Pp Qq RRr Ss Tt Uu Vv Ww Xx & Yy Zz 1234567890!?",
-          "p": 27,
-          "b": 239
-        },
-        {
-          "title": "ABCDEFGHIJKLMNOPQRSTUVWXYZ 890?!£ abcdefghjklmnopqrstuvwxyz ABCDEGHKMNQRSTUWY",
-          "p": 28,
-          "b": 252
-        },
-        {
-          "title": "广告与平面设计",
-          "p": 28,
-          "b": 259
-        },
-        {
-          "title": "CHRYSLER65",
-          "p": 29,
-          "b": 265
-        },
-        {
-          "title": "GUINNESS",
-          "p": 32,
-          "b": 294
-        },
-        {
-          "title": "参考文献",
-          "p": 33,
-          "b": 301
-        },
-        {
-          "title": "文献综述",
-          "p": 33,
-          "b": 302
-        },
-        {
-          "title": "参考书目",
-          "p": 35,
-          "b": 321
-        },
-        {
-          "title": "章节中的参考书目",
-          "p": 36,
-          "b": 358
-        },
-        {
-          "title": "参考论文",
-          "p": 37,
-          "b": 375
-        }
-      ]
-    },
-    "ch26": {
-      "match": "逐页渲染像素一致（0.35 倍）",
-      "title": "第26章 斯堪的纳维亚",
-      "volume": 2,
-      "pdf": "世界设计史II_章节切分/第26章 斯堪的纳维亚.pdf",
-      "sha256": "628e389b8210fa252730cd1bf7b6f7a7a2ef398d7577e1d7a23858f7795f0696",
-      "markdown_sha256": "4a5ccd72bab3719417b6196d7c856720237f2d848c357988145edf7c23542f35",
-      "content_sha256": "c1eb37259a2fc12de1a6abf29d220de7a401bd53df40e838c2de04aca2ee33f6",
-      "markdown_file": "第26章 斯堪的纳维亚_解析/full.md",
-      "content_file": "e2426edf-d4c5-428d-a2dc-0a3b99528f7d_content_list.json",
-      "base": "02解析结果",
-      "pages": 32,
-      "group": "book_world-design-history",
-      "blocks": 266,
-      "sections": [
-        {
-          "title": "简介",
-          "p": 2,
-          "b": 3
-        },
-        {
-          "title": "丹麦",
-          "p": 9,
-          "b": 73
-        },
-        {
-          "title": "家居用品及家具",
-          "p": 9,
-          "b": 74
-        },
-        {
-          "title": "工业化产品",
-          "p": 11,
-          "b": 98
-        },
-        {
-          "title": "商店与展厅",
-          "p": 12,
-          "b": 107
-        },
-        {
-          "title": "挪威",
-          "p": 13,
-          "b": 115
-        },
-        {
-          "title": "芬兰",
-          "p": 15,
-          "b": 130
-        },
-        {
-          "title": "芬兰工艺意识形态的起源",
-          "p": 15,
-          "b": 131
-        },
-        {
-          "title": "从工艺品到大批量生产",
-          "p": 16,
-          "b": 142
-        },
-        {
-          "title": "奥托（Aaltos）和阿尔泰克（Artek）",
-          "p": 20,
-          "b": 180
-        },
-        {
-          "title": "斯堪的纳维亚平面设计：广告和书籍艺术",
-          "p": 24,
-          "b": 215
-        },
-        {
-          "title": "参考文献",
-          "p": 29,
-          "b": 259
-        },
-        {
-          "title": "文献综述",
-          "p": 29,
-          "b": 260
-        },
-        {
-          "title": "著作",
-          "p": 30,
-          "b": 270
-        },
-        {
-          "title": "综合",
-          "p": 30,
-          "b": 271
-        },
-        {
-          "title": "瑞典",
-          "p": 31,
-          "b": 279
-        },
-        {
-          "title": "丹麦",
-          "p": 31,
-          "b": 284
-        },
-        {
-          "title": "挪威",
-          "p": 31,
-          "b": 287
-        },
-        {
-          "title": "芬兰",
-          "p": 31,
-          "b": 289
-        },
-        {
-          "title": "书目章节",
-          "p": 31,
-          "b": 295
-        },
-        {
-          "title": "论文",
-          "p": 32,
-          "b": 302
-        },
-        {
-          "title": "学位论文",
-          "p": 32,
-          "b": 313
-        }
-      ]
-    },
-    "ch30": {
-      "match": "逐页渲染像素一致（0.35 倍）",
-      "title": "第30章 拉丁美洲：智利、阿根廷",
-      "volume": 2,
-      "pdf": "世界设计史II_章节切分/第30章 拉丁美洲：智利、阿根廷.pdf",
-      "sha256": "dc54eb232b4824e8939a2a540c1651ae0be942e8838921786fa993588dfcb827",
-      "markdown_sha256": "736932462b4339853160d282a20f037f2151d5e0d4d5d48c514f651577b811ee",
-      "content_sha256": "4a816574345b74319216e71e7db7795288f26b84abbb939ba1943c6740468811",
-      "markdown_file": "第30章 拉丁美洲：智利、阿根廷_解析/full.md",
-      "content_file": "c250acf3-6ed7-494b-ab56-e752e96ae41c_content_list.json",
-      "base": "02解析结果",
-      "pages": 43,
-      "group": "book_world-design-history",
-      "blocks": 394,
-      "sections": [
-        {
-          "title": "智利",
-          "p": 2,
-          "b": 4
-        },
-        {
-          "title": "私营企业的出现",
-          "p": 3,
-          "b": 19
-        },
-        {
-          "title": "政府对工业的支持",
-          "p": 5,
-          "b": 37
-        },
-        {
-          "title": "行业和应用艺术教育",
-          "p": 6,
-          "b": 49
-        },
-        {
-          "title": "平面设计",
-          "p": 9,
-          "b": 75
-        },
-        {
-          "title": "印刷和排版",
-          "p": 9,
-          "b": 76
-        },
-        {
-          "title": "期刊和书籍",
-          "p": 9,
-          "b": 79
-        },
-        {
-          "title": "广告、标识、海报",
-          "p": 13,
-          "b": 112
-        },
-        {
-          "title": "左翼图形",
-          "p": 16,
-          "b": 141
-        },
-        {
-          "title": "阿根廷",
-          "p": 17,
-          "b": 150
-        },
-        {
-          "title": "商业艺术、广告和出版",
-          "p": 21,
-          "b": 189
-        },
-        {
-          "title": "插图杂志和报纸",
-          "p": 21,
-          "b": 190
-        },
-        {
-          "title": "广告",
-          "p": 23,
-          "b": 208
-        },
-        {
-          "title": "书籍设计",
-          "p": 24,
-          "b": 224
-        },
-        {
-          "title": "哥伦比亚",
-          "p": 25,
-          "b": 236
-        },
-        {
-          "title": "工业化的初步努力",
-          "p": 25,
-          "b": 237
-        },
-        {
-          "title": "1910 年独立百年",
-          "p": 27,
-          "b": 253
-        },
-        {
-          "title": "进一步的工业化",
-          "p": 28,
-          "b": 261
-        },
-        {
-          "title": "手工艺人培训",
-          "p": 28,
-          "b": 266
-        },
-        {
-          "title": "平面设计",
-          "p": 28,
-          "b": 269
-        },
-        {
-          "title": "委内瑞拉",
-          "p": 31,
-          "b": 296
-        },
-        {
-          "title": "政治经济发展",
-          "p": 31,
-          "b": 297
-        },
-        {
-          "title": "平面设计",
-          "p": 33,
-          "b": 313
-        },
-        {
-          "title": "杂志、报纸和书籍",
-          "p": 33,
-          "b": 314
-        },
-        {
-          "title": "广告",
-          "p": 34,
-          "b": 329
-        },
-        {
-          "title": "乌拉圭",
-          "p": 35,
-          "b": 339
-        },
-        {
-          "title": "548 美术圈",
-          "p": 36,
-          "b": 347
-        },
-        {
-          "title": "地域主义及其反对意见",
-          "p": 36,
-          "b": 352
-        },
-        {
-          "title": "工业学校",
-          "p": 37,
-          "b": 360
-        },
-        {
-          "title": "平面设计",
-          "p": 38,
-          "b": 373
-        },
-        {
-          "title": "杂志",
-          "p": 39,
-          "b": 381
-        },
-        {
-          "title": "书籍和文学刊物",
-          "p": 39,
-          "b": 385
-        },
-        {
-          "title": "图书",
-          "p": 41,
-          "b": 398
-        },
-        {
-          "title": "智利",
-          "p": 41,
-          "b": 399
-        },
-        {
-          "title": "阿根廷",
-          "p": 42,
-          "b": 418
-        },
-        {
-          "title": "哥伦比亚",
-          "p": 42,
-          "b": 429
-        },
-        {
-          "title": "委内瑞拉",
-          "p": 43,
-          "b": 433
-        },
-        {
-          "title": "乌拉圭",
-          "p": 43,
-          "b": 438
-        },
-        {
-          "title": "文章",
-          "p": 43,
-          "b": 441
-        }
-      ]
-    },
-    "ch33": {
-      "match": "逐页渲染像素一致（0.35 倍）",
-      "title": "第33章非洲",
-      "volume": 2,
-      "pdf": "世界设计史II_章节切分/第33章非洲.pdf",
-      "sha256": "7c27dc7df0814529bc2dfcdc7f498d924af4cca88f5813d53810ce5916cf3555",
-      "markdown_sha256": "237865e32ec464bc4a37549f1b0c9b0ab0c861242a56d0bf8d00889e9c4e52b8",
-      "content_sha256": "db454c43043173c796bdebd12192193ec0f1e1740783c3bb5cbd986c2e550dfc",
-      "markdown_file": "第33章非洲_解析/full.md",
-      "content_file": "37bf8ca3-2749-413b-9400-300b6869647f_content_list.json",
-      "base": "02解析结果",
-      "pages": 46,
-      "group": "book_world-design-history",
-      "blocks": 444,
-      "sections": [
-        {
-          "title": "简介",
-          "p": 2,
-          "b": 3
-        },
-        {
-          "title": "东非与西非：从手工业到制造业",
-          "p": 4,
-          "b": 28
-        },
-        {
-          "title": "手工业的实践",
-          "p": 4,
-          "b": 29
-        },
-        {
-          "title": "手工艺学校",
-          "p": 8,
-          "b": 68
-        },
-        {
-          "title": "制造业的努力",
-          "p": 10,
-          "b": 90
-        },
-        {
-          "title": "法属北非：工艺品和商业",
-          "p": 13,
-          "b": 117
-        },
-        {
-          "title": "意大利属北非：殖民者和殖民化",
-          "p": 16,
-          "b": 148
-        },
-        {
-          "title": "704 · 南非",
-          "p": 19,
-          "b": 178
-        },
-        {
-          "title": "脚本和音节",
-          "p": 23,
-          "b": 220
-        },
-        {
-          "title": "报纸和杂志",
-          "p": 26,
-          "b": 250
-        },
-        {
-          "title": "广告、标志和包装",
-          "p": 29,
-          "b": 278
-        },
-        {
-          "title": "旅游图形",
-          "p": 31,
-          "b": 297
-        },
-        {
-          "title": "欧洲广告中的非洲人形象",
-          "p": 35,
-          "b": 341
-        },
-        {
-          "title": "参考文献",
-          "p": 38,
-          "b": 362
-        },
-        {
-          "title": "文献综述",
-          "p": 38,
-          "b": 363
-        },
-        {
-          "title": "著作",
-          "p": 40,
-          "b": 378
-        },
-        {
-          "title": "综述",
-          "p": 40,
-          "b": 379
-        },
-        {
-          "title": "英属非洲",
-          "p": 42,
-          "b": 424
-        },
-        {
-          "title": "法属非洲",
-          "p": 43,
-          "b": 444
-        },
-        {
-          "title": "意大利属非洲",
-          "p": 44,
-          "b": 455
-        },
-        {
-          "title": "葡萄牙属非洲",
-          "p": 44,
-          "b": 464
-        },
-        {
-          "title": "南非",
-          "p": 44,
-          "b": 466
-        },
-        {
-          "title": "著作章节",
-          "p": 45,
-          "b": 478
-        },
-        {
-          "title": "文章",
-          "p": 46,
-          "b": 492
-        }
-      ]
-    },
-    "ch34": {
-      "match": "逐页渲染像素一致（0.35 倍）",
-      "title": "第34章 亚洲：印度、缅甸及其他地区",
-      "volume": 2,
-      "pdf": "世界设计史II_章节切分/第34章 亚洲：印度、缅甸及其他地区.pdf",
-      "sha256": "91221c6b9d0a35d33cdff4e4395d0e407f39a34d1306d4d8d7225927e9e40c50",
-      "markdown_sha256": "eef9aba56c8fe307bcca9e34b8734147d77eaba71ab5846806e6ba491b2922d3",
-      "content_sha256": "c2e79431c5dc96c24ecbf64f8cf2f4354a68b94e7e8613764953d0896778c46e",
-      "markdown_file": "第34章 亚洲：印度、缅甸及其他地区_解析/full.md",
-      "content_file": "a6432a41-b443-4a4d-97b5-3ae39da4a617_content_list.json",
-      "base": "02解析结果",
-      "pages": 29,
-      "group": "book_world-design-history",
-      "blocks": 273,
-      "sections": [
-        {
-          "title": "简介",
-          "p": 2,
-          "b": 3
-        },
-        {
-          "title": "印度",
-          "p": 2,
-          "b": 7
-        },
-        {
-          "title": "手工业角色",
-          "p": 2,
-          "b": 8
-        },
-        {
-          "title": "抵制英国货运动",
-          "p": 4,
-          "b": 29
-        },
-        {
-          "title": "东方学专家和手工浪漫主义",
-          "p": 5,
-          "b": 42
-        },
-        {
-          "title": "国外设计师和印度消费者",
-          "p": 7,
-          "b": 61
-        },
-        {
-          "title": "甘地与“印度土布”的政治",
-          "p": 9,
-          "b": 77
-        },
-        {
-          "title": "工业化：英国政策",
-          "p": 10,
-          "b": 91
-        },
-        {
-          "title": "工业化：印度的回应",
-          "p": 12,
-          "b": 110
-        },
-        {
-          "title": "版式、印刷以及广告",
-          "p": 14,
-          "b": 132
-        },
-        {
-          "title": "广告",
-          "p": 15,
-          "b": 141
-        },
-        {
-          "title": "এ, এচ, জহরের অভিবাদন সহ প্রীতি উপহার।",
-          "p": 16,
-          "b": 149
-        },
-        {
-          "title": "印度的电影海报",
-          "p": 19,
-          "b": 177
-        },
-        {
-          "title": "缅甸",
-          "p": 21,
-          "b": 193
-        },
-        {
-          "title": "其他地区",
-          "p": 22,
-          "b": 200
-        },
-        {
-          "title": "参考书目",
-          "p": 24,
-          "b": 216
-        },
-        {
-          "title": "文献综述",
-          "p": 24,
-          "b": 217
-        },
-        {
-          "title": "专著",
-          "p": 26,
-          "b": 229
-        },
-        {
-          "title": "摘录",
-          "p": 28,
-          "b": 287
-        },
-        {
-          "title": "论文",
-          "p": 28,
-          "b": 293
-        },
-        {
-          "title": "学位论文",
-          "p": 29,
-          "b": 306
-        }
-      ]
-    },
-    "ch35": {
-      "match": "逐页渲染像素一致（0.35 倍）",
-      "title": "第35章亚洲：中国和暹罗",
-      "volume": 2,
-      "pdf": "世界设计史II_章节切分/第35章亚洲：中国和暹罗.pdf",
-      "sha256": "646e94c296812eced144d1cb0f69754c9fcc950dc448ded7789d5789031a7c25",
-      "markdown_sha256": "ccbeb138bdfdc26d6fd7f5e767abe90e15ed75bc5559bee5f1a2057da5c87eb3",
-      "content_sha256": "68d4da29a836c646483571d58521a1675d7f99de0488c07e5cc5d64aa8b7a5b1",
-      "markdown_file": "第35章亚洲：中国和暹罗_解析/full.md",
-      "content_file": "9dc40677-6c40-4e0c-86f3-a17066b78acd_content_list.json",
-      "base": "02解析结果",
-      "pages": 31,
-      "group": "book_world-design-history",
-      "blocks": 306,
-      "sections": [
-        {
-          "title": "简介",
-          "p": 2,
-          "b": 3
-        },
-        {
-          "title": "中国",
-          "p": 3,
-          "b": 19
-        },
-        {
-          "title": "手工艺、早期工业化及早期设计",
-          "p": 3,
-          "b": 20
-        },
-        {
-          "title": "艺术教育及 1925 年国际装饰艺术博览会",
-          "p": 5,
-          "b": 43
-        },
-        {
-          "title": "摩登上海",
-          "p": 7,
-          "b": 58
-        },
-        {
-          "title": "国货运动",
-          "p": 8,
-          "b": 72
-        },
-        {
-          "title": "广告",
-          "p": 9,
-          "b": 83
-        },
-        {
-          "title": "出版业",
-          "p": 14,
-          "b": 137
-        },
-        {
-          "title": "期刊杂志",
-          "p": 14,
-          "b": 139
-        },
-        {
-          "title": "出版业和五四运动",
-          "p": 16,
-          "b": 162
-        },
-        {
-          "title": "版式与字体",
-          "p": 19,
-          "b": 192
-        },
-        {
-          "title": "漫画和讽刺期刊",
-          "p": 20,
-          "b": 198
-        },
-        {
-          "title": "新兴版画运动和宣传画",
-          "p": 21,
-          "b": 211
-        },
-        {
-          "title": "暹罗",
-          "p": 22,
-          "b": 221
-        },
-        {
-          "title": "手工艺与经济",
-          "p": 22,
-          "b": 222
-        },
-        {
-          "title": "平面设计",
-          "p": 24,
-          "b": 237
-        },
-        {
-          "title": "参考书目",
-          "p": 26,
-          "b": 252
-        },
-        {
-          "title": "文献综述",
-          "p": 26,
-          "b": 253
-        },
-        {
-          "title": "著作",
-          "p": 28,
-          "b": 268
-        },
-        {
-          "title": "综合",
-          "p": 28,
-          "b": 269
-        },
-        {
-          "title": "中国",
-          "p": 28,
-          "b": 272
-        },
-        {
-          "title": "暹罗及东南亚",
-          "p": 30,
-          "b": 324
-        },
-        {
-          "title": "摘录",
-          "p": 30,
-          "b": 328
-        },
-        {
-          "title": "论文",
-          "p": 31,
-          "b": 336
-        },
-        {
-          "title": "网络资料",
-          "p": 31,
-          "b": 340
-        }
-      ]
-    },
-    "ch36": {
-      "match": "逐页渲染像素一致（0.35 倍）",
-      "title": "第36章亚洲：日本",
-      "volume": 2,
-      "pdf": "世界设计史II_章节切分/第36章亚洲：日本.pdf",
-      "sha256": "8b44e93a6c3d5037716d006396240b82c6e306f894e7b26cd230c7a2d6bea2a4",
-      "markdown_sha256": "b648e24ecf4e5de9a9bf64547e5ba19694a90e97a7317b68cef31e92d3abbc3f",
-      "content_sha256": "eb989fd59411998839eeb2dbd2486d0b932b9e92dc88f1b9dfd92a422f50ffb4",
-      "markdown_file": "第36章亚洲：日本_解析/full.md",
-      "content_file": "d9e7caf3-7d51-4883-a75c-b3cbbd287732_content_list.json",
-      "base": "02解析结果",
-      "pages": 50,
-      "group": "book_world-design-history",
-      "blocks": 446,
-      "sections": [
-        {
-          "title": "简介",
-          "p": 2,
-          "b": 3
-        },
-        {
-          "title": "发展设计的策略",
-          "p": 3,
-          "b": 13
-        },
-        {
-          "title": "法国的影响",
-          "p": 4,
-          "b": 21
-        },
-        {
-          "title": "工业合理化运动",
-          "p": 5,
-          "b": 32
-        },
-        {
-          "title": "生活方式改革和西式产品",
-          "p": 9,
-          "b": 70
-        },
-        {
-          "title": "民间艺术和新兴民间艺术",
-          "p": 11,
-          "b": 92
-        },
-        {
-          "title": "重工业和交通",
-          "p": 13,
-          "b": 110
-        },
-        {
-          "title": "平面设计",
-          "p": 18,
-          "b": 156
-        },
-        {
-          "title": "平面设计的诞生",
-          "p": 19,
-          "b": 168
-        },
-        {
-          "title": "愛して頂載 ピックダ-民謠曲I",
-          "p": 21,
-          "b": 181
-        },
-        {
-          "title": "美人画海报",
-          "p": 22,
-          "b": 190
-        },
-        {
-          "title": "美术设计的成熟期",
-          "p": 24,
-          "b": 214
-        },
-        {
-          "title": "前卫和无产阶级美术",
-          "p": 28,
-          "b": 252
-        },
-        {
-          "title": "maVo",
-          "p": 29,
-          "b": 259
-        },
-        {
-          "title": "广告和出版物中的摄影",
-          "p": 31,
-          "b": 278
-        },
-        {
-          "title": "島津又スキノ新作品展覧會 5月56日於札幌駅前ブランドホテル2階大宴會場",
-          "p": 33,
-          "b": 297
-        },
-        {
-          "title": "海外的日本人",
-          "p": 34,
-          "b": 313
-        },
-        {
-          "title": "参考文献",
-          "p": 44,
-          "b": 406
-        },
-        {
-          "title": "文献综述",
-          "p": 44,
-          "b": 407
-        },
-        {
-          "title": "著作",
-          "p": 46,
-          "b": 424
-        },
-        {
-          "title": "著作章节",
-          "p": 48,
-          "b": 476
-        },
-        {
-          "title": "文章和会议论文",
-          "p": 49,
-          "b": 485
-        },
-        {
-          "title": "论文",
-          "p": 49,
-          "b": 501
-        },
-        {
-          "title": "网络",
-          "p": 50,
-          "b": 505
-        }
-      ]
-    },
-    "v1-个人附记": {
-      "match": "逐页渲染像素一致（0.35 倍）",
-      "title": "4个人附记",
-      "volume": 1,
-      "pdf": "世界设计史I_章节切分/4个人附记.pdf",
-      "sha256": "de1246addd73d15ddab83462860c099e7b5901ad913f9d41ca5ee02f0ac78780",
-      "markdown_sha256": "5754be4c6012fd2c157c7e12ddd85ec066141d3b98c6d1be6bb31d9d7b7881d7",
-      "content_sha256": "6deff1be350c5e89c4705f5af938a5f478c98d4396ab88b897d98267a1ec15de",
-      "markdown_file": "4个人附记_解析/full.md",
-      "content_file": "0f09f60f-5bd3-4b1c-a234-5435fac5e5d8_content_list.json",
-      "base": "02解析结果",
-      "pages": 7,
-      "group": "book_world-design-history",
-      "blocks": 45,
-      "sections": [
-        {
-          "title": "个人附记",
-          "p": 1,
-          "b": 1
-        },
-        {
-          "title": "有关世界设计史的研究",
-          "p": 2,
-          "b": 10
-        },
-        {
-          "title": "当下和未来的设计",
-          "p": 3,
-          "b": 22
-        }
-      ]
-    },
-    "v1-主编序作者序": {
-      "match": "逐页渲染像素一致（0.35 倍）",
-      "title": "2主编序作者序",
-      "volume": 1,
-      "pdf": "世界设计史I_章节切分/2主编序作者序.pdf",
-      "sha256": "bd580ee4d15c0b7cb6ff5bfb6c53f207e69ea3280d6f53464d0727a9a914fa4e",
-      "markdown_sha256": "4158e68df51869cfe18f6dcfd171087201965d00ca4956165c35edf8ea45eb5f",
-      "content_sha256": "2710739992b62171077ece05a538ae61ece800598246af89603283ea2bd86f9c",
-      "markdown_file": "2主编序作者序_解析/full.md",
-      "content_file": "e9a64018-73c6-492c-9463-86b4633688e9_content_list.json",
-      "base": "02解析结果",
-      "pages": 5,
-      "group": "book_world-design-history",
-      "blocks": 31,
-      "sections": [
-        {
-          "title": "主编序",
-          "p": 1,
-          "b": 1
-        }
-      ]
-    },
-    "v1-总论": {
-      "match": "逐页渲染像素一致（0.35 倍）",
-      "title": "3总论",
-      "volume": 1,
-      "pdf": "世界设计史I_章节切分/3总论.pdf",
-      "sha256": "e2a91fee6ef08ca069343252ea28495b0b204208b79ac35b2a27942d4fd96ed7",
-      "markdown_sha256": "0e2be7fbcaef80731ddc9364abebf83223673bfc3687bf58dcd10803ccdfb3b9",
-      "content_sha256": "5ac115087d07ec74f6716eb8289053edb8f28230e3dc004a40e670197fbac6ee",
-      "markdown_file": "3总论_解析/full.md",
-      "content_file": "acfea009-bce1-405e-a5df-98bf7d9427ce_content_list.json",
-      "base": "02解析结果",
-      "pages": 8,
-      "group": "book_world-design-history",
-      "blocks": 43,
-      "sections": [
-        {
-          "title": "总论",
-          "p": 1,
-          "b": 1
-        },
-        {
-          "title": "设计史学科",
-          "p": 3,
-          "b": 17
-        },
-        {
-          "title": "方法论问题",
-          "p": 6,
-          "b": 35
-        }
-      ]
-    },
-    "v1-目录": {
-      "match": "逐页渲染像素一致（0.35 倍）",
-      "title": "1目录",
-      "volume": 1,
-      "pdf": "世界设计史I_章节切分/1目录.pdf",
-      "sha256": "a48f1e770d52e1eabf18d2ebeac897a15a20e71b04d5168649d896f463a887af",
-      "markdown_sha256": "20898e4cf80f36aed9813e015f51ad60d025da56156584ba2ec3185ed140aa76",
-      "content_sha256": "453efbb03048c39fd786c144e1003891545e2462144a322d591a04b6206e6b39",
-      "markdown_file": "1目录_解析/full.md",
-      "content_file": "b26dda30-67ad-4f5f-9efe-98d323a8e8f0_content_list.json",
-      "base": "02解析结果",
-      "pages": 2,
-      "group": "book_world-design-history",
-      "blocks": 18,
-      "sections": []
-    },
-    "v1-译后记": {
-      "match": "逐页渲染像素一致（0.35 倍）",
-      "title": "译后记",
-      "volume": 1,
-      "pdf": "世界设计史I_章节切分/译后记.pdf",
-      "sha256": "4997db7fffba75e63e889ba30ede8dc4f0c70bdb8aa66e3bbe5c2ef07fe29663",
-      "markdown_sha256": "4158d20b15119f49f1ee753f7834031472131b6b05b0c6dd1274159bf1333786",
-      "content_sha256": "97e7c78916260207ce1fdebaece0f1f2183b8a32441b2e8d1241ec2dfbdd7b7a",
-      "markdown_file": "译后记_解析/full.md",
-      "content_file": "a8549a38-af65-4f5f-a6b8-ebd2872ea707_content_list.json",
-      "base": "02解析结果",
-      "pages": 1,
-      "group": "book_world-design-history",
-      "blocks": 8,
-      "sections": []
-    },
-    "v2-参考文献": {
-      "match": "逐页渲染像素一致（0.35 倍）",
-      "title": "参考文献",
-      "volume": 2,
-      "pdf": "世界设计史II_章节切分/参考文献.pdf",
-      "sha256": "12fe3bcba471e00db4aefbbb559c035c4923c362af895dc0d040b1bc2cee9103",
-      "markdown_sha256": "aa1f70bc475214be96270c1930e87c14b05d204470ef1e81f4291372bbc3ce1b",
-      "content_sha256": "a0a3b8ddaef4d80b944680cc9ea14dc99845b809832c925e60fb97db67fde168",
-      "markdown_file": "世界设计史II_章节切分__参考文献/full.md",
-      "content_file": "1406e6d5-1f7f-4b7c-abe9-2649a4053a1c_content_list.json",
-      "base": "02-识别结果",
-      "pages": 11,
-      "group": "book_world-design-history",
-      "blocks": 192,
-      "sections": [
-        {
-          "title": "参考文献",
-          "p": 1,
-          "b": 1
-        },
-        {
-          "title": "文献综述",
-          "p": 1,
-          "b": 2
-        },
-        {
-          "title": "著作",
-          "p": 4,
-          "b": 24
-        },
-        {
-          "title": "综合",
-          "p": 4,
-          "b": 25
-        },
-        {
-          "title": "德国",
-          "p": 6,
-          "b": 66
-        },
-        {
-          "title": "英国和英联邦国家",
-          "p": 6,
-          "b": 78
-        },
-        {
-          "title": "苏联",
-          "p": 7,
-          "b": 92
-        },
-        {
-          "title": "美国",
-          "p": 8,
-          "b": 113
-        },
-        {
-          "title": "法国",
-          "p": 9,
-          "b": 146
-        },
-        {
-          "title": "荷兰",
-          "p": 9,
-          "b": 152
-        },
-        {
-          "title": "墨西哥",
-          "p": 10,
-          "b": 158
-        },
-        {
-          "title": "中国",
-          "p": 10,
-          "b": 162
-        },
-        {
-          "title": "著作章节",
-          "p": 10,
-          "b": 164
-        },
-        {
-          "title": "论文",
-          "p": 11,
-          "b": 179
-        },
-        {
-          "title": "网络",
-          "p": 11,
-          "b": 190
-        }
-      ]
-    },
-    "v2-导论": {
-      "match": "逐页渲染像素一致（0.35 倍）",
-      "title": "导论",
-      "volume": 2,
-      "pdf": "世界设计史II_章节切分/导论.pdf",
-      "sha256": "222b5d3794a0b4599c2115e7e658f17f217b2df1fc4de0f752034afa91cac84b",
-      "markdown_sha256": "c0f959968b792de8510728df7bec4696c8125ed656581e4b064f9f71cde9ab90",
-      "content_sha256": "c252c5f1f53693ca8a5effb3ac10fb277155978692d8b12f4c417da072d2a5c7",
-      "markdown_file": "导论_解析/full.md",
-      "content_file": "69c8459c-9ab3-46d8-b88d-27ed24aa79ac_content_list.json",
-      "base": "02解析结果",
-      "pages": 3,
-      "group": "book_world-design-history",
-      "blocks": 17,
-      "sections": []
-    },
-    "v2-目录": {
-      "match": "逐页渲染像素一致（0.35 倍）",
-      "title": "目录",
-      "volume": 2,
-      "pdf": "世界设计史II_章节切分/目录.pdf",
-      "sha256": "6dc8be1e5aff12bfc4473cfdd13ea87a3d97b06756cd0159fee456c4671f3fd7",
-      "markdown_sha256": "aabf7481ebbee16256e77f3b0de62314cab4ebba3bd135fb727b74f899af58da",
-      "content_sha256": "6d99f204c0e003561e229fd78dca5978b57356b80d1ec11b17d3465fe50228c6",
-      "markdown_file": "目录_解析/full.md",
-      "content_file": "d7a89969-0413-4c85-b8c9-50d6bdb49bae_content_list.json",
-      "base": "02解析结果",
-      "pages": 2,
-      "group": "book_world-design-history",
-      "blocks": 20,
-      "sections": []
-    }
-  }
-}
+# 来源登记：只追加。原始 PDF 与转写件保留在本机解析目录，仓库只存知识卡与证据摘录。
+sources:
+  bibliography:
+    kind: text
+    title: "《世界设计史》第 2 卷 · 参考文献"
+    volume: 2
+    chapter_no: null
+    pages: 11
+    blocks: 47
+    original_pdf: "02解析结果/参考文献_解析/ef6a1987-5c75-4472-a9e2-7fe27d91054f_origin.pdf"
+    transcription: "02解析结果/参考文献_解析/full.md"
+    independence_group: book_world-design-history
+  ch01:
+    kind: text
+    title: "《世界设计史》第 1 卷 · 第1章史前时代"
+    volume: 1
+    chapter_no: 1
+    pages: 10
+    blocks: 48
+    original_pdf: "02解析结果/第1章史前时代_解析/390c090d-1749-4259-898f-9f7d2457f697_origin.pdf"
+    transcription: "02解析结果/第1章史前时代_解析/full.md"
+    independence_group: book_world-design-history
+  ch02:
+    kind: text
+    title: "《世界设计史》第 1 卷 · 第2章早期文明"
+    volume: 1
+    chapter_no: 2
+    pages: 20
+    blocks: 109
+    original_pdf: "02解析结果/第2章早期文明_解析/1fa552f5-4039-4de2-9120-98c9da44317e_origin.pdf"
+    transcription: "02解析结果/第2章早期文明_解析/full.md"
+    independence_group: book_world-design-history
+  ch03:
+    kind: text
+    title: "《世界设计史》第 1 卷 · 第3章 古典时期和早期拜占庭"
+    volume: 1
+    chapter_no: 3
+    pages: 14
+    blocks: 71
+    original_pdf: "02解析结果/第3章 古典时期和早期拜占庭_解析/c7247688-63c6-491c-a07e-64e9f6dbf9c8_origin.pdf"
+    transcription: "02解析结果/第3章 古典时期和早期拜占庭_解析/full.md"
+    independence_group: book_world-design-history
+  ch04:
+    kind: text
+    title: "《世界设计史》第 1 卷 · 第4章 中世纪欧洲和伊斯兰世界"
+    volume: 1
+    chapter_no: 4
+    pages: 20
+    blocks: 102
+    original_pdf: "02解析结果/第4章 中世纪欧洲和伊斯兰世界_解析/3b29e7b1-88ac-4174-83ec-1e428f94c4f4_origin.pdf"
+    transcription: "02解析结果/第4章 中世纪欧洲和伊斯兰世界_解析/full.md"
+    independence_group: book_world-design-history
+  ch05:
+    kind: text
+    title: "《世界设计史》第 1 卷 · 第5章亚洲、非洲和美洲"
+    volume: 1
+    chapter_no: 5
+    pages: 19
+    blocks: 116
+    original_pdf: "02解析结果/第5章亚洲、非洲和美洲_解析/4b60e899-1c15-4444-9871-135796f9f9f9_origin.pdf"
+    transcription: "02解析结果/第5章亚洲、非洲和美洲_解析/full.md"
+    independence_group: book_world-design-history
+  ch06:
+    kind: text
+    title: "《世界设计史》第 1 卷 · 第6章 欧洲文艺复兴与奥斯曼帝国"
+    volume: 1
+    chapter_no: 6
+    pages: 44
+    blocks: 246
+    original_pdf: "02解析结果/第6章 欧洲文艺复兴与奥斯曼帝国_解析/69ed17ca-2c42-439a-95bc-b397ef277638_origin.pdf"
+    transcription: "02解析结果/第6章 欧洲文艺复兴与奥斯曼帝国_解析/full.md"
+    independence_group: book_world-design-history
+  ch07:
+    kind: text
+    title: "《世界设计史》第 1 卷 · 第7章文化的交汇"
+    volume: 1
+    chapter_no: 7
+    pages: 29
+    blocks: 223
+    original_pdf: "02解析结果/第7章文化的交汇_解析/b3022b43-6e85-4e5d-b89b-dbd370f10cd7_origin.pdf"
+    transcription: "02解析结果/第7章文化的交汇_解析/full.md"
+    independence_group: book_world-design-history
+  ch08:
+    kind: text
+    title: "《世界设计史》第 1 卷 · 第8章 欧洲与美国的工业革命"
+    volume: 1
+    chapter_no: 8
+    pages: 38
+    blocks: 310
+    original_pdf: "02解析结果/第8章 欧洲与美国的工业革命_解析/291c47f5-07c9-47b5-9a54-02bf875843f5_origin.pdf"
+    transcription: "02解析结果/第8章 欧洲与美国的工业革命_解析/full.md"
+    independence_group: book_world-design-history
+  ch09:
+    kind: text
+    title: "《世界设计史》第 1 卷 · 第9章博览会时代：英国"
+    volume: 1
+    chapter_no: 9
+    pages: 22
+    blocks: 121
+    original_pdf: "02解析结果/第9章博览会时代：英国_解析/3eea39ce-efa9-419c-af82-1772b32ff1e4_origin.pdf"
+    transcription: "02解析结果/第9章博览会时代：英国_解析/full.md"
+    independence_group: book_world-design-history
+  ch10:
+    kind: text
+    title: "《世界设计史》第 1 卷 · 第10章手工艺理想与艺术运动：英国及其他地区"
+    volume: 1
+    chapter_no: 10
+    pages: 34
+    blocks: 160
+    original_pdf: "02解析结果/第10章手工艺理想与艺术运动：英国及其他地区_解析/14aa5f1e-8841-48fc-8fad-66597271048d_origin.pdf"
+    transcription: "02解析结果/第10章手工艺理想与艺术运动：英国及其他地区_解析/full.md"
+    independence_group: book_world-design-history
+  ch11:
+    kind: text
+    title: "《世界设计史》第 1 卷 · 第11章 博览会时代：英国之外的欧洲"
+    volume: 1
+    chapter_no: 11
+    pages: 33
+    blocks: 183
+    original_pdf: "02解析结果/第11章 博览会时代：英国之外的欧洲_解析/6852c63e-cb56-4524-969a-9a2d0fe2b66e_origin.pdf"
+    transcription: "02解析结果/第11章 博览会时代：英国之外的欧洲_解析/full.md"
+    independence_group: book_world-design-history
+  ch12:
+    kind: text
+    title: "《世界设计史》第 1 卷 · 第12章 新艺术和装饰的冲动"
+    volume: 1
+    chapter_no: 12
+    pages: 54
+    blocks: 280
+    original_pdf: "02解析结果/第12章 新艺术和装饰的冲动_解析/19a1be68-cf8a-4764-8398-beea70f2b65e_origin.pdf"
+    transcription: "02解析结果/第12章 新艺术和装饰的冲动_解析/full.md"
+    independence_group: book_world-design-history
+  ch13:
+    kind: text
+    title: "《世界设计史》第 1 卷 · 第13章美国"
+    volume: 1
+    chapter_no: 13
+    pages: 63
+    blocks: 382
+    original_pdf: "02解析结果/第13章美国_解析/778ce323-6058-4d8e-871a-0c3182d8479a_origin.pdf"
+    transcription: "02解析结果/第13章美国_解析/full.md"
+    independence_group: book_world-design-history
+  ch14:
+    kind: text
+    title: "《世界设计史》第 1 卷 · 第14章 加拿大、澳大利亚和新西兰"
+    volume: 1
+    chapter_no: 14
+    pages: 36
+    blocks: 180
+    original_pdf: "02解析结果/第14章 加拿大、澳大利亚和新西兰_解析/32ff0e65-369e-4fe5-acd3-bf4635c84562_origin.pdf"
+    transcription: "02解析结果/第14章 加拿大、澳大利亚和新西兰_解析/full.md"
+    independence_group: book_world-design-history
+  ch15:
+    kind: text
+    title: "《世界设计史》第 1 卷 · 第15章其他各个地区的初步工业化"
+    volume: 1
+    chapter_no: 15
+    pages: 30
+    blocks: 204
+    original_pdf: "02解析结果/第15章其他各个地区的初步工业化_解析/f3825d19-dadd-46f8-8dc1-2f4c1dc15304_origin.pdf"
+    transcription: "02解析结果/第15章其他各个地区的初步工业化_解析/full.md"
+    independence_group: book_world-design-history
+  ch16:
+    kind: text
+    title: "《世界设计史》第 1 卷 · 第16章亚非地区及前工业化国家"
+    volume: 1
+    chapter_no: 16
+    pages: 25
+    blocks: 124
+    original_pdf: "02解析结果/第16章亚非地区及前工业化国家_解析/44198071-e116-4bba-a7cf-d517a2dcecd8_origin.pdf"
+    transcription: "02解析结果/第16章亚非地区及前工业化国家_解析/full.md"
+    independence_group: book_world-design-history
+  ch17:
+    kind: text
+    title: "《世界设计史》第 1 卷 · 第17章 欧美现代设计"
+    volume: 1
+    chapter_no: 17
+    pages: 58
+    blocks: 281
+    original_pdf: "02解析结果/第17章 欧美现代设计_解析/a3deb5f0-407b-461c-ba7c-6f93ab4e9eaf_origin.pdf"
+    transcription: "02解析结果/第17章 欧美现代设计_解析/full.md"
+    independence_group: book_world-design-history
+  ch18:
+    kind: text
+    title: "《世界设计史》第 1 卷 · 第18章 先锋派的艺术与文学"
+    volume: 1
+    chapter_no: 18
+    pages: 30
+    blocks: 227
+    original_pdf: "02解析结果/第18章 先锋派的艺术与文学_解析/4dfedfcc-eba4-471a-a01b-3ed7be6faa2f_origin.pdf"
+    transcription: "02解析结果/第18章 先锋派的艺术与文学_解析/full.md"
+    independence_group: book_world-design-history
+  ch19:
+    kind: text
+    title: "《世界设计史》第 1 卷 · 第19章第一次世界大战"
+    volume: 1
+    chapter_no: 19
+    pages: 12
+    blocks: 46
+    original_pdf: "02解析结果/第19章第一次世界大战_解析/50ad2e92-1f2b-4327-88ac-4a31f978a824_origin.pdf"
+    transcription: "02解析结果/第19章第一次世界大战_解析/full.md"
+    independence_group: book_world-design-history
+  ch20:
+    kind: text
+    title: "《世界设计史》第 2 卷 · 第20章苏联"
+    volume: 2
+    chapter_no: 20
+    pages: 33
+    blocks: 145
+    original_pdf: "02解析结果/第20章苏联_解析/e134849d-707f-43bd-b4e1-67e5355dd19e_origin.pdf"
+    transcription: "02解析结果/第20章苏联_解析/full.md"
+    independence_group: book_world-design-history
+  ch21:
+    kind: text
+    title: "《世界设计史》第 2 卷 · 第21章魏玛德国"
+    volume: 2
+    chapter_no: 21
+    pages: 44
+    blocks: 210
+    original_pdf: "02解析结果/第21章魏玛德国_解析/b066ef12-e376-4261-9e77-9591a4249c0b_origin.pdf"
+    transcription: "02解析结果/第21章魏玛德国_解析/full.md"
+    independence_group: book_world-design-history
+  ch22:
+    kind: text
+    title: "《世界设计史》第 2 卷 · 第22章法国"
+    volume: 2
+    chapter_no: 22
+    pages: 34
+    blocks: 144
+    original_pdf: "02解析结果/第22章法国_解析/fca8cb96-2676-4be1-afae-1a8c2a0c3ba8_origin.pdf"
+    transcription: "02解析结果/第22章法国_解析/full.md"
+    independence_group: book_world-design-history
+  ch23:
+    kind: text
+    title: "《世界设计史》第 2 卷 · 第23章英国"
+    volume: 2
+    chapter_no: 23
+    pages: 38
+    blocks: 183
+    original_pdf: "02解析结果/第23章英国_解析/910b332b-ca40-4b8e-a3ce-fecf11004136_origin.pdf"
+    transcription: "02解析结果/第23章英国_解析/full.md"
+    independence_group: book_world-design-history
+  ch24:
+    kind: text
+    title: "《世界设计史》第 2 卷 · 第24章西欧与南欧"
+    volume: 2
+    chapter_no: 24
+    pages: 72
+    blocks: 371
+    original_pdf: "02解析结果/第24章西欧与南欧_解析/7278e70e-09f1-459c-bf7c-947abb39229e_origin.pdf"
+    transcription: "02解析结果/第24章西欧与南欧_解析/full.md"
+    independence_group: book_world-design-history
+  ch25:
+    kind: text
+    title: "《世界设计史》第 2 卷 · 第25章中欧和东欧"
+    volume: 2
+    chapter_no: 25
+    pages: 70
+    blocks: 380
+    original_pdf: "02解析结果/第25章中欧和东欧_解析/cf16e841-1c84-4c83-aaf8-53de5026b6c5_origin.pdf"
+    transcription: "02解析结果/第25章中欧和东欧_解析/full.md"
+    independence_group: book_world-design-history
+  ch26:
+    kind: text
+    title: "《世界设计史》第 2 卷 · 第26章 斯堪的纳维亚"
+    volume: 2
+    chapter_no: 26
+    pages: 32
+    blocks: 171
+    original_pdf: "02解析结果/第26章 斯堪的纳维亚_解析/e2426edf-d4c5-428d-a2dc-0a3b99528f7d_origin.pdf"
+    transcription: "02解析结果/第26章 斯堪的纳维亚_解析/full.md"
+    independence_group: book_world-design-history
+  ch27:
+    kind: text
+    title: "《世界设计史》第 2 卷 · 第27章意大利、德国、苏联和葡萄牙"
+    volume: 2
+    chapter_no: 27
+    pages: 70
+    blocks: 306
+    original_pdf: "02解析结果/第27章意大利、德国、苏联和葡萄牙_解析/f91234c8-431d-428d-87e3-cad6f4972b15_origin.pdf"
+    transcription: "02解析结果/第27章意大利、德国、苏联和葡萄牙_解析/full.md"
+    independence_group: book_world-design-history
+  ch28:
+    kind: text
+    title: "《世界设计史》第 2 卷 · 第28章美国"
+    volume: 2
+    chapter_no: 28
+    pages: 98
+    blocks: 479
+    original_pdf: "02解析结果/第28章美国_解析/54350204-44f4-4701-b8a6-bb86a4a5a9b6_origin.pdf"
+    transcription: "02解析结果/第28章美国_解析/full.md"
+    independence_group: book_world-design-history
+  ch29:
+    kind: text
+    title: "《世界设计史》第 2 卷 · 第29章 拉丁美洲：古巴、墨西哥和巴西"
+    volume: 2
+    chapter_no: 29
+    pages: 64
+    blocks: 307
+    original_pdf: "02解析结果/第29章 拉丁美洲：古巴、墨西哥和巴西_解析/c2f51407-7e06-487d-949f-17b07e7b9a2f_origin.pdf"
+    transcription: "02解析结果/第29章 拉丁美洲：古巴、墨西哥和巴西_解析/full.md"
+    independence_group: book_world-design-history
+  ch30:
+    kind: text
+    title: "《世界设计史》第 2 卷 · 第30章 拉丁美洲：智利、阿根廷"
+    volume: 2
+    chapter_no: 30
+    pages: 43
+    blocks: 254
+    original_pdf: "02解析结果/第30章 拉丁美洲：智利、阿根廷_解析/c250acf3-6ed7-494b-ab56-e752e96ae41c_origin.pdf"
+    transcription: "02解析结果/第30章 拉丁美洲：智利、阿根廷_解析/full.md"
+    independence_group: book_world-design-history
+  ch31:
+    kind: text
+    title: "《世界设计史》第 2 卷 · 第31章英联邦国家：加拿大、澳大利亚和新西兰"
+    volume: 2
+    chapter_no: 31
+    pages: 71
+    blocks: 359
+    original_pdf: "02解析结果/第31章英联邦国家：加拿大、澳大利亚和新西兰_解析/3276f4d7-c649-4b3c-b569-65771c6ee1d2_origin.pdf"
+    transcription: "02解析结果/第31章英联邦国家：加拿大、澳大利亚和新西兰_解析/full.md"
+    independence_group: book_world-design-history
+  ch32:
+    kind: text
+    title: "《世界设计史》第 2 卷 · 第32章 近东及中东地区"
+    volume: 2
+    chapter_no: 32
+    pages: 79
+    blocks: 415
+    original_pdf: "02解析结果/第32章 近东及中东地区_解析/8466ae41-15ac-45e8-893e-9e14aac8f943_origin.pdf"
+    transcription: "02解析结果/第32章 近东及中东地区_解析/full.md"
+    independence_group: book_world-design-history
+  ch33:
+    kind: text
+    title: "《世界设计史》第 2 卷 · 第33章非洲"
+    volume: 2
+    chapter_no: 33
+    pages: 46
+    blocks: 231
+    original_pdf: "02解析结果/第33章非洲_解析/37bf8ca3-2749-413b-9400-300b6869647f_origin.pdf"
+    transcription: "02解析结果/第33章非洲_解析/full.md"
+    independence_group: book_world-design-history
+  ch34:
+    kind: text
+    title: "《世界设计史》第 2 卷 · 第34章 亚洲：印度、缅甸及其他地区"
+    volume: 2
+    chapter_no: 34
+    pages: 29
+    blocks: 130
+    original_pdf: "02解析结果/第34章 亚洲：印度、缅甸及其他地区_解析/a6432a41-b443-4a4d-97b5-3ae39da4a617_origin.pdf"
+    transcription: "02解析结果/第34章 亚洲：印度、缅甸及其他地区_解析/full.md"
+    independence_group: book_world-design-history
+  ch35:
+    kind: text
+    title: "《世界设计史》第 2 卷 · 第35章亚洲：中国和暹罗"
+    volume: 2
+    chapter_no: 35
+    pages: 31
+    blocks: 185
+    original_pdf: "02解析结果/第35章亚洲：中国和暹罗_解析/9dc40677-6c40-4e0c-86f3-a17066b78acd_origin.pdf"
+    transcription: "02解析结果/第35章亚洲：中国和暹罗_解析/full.md"
+    independence_group: book_world-design-history
+  ch36:
+    kind: text
+    title: "《世界设计史》第 2 卷 · 第36章亚洲：日本"
+    volume: 2
+    chapter_no: 36
+    pages: 50
+    blocks: 263
+    original_pdf: "02解析结果/第36章亚洲：日本_解析/d9e7caf3-7d51-4883-a75c-b3cbbd287732_origin.pdf"
+    transcription: "02解析结果/第36章亚洲：日本_解析/full.md"
+    independence_group: book_world-design-history
+  ch37:
+    kind: text
+    title: "《世界设计史》第 2 卷 · 第37章二战时期"
+    volume: 2
+    chapter_no: 37
+    pages: 78
+    blocks: 383
+    original_pdf: "02解析结果/第37章二战时期_解析/3c46aa3f-3e4f-47e1-9574-5c36c1ad6db5_origin.pdf"
+    transcription: "02解析结果/第37章二战时期_解析/full.md"
+    independence_group: book_world-design-history
+  intro:
+    kind: text
+    title: "《世界设计史》第 2 卷 · 导论"
+    volume: 2
+    chapter_no: null
+    pages: 3
+    blocks: 14
+    original_pdf: "02解析结果/导论_解析/69c8459c-9ab3-46d8-b88d-27ed24aa79ac_origin.pdf"
+    transcription: "02解析结果/导论_解析/full.md"
+    independence_group: book_world-design-history
+  postscript:
+    kind: text
+    title: "《世界设计史》第 1 卷 · 4个人附记"
+    volume: 1
+    chapter_no: null
+    pages: 7
+    blocks: 38
+    original_pdf: "02解析结果/4个人附记_解析/0f09f60f-5bd3-4b1c-a234-5435fac5e5d8_origin.pdf"
+    transcription: "02解析结果/4个人附记_解析/full.md"
+    independence_group: book_world-design-history
+  preface:
+    kind: text
+    title: "《世界设计史》第 1 卷 · 2主编序作者序"
+    volume: 1
+    chapter_no: null
+    pages: 5
+    blocks: 27
+    original_pdf: "02解析结果/2主编序作者序_解析/e9a64018-73c6-492c-9463-86b4633688e9_origin.pdf"
+    transcription: "02解析结果/2主编序作者序_解析/full.md"
+    independence_group: book_world-design-history
+  survey:
+    kind: text
+    title: "《世界设计史》第 1 卷 · 3总论"
+    volume: 1
+    chapter_no: null
+    pages: 8
+    blocks: 36
+    original_pdf: "02解析结果/3总论_解析/acfea009-bce1-405e-a5df-98bf7d9427ce_origin.pdf"
+    transcription: "02解析结果/3总论_解析/full.md"
+    independence_group: book_world-design-history
+  toc:
+    kind: text
+    title: "《世界设计史》第 1 卷 · 目录"
+    volume: 1
+    chapter_no: null
+    pages: 2
+    blocks: 18
+    original_pdf: "02解析结果/目录_解析/d7a89969-0413-4c85-b8c9-50d6bdb49bae_origin.pdf"
+    transcription: "02解析结果/目录_解析/full.md"
+    independence_group: book_world-design-history
+  translator:
+    kind: text
+    title: "《世界设计史》第 1 卷 · 译后记"
+    volume: 1
+    chapter_no: null
+    pages: 1
+    blocks: 7
+    original_pdf: "02解析结果/译后记_解析/a8549a38-af65-4f5f-a6b8-ebd2872ea707_origin.pdf"
+    transcription: "02解析结果/译后记_解析/full.md"
+    independence_group: book_world-design-history

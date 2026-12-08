@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-ku-621dbe5c-001 | ku-621dbe5c | 知识主体 | ch18 | p.11 B22 | 在布拉格，有一小部分捷克建筑设计师，如约瑟夫·古卡尔（Josef Gočár, 1880—1945年）、约瑟夫·乔乔升（Josef Chochol, 1880—1956年）、瓦拉是提拉夫·霍夫曼（Vlastislav Hofman, 1884—1964年）、帕维尔·贾尼亚克（Pavel Janák, 1882—1956年），从立体主义中找到了新的艺术语言，这些艺术语言可以帮助他们脱离附近维也纳工坊的影响，另一方面让他们有可能创造出不受功能主义支配的建筑和家具。 | source_claim | book_world-design-history | — |
+| evd-ku-621dbe5c-002 | ku-621dbe5c | 知识主体 | ch21 | p.13 B4 | 在格罗皮乌斯的建筑设计搭档阿道夫·迈耶的帮助下，乔格·穆赫（Georg Muche, 1895—1987）设计的这所屋舍运用了德国当时最新的材料和厨房设备，与萨默菲尔德别墅相比，这里使用了更多来自工作室中的家具产品，来自家具工作室的马塞尔·布劳耶和埃里希·迪克曼（Erich Dieckmann, 1896—1944）为住宅设计了现代风格的家具作品，莫霍利·纳吉运用荧光灯管设计了灯光效果，这里还摆放了其他一些独特的设计，如地毯、瓷砖、暖气以及厨房陶瓷容器。 | source_claim | book_world-design-history | — |

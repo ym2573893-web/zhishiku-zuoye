@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-ralph-austen-001 | ralph-austen | 知识主体 | ch33 | p.38 B2 | 关于非洲殖民主义诸多方面的背景资料十分丰富，但几乎没有关于设计主题的文章。因此，与该主题相关的材料，以工艺、技术或工业化（craft, technology, or industrialization）的视角，出现在许多与现有的设计历史文献没有直接关系的出版物中。一般经济史特别有帮助，尤其是拉尔夫·奥斯汀（Ralph Austen）的《非洲经济史：内部发展和 | source_claim | book_world-design-history | — |
+| evd-ralph-austen-002 | ralph-austen | 知识主体 | ch16 | p.23 B0 | 这些书中关于19世纪非洲物质文化的信息不是很多，但是关于非洲经济史的几本书有一定价值，拉尔夫·奥斯丁（Ralph Austen）的《非洲经济史：内部发展与外部依赖》（African Economic History: Internal Development and External Dependency）及J.福布斯·蒙罗（J. Forbes Munro）的《非洲与国际经济，1800—1960年：撒哈拉南部非洲近代经济史导论》（Africa and the International Economy, 1800—1960: An Introduction to the Modern Economic History of Africa South of the Sahara）。 | source_claim | book_world-design-history | — |

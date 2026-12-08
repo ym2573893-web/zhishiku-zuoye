@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-albert-feuerwerker-001 | albert-feuerwerker | 知识主体 | ch15 | p.27 B0 | S.A.M.阿兹黑德（S.A.M. Adshead）编辑的《世界史中的中国（第三版）》（China in World History, 3rd ed.）是一部正史，而经济发展的情况则收录在艾伯特·福伊尔沃克（Albert Feuerwerker）的《中国经济，约1870—1911》（The Chinese Economy, ca. 1870—1911）和维克多·D.立普特（Victor D. Lippit）的《中国经济发展》（The Economic Development of China）。 | source_claim | book_world-design-history | — |
+| evd-albert-feuerwerker-002 | albert-feuerwerker | 知识主体 | ch35 | p.3 B7 | 阿尔伯特·费惟恺(Albert Feuerwerker)指出，在共和时期，手工业仍然是占有主导地位的生产方式，直到1933年，它们承担了70%的工业产出。人口数量中占据比例最大的农村人主要还是依赖自己的手工技术而非工业制品。虽然，绝大多数产品还是由乡村中的小型工坊或包括为有钱的客户定制奢侈品的郊区手工艺人生产制作，但农民们通常会在农闲之余从事家庭手工生产。较 | source_claim | book_world-design-history | — |

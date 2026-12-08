@@ -1,0 +1,44 @@
+---
+title: "鸢尾花屋（Iris Room）"
+name_en: "Iris Room"
+type: person
+sub_type: architect
+sources:
+  - citation: "《世界设计史》第 1 卷 · 第12章 新艺术和装饰的冲动"
+    location: "p.42 B4"
+    doc_id: ch12
+created: 2026-12-08
+updated:
+  - date: 2026-12-08
+    note: 知识蒸馏批量建卡；关系与证据经脚本机械校验
+status: active
+evidence_status: source_backed
+confidence: medium
+---
+
+# 鸢尾花屋（Iris Room）
+
+## 描述
+
+**中文：** 展馆里的鸢尾花屋（Iris Room）是由鸢尾花工作室搭建的，该工作室由瑞典人肯特·路易斯·斯派尔（Count Louis Sparre, 1863—1964年）在芬兰东部小城波尔沃（Porvoo）成立。 [S1，p.42 B4]
+
+**English:** Iris Room — a 人物 entry recorded in *World Design History*, vol. 1, 第12章 新艺术和装饰的冲动, p.42 B4; source excerpt quoted above.
+
+## 知识主体
+
+| 属性 | 值 | 证据 |
+|---|---|---|
+| 类型 | 人物／architect | [S1，p.42 B4] |
+| 书中位置 | 第12章 新艺术和装饰的冲动（p.42 B4） | [S1，p.42 B4] |
+| 关系度 | 1 条关系（显式与规则推断合计） | [S1，p.42 B4] |
+
+## 来源语境
+
+S1 · 《世界设计史》第 1 卷 · 第12章 新艺术和装饰的冲动。本条知识元在该章文本块 B4（p.42 B4）中被明确提及，句意见上方引文。
+
+## 关系
+
+**与作品**
+- 创作者：[毛绒地毯](../works/ku-50c0040a.md)。显式。[S1，p.42 B4]
+
+[九列证据](../../evidence/persons/iris-room.md)

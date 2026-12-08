@@ -1,0 +1,3 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-rita-kramer-001 | rita-kramer | 知识主体 | ch17 | p.54 B1 | 《奥利维缇的设计过程，1908-1978年》（Design Process Olivetti, 1908—1978）和锡比尔·基雷尔（Sybil Kicherer）的《奥利维缇：公司设计管理的研究》（Olivetti: A Study of the Corporate Management of Design）都是这个意大利公司重要的历史介绍，而E.M.斯坦丁（E.M. Standing）的自传《玛利亚·蒙台梭利：她的生活和职业》（Maria Montessori: Her Life and Work）以及丽塔·克雷默（Rita Kramer）的《玛利亚·蒙台梭利：传记》（Maria Montessori: A Biography）补充了蒙台梭利在她的书《儿童的发现》（The Discovery of the Child）中表达的观点。 | source_claim | book_world-design-history | — |

@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-ku-254fa1ae-001 | ku-254fa1ae | 知识主体 | ch35 | p.26 B5 | 在平面设计中，梁庄爱伦撰写了有关于月份牌的专业著作《兜售幸福：上海20世纪初的月份牌和视觉文化》（Selling Happiness: Calendar Posters and Visual Culture in Early-Twentieth-Century Shanghai）以及一篇有关《上海漫画》（Shanghai Sketch）的优秀网文《上海漫画，文学的新感觉派学校和城市生活场景》（Shanghai Manhua, the Neo-Sensationalist School of Literature, and Scenes of Urban Life）。 | source_claim | book_world-design-history | — |
+| evd-ku-254fa1ae-002 | ku-254fa1ae | 知识主体 | ch35 | p.27 B0 | 嘉里·沃拉的文章《赤裸的真相：上海漫画中的裸体、性和现代化内容》（The Bare Truth: Nudes, Sex, and the Modernization Projectin Shanghai Pictorials），发表于郭继生（Jason Kuo）编撰的《上海的视觉文化，1850s—1930s》（Visual Culture in Shanghai, 1850s—1930s）中； | source_claim | book_world-design-history | — |

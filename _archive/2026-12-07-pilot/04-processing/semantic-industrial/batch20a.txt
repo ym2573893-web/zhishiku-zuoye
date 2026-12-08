@@ -1,0 +1,41 @@
+ch20|4|1905年1月，抗议的人们成群结队游行到沙皇的住所，遭到了沙皇士兵的扫射，这就是著名的“血腥周日”（Bloody Sunday）事件|industrial-bloody-sunday|血腥周日|Bloody Sunday|event|本章记载1905年1月游行者在沙皇住所遭士兵射击的事件。|The chapter describes protesters being fired on at the tsar’s residence in January 1905.
+ch20|6|伊利娅·列平（Ilya Repin, 1844—1930）|industrial-repin|伊利娅·列平|Ilya Repin|person|原书给出列平的生卒年为1844至1930年。|The book gives Repin’s dates as 1844–1930.
+ch20|6|瓦伦汀·谢罗夫（Valentin Serov, 1865—1911）|industrial-serov|瓦伦汀·谢罗夫|Valentin Serov|person|原书给出谢罗夫的生卒年为1865至1911年。|The book gives Serov’s dates as 1865–1911.
+ch20|6|慕尼黑的幽默杂志《傻大哥》（Simplicissimus）|industrial-simplicissimus|傻大哥|Simplicissimus|publication|本章将《傻大哥》说明为慕尼黑的幽默杂志。|The chapter identifies Simplicissimus as a Munich humour magazine.
+ch20|6|奥拉夫·古尔布兰森（Olaf Gulbrannson, 1873—1958）|industrial-gulbrannson|奥拉夫·古尔布兰森|Olaf Gulbrannson|person|原书给出古尔布兰森的生卒年为1873至1958年。|The book gives Gulbrannson’s dates as 1873–1958.
+ch20|6|布鲁诺·保罗（Bruno Paul, 1874—1968）|industrial-bruno-paul|布鲁诺·保罗|Bruno Paul|person|原书给出布鲁诺·保罗的生卒年为1874至1968年。|The book gives Bruno Paul’s dates as 1874–1968.
+ch20|6|法国讽刺报纸《黄油盘子》（L'Assiette au Beurre）|industrial-assiette|黄油盘子|L'Assiette au Beurre|publication|本章将《黄油盘子》说明为法国讽刺报纸。|The chapter identifies L’Assiette au Beurre as a French satirical newspaper.
+ch20|13|鲍里斯·库斯妥基耶夫（Boris Kustodiev, 1878—1927）|industrial-kustodiev|鲍里斯·库斯妥基耶夫|Boris Kustodiev|person|原书给出库斯妥基耶夫的生卒年为1878至1927年。|The book gives Kustodiev’s dates as 1878–1927.
+ch20|18|1918年7月，俄罗斯苏维埃联邦社会主义共和国（Russian Soviet Federal Socialist Republic，简称RSFSR）的第一部苏维埃宪法公布了锤子与镰刀图案，代表着工人和农民组成的工农联盟|industrial-hammer-sickle|锤子与镰刀国家标志|Hammer-and-sickle state emblem|work|本章记载该国家标志在1918年7月的宪法中公布，图案象征工农联盟。|The chapter records the emblem’s promulgation in the July 1918 constitution and interprets it as the worker-peasant alliance.
+ch20|26|“夹板”（lubok）海报，这是一种带有插图的木版画或单面大报，自17世纪早期就在农民阶级中流通。|industrial-lubok|夹板画|Lubok|term|本章用lubok指自17世纪早期在农民中流通的插图木版画或单面大报。|The chapter uses lubok for illustrated woodcuts or broadsides circulating among peasants from the early seventeenth century.
+ch20|30|亚历山大·艾普斯特（Latvian Alexander Apsit, 1880—1944），他曾经是一位出色的插画师和海报画家。|industrial-apsit|亚历山大·艾普斯特|Alexander Apsit|person|本章将艾普斯特列为插画师和海报画家。|The chapter identifies Apsit as an illustrator and poster artist.
+ch20|34|画家维克多·戴尼（Viktor Deni）是讽刺海报的重要画家，他主要讽刺沙皇的拥护者和资本家一类人。|industrial-deni|维克多·戴尼|Viktor Deni|person|戴尼的讽刺海报主要批评沙皇拥护者和资本家。|Deni’s satirical posters chiefly criticized supporters of the tsar and capitalists.
+ch20|34|诗人杰米扬·拜德尼（Demyan Bedni）|industrial-bedni|杰米扬·拜德尼|Demyan Bedni|person|本章将拜德尼列为诗人。|The chapter identifies Bedni as a poet.
+ch20|35|内战期间较成功的海报宣传活动之一就是由罗斯塔通讯社（ROSTA）指导的。海报宣传活动始于1919年年末|industrial-rosta|罗斯塔通讯社|ROSTA|institution|罗斯塔通讯社在1919年年末开始指导海报宣传活动。|ROSTA began directing a poster campaign in late 1919.
+ch20|40|米克黑尔·切列姆内赫（Mikhail Cheremnykh, 1893—1930）|industrial-cheremnykh|米克黑尔·切列姆内赫|Mikhail Cheremnykh|person|原书给出切列姆内赫的生卒年为1893至1930年。|The book gives Cheremnykh’s dates as 1893–1930.
+ch20|40|诗人弗拉基米尔·马雅科夫斯基（Vladimir Mayakovsky, 1893—1930），曾在革命前接受训练成为画家|industrial-mayakovsky|弗拉基米尔·马雅科夫斯基|Vladimir Mayakovsky|person|马雅科夫斯基是诗人，并在革命前接受过绘画训练。|Mayakovsky was a poet who had trained as a painter before the revolution.
+ch20|40|舞台设计师兼漫画家伊凡·A.马尔俞汀（Ivan A. Malyutin, 1889—1932）|industrial-malyutin|伊凡·A.马尔俞汀|Ivan A. Malyutin|person|马尔俞汀是舞台设计师和漫画家。|Malyutin was a stage designer and cartoonist.
+ch20|40|弗拉基米尔·科兹林斯基（Vladimir Kozlinsky, 1881—1967）|industrial-kozlinsky|弗拉基米尔·科兹林斯基|Vladimir Kozlinsky|person|原书给出科兹林斯基的生卒年为1881至1967年。|The book gives Kozlinsky’s dates as 1881–1967.
+ch20|40|弗拉基米尔·勒布德夫（Vladimir Lebedev, 1891—1967）|industrial-lebedev|弗拉基米尔·勒布德夫|Vladimir Lebedev|person|原书给出勒布德夫的生卒年为1891至1967年。|The book gives Lebedev’s dates as 1891–1967.
+ch20|46|第一列鼓动列车或“宣传列车”是列宁号（V. I. Lenin），它去过很多偏远地区的小镇。|industrial-lenin-train|列宁号宣传列车|V. I. Lenin propaganda train|work|列宁号被本章列为第一列宣传列车，曾驶往偏远城镇。|The chapter identifies the V. I. Lenin as the first propaganda train and records visits to remote towns.
+ch20|46|红星号牵引着一个漂浮的水上电影院，该影院在一个可容纳600到800人的游船上。|industrial-red-star-ship|红星号宣传船|Red Star propaganda ship|work|红星号拖带水上电影院，所在游船可容纳600至800人。|The Red Star towed a floating cinema on a vessel accommodating 600–800 people.
+ch20|48|人们把刻有锤子与镰刀图案或有列宁画像的瓷器称为“宣传瓷器”（Agit-porcelain）|industrial-agit-porcelain|宣传瓷器|Agit-porcelain|term|本章用宣传瓷器称呼带有锤子镰刀或列宁图像的瓷器。|The chapter uses agit-porcelain for porcelain bearing hammer-and-sickle or Lenin imagery.
+ch20|48|塞奇·切霍宁（Sergei Chekhonin, 1878—1936）|industrial-chekhonin|塞奇·切霍宁|Sergei Chekhonin|person|原书给出切霍宁的生卒年为1878至1936年。|The book gives Chekhonin’s dates as 1878–1936.
+ch20|55|负责宣传和鼓动，后来这两种活动被人们并称为一个词“鼓动宣传”（agitprop）|industrial-agitprop|鼓动宣传|Agitprop|term|本章说明agitprop把宣传和鼓动两项活动合称。|The chapter explains agitprop as a term combining propaganda and agitation.
+ch20|60|卡希米尔·马列维奇（Kazimir Malevich, 1878—1935）|industrial-malevich|卡希米尔·马列维奇|Kazimir Malevich|person|原书给出马列维奇的生卒年为1878至1935年。|The book gives Malevich’s dates as 1878–1935.
+ch20|60|他1913年创作的《黑方块》（Black Square），一个以白色为底色的直线构成的图形。|industrial-black-square|黑方块|Black Square|work|原书将这幅画记为1913年作品，并描述其白色底面和直线图形。|The book dates the painting to 1913 and describes a white ground and rectilinear form.
+ch20|60|至上主义是一种用紧凑的形式将抽象的彩色图形组合成图案的艺术语言。|industrial-suprematism|至上主义|Suprematism|culture|本章将至上主义描述为以紧凑形式组织抽象彩色图形的艺术语言。|The chapter describes Suprematism as an artistic language organizing abstract coloured forms into compact compositions.
+ch20|61|他创造了一种新形式的抽象画，称之为“Proun”，它是“Project for a New Art”的首字母缩略词，意为“新艺术项目”。|industrial-proun|Proun|Proun|term|Proun在本章被解释为“新艺术项目”的缩略名称，并指一种抽象画形式。|The chapter explains Proun as an abbreviation for Project for a New Art and a form of abstract painting.
+ch20|61|埃尔·利西茨基（ElLissitzky, 1890—1941）|lissitzky|埃尔·利西茨基|El Lissitzky|person|原书给出利西茨基的生卒年为1890至1941年。|The book gives Lissitzky’s dates as 1890–1941.
+ch20|69|利西茨基也设计了一本儿童读物《两个正方形的故事》（About Two Squares）|industrial-two-squares|两个正方形的故事|About Two Squares|publication|本章把《两个正方形的故事》说明为儿童读物。|The chapter identifies About Two Squares as a children’s book.
+ch20|69|他于1920年在维特伯斯克创作了这本书，但是直到1922年苏联戈斯达特出版社（Gosizdat）才在柏林出版此书。|industrial-two-squares|两个正方形的故事|About Two Squares|publication|本章记载该书于1920年创作、1922年在柏林出版。|The chapter records the book’s creation in 1920 and publication in Berlin in 1922.
+ch20|76|《技术的美学任务》（The Aesthetic Tasks of Technology），在书中他提出画家应该接受更多的技术训练，而工程师需要进一步加深对美学的学习。|industrial-aesthetic-tasks|技术的美学任务|The Aesthetic Tasks of Technology|publication|该书主张画家加强技术训练、工程师加强美学学习。|The book advocates greater technical training for artists and greater aesthetic education for engineers.
+ch20|76|P.S.斯特拉霍夫（P.S.Strakhov，生卒不详）在圣彼得堡的《技术与生活之美》（Technology and the Beauty of Life）演讲稿中提出了这一问题。|industrial-strakhov|P.S.斯特拉霍夫|P. S. Strakhov|person|本章记录斯特拉霍夫在圣彼得堡发表技术与美学相关演讲。|The chapter records Strakhov delivering a St Petersburg lecture on technology and aesthetics.
+ch20|77|奥希普·布里克（Osip Brik, 1888—1937）|industrial-brik|奥希普·布里克|Osip Brik|person|原书给出布里克的生卒年为1888至1937年。|The book gives Brik’s dates as 1888–1937.
+ch20|77|鲍里斯·阿尔瓦托夫（Boris Arvatov, 1896—1940）|industrial-arvatov|鲍里斯·阿尔瓦托夫|Boris Arvatov|person|原书给出阿尔瓦托夫的生卒年为1896至1940年。|The book gives Arvatov’s dates as 1896–1940.
+ch20|77|鲍里斯·库什纳（Boris Kushner, 1888—1937）|industrial-kushner|鲍里斯·库什纳|Boris Kushner|person|原书给出库什纳的生卒年为1888至1937年。|The book gives Kushner’s dates as 1888–1937.
+ch20|77|米克黑尔·塔拉布金（Mikhail Tarabukin, 1889—1956）|industrial-tarabukin|米克黑尔·塔拉布金|Mikhail Tarabukin|person|原书给出塔拉布金的生卒年为1889至1956年。|The book gives Tarabukin’s dates as 1889–1956.
+ch20|79|瓦西里·康定斯基（Wassily Kandinsky, 1866—1944）的兴趣是研究艺术形式对人产生的心理作用|industrial-kandinsky|瓦西里·康定斯基|Wassily Kandinsky|person|本章指出康定斯基研究艺术形式对人的心理作用。|The chapter identifies Kandinsky’s interest in the psychological effects of artistic form.
+ch20|79|瓦尔瓦拉·斯捷潘诺娃（Varvara Stepanova, 1894—1958）|industrial-stepanova|瓦尔瓦拉·斯捷潘诺娃|Varvara Stepanova|person|原书给出斯捷潘诺娃的生卒年为1894至1958年。|The book gives Stepanova’s dates as 1894–1958.
+ch20|79|阿列克谢·甘（Alexei Gan, 1889—1940）|industrial-gan|阿列克谢·甘|Alexei Gan|person|原书给出甘的生卒年为1889至1940年。|The book gives Gan’s dates as 1889–1940.
+ch20|79|阿列克谢·甘的宣言——《构成主义》（Constructivism），在宣言中他重申反对“为艺术而艺术”，提倡“共产主义在工业生产中的表达”|industrial-constructivism-manifesto|构成主义宣言|Constructivism|publication|该宣言反对为艺术而艺术，主张共产主义在工业生产中的表达。|The manifesto rejects art for art’s sake and advocates the expression of communism in industrial production.

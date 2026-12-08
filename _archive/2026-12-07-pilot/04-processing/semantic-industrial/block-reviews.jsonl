@@ -1,0 +1,478 @@
+{"source_id": "ch14", "block": 1, "page": 1, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 2, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 3, "page": 2, "outcome": "admit", "ku_ids": ["industrial-settler-colony", "industrial-occupation-colony"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 4, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 5, "page": 2, "outcome": "admit", "ku_ids": ["industrial-talon", "industrial-forges"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 7, "page": 2, "outcome": "admit", "ku_ids": ["industrial-inuit", "industrial-umiak"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 8, "page": 2, "outcome": "admit", "ku_ids": ["industrial-french-indian-war"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 9, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 10, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 11, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 14, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 15, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 16, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 17, "page": 3, "outcome": "admit", "ku_ids": ["industrial-canada-transcontinental", "industrial-cpr", "industrial-cnr"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 18, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 19, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 20, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 22, "page": 4, "outcome": "admit", "ku_ids": ["industrial-gwr-canada"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 23, "page": 4, "outcome": "admit", "ku_ids": ["industrial-crossen", "industrial-cobourg"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 25, "page": 4, "outcome": "admit", "ku_ids": ["industrial-ruttan"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 26, "page": 4, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 27, "page": 4, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 28, "page": 4, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 29, "page": 4, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 30, "page": 4, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 32, "page": 5, "outcome": "admit", "ku_ids": ["industrial-laurier"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 33, "page": 5, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 34, "page": 5, "outcome": "admit", "ku_ids": ["industrial-massey"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 35, "page": 5, "outcome": "admit", "ku_ids": ["industrial-massey-harris"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 36, "page": 5, "outcome": "admit", "ku_ids": ["industrial-paterson-wisner"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 37, "page": 5, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 38, "page": 5, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 39, "page": 5, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 40, "page": 5, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 41, "page": 6, "outcome": "admit", "ku_ids": ["industrial-ccm", "industrial-russell"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 42, "page": 6, "outcome": "admit", "ku_ids": ["industrial-forbes", "industrial-little-wanzer", "industrial-wanzer"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 46, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 47, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 48, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 51, "page": 7, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 54, "page": 7, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 55, "page": 7, "outcome": "admit", "ku_ids": ["industrial-commerce-literature", "industrial-nova-scotia-magazine", "industrial-quebec-magazine", "industrial-cree-hymns"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 56, "page": 7, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 57, "page": 7, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 59, "page": 8, "outcome": "admit", "ku_ids": ["industrial-montreal-foundry"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 60, "page": 8, "outcome": "admit", "ku_ids": ["industrial-allanson", "industrial-brigden"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 62, "page": 8, "outcome": "admit", "ku_ids": ["picturesque-canada", "industrial-obrien"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 63, "page": 8, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 64, "page": 8, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 65, "page": 8, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 67, "page": 9, "outcome": "admit", "ku_ids": ["industrial-mckim"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 68, "page": 9, "outcome": "admit", "ku_ids": ["industrial-toronto-litho", "industrial-blatchly", "industrial-kelly", "industrial-jeh-mcdonald", "industrial-jefferys", "industrial-group-seven"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 70, "page": 9, "outcome": "admit", "ku_ids": ["industrial-halftone", "industrial-desbarats", "industrial-leggo", "industrial-opinion-publique"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 71, "page": 9, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 72, "page": 9, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 73, "page": 9, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 74, "page": 9, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 76, "page": 10, "outcome": "admit", "ku_ids": ["industrial-julien"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 77, "page": 10, "outcome": "admit", "ku_ids": ["industrial-grip", "industrial-john-bengough", "industrial-grip-ltd"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 79, "page": 10, "outcome": "admit", "ku_ids": ["industrial-toronto-art-league"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch14", "block": 80, "page": 10, "outcome": "admit", "ku_ids": ["industrial-hider", "industrial-challener"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 2, "page": 1, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 3, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 4, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 5, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 6, "page": 2, "outcome": "admit", "ku_ids": ["industrial-schneider"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 7, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 8, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 9, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 10, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 11, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 12, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 14, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 15, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 16, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 18, "page": 3, "outcome": "admit", "ku_ids": ["industrial-fabrica-progresso", "industrial-moreiro"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 19, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 20, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 21, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 22, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 23, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 25, "page": 4, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 26, "page": 4, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 27, "page": 4, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 28, "page": 4, "outcome": "admit", "ku_ids": ["industrial-cumplido"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 29, "page": 4, "outcome": "admit", "ku_ids": ["mexico-album", "industrial-renacimiento"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 30, "page": 4, "outcome": "admit", "ku_ids": ["industrial-torres", "industrial-monitor-republicano"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 31, "page": 4, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 32, "page": 4, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 33, "page": 4, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 35, "page": 5, "outcome": "admit", "ku_ids": ["industrial-posada", "industrial-zinc-etching"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 36, "page": 5, "outcome": "admit", "ku_ids": ["industrial-arroyo", "industrial-manilla", "industrial-suarez", "industrial-corrido", "industrial-calavera"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 38, "page": 5, "outcome": "admit", "ku_ids": ["industrial-ruelas", "industrial-revista-moderna"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 39, "page": 5, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 40, "page": 5, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 41, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 44, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 45, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 46, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 47, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 48, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 49, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 50, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 51, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 53, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 54, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 55, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 56, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 59, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 60, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 61, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 62, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 63, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch15", "block": 64, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 2, "page": 1, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 3, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 4, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 5, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 6, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 7, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 8, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 9, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 10, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 11, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 12, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 13, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 14, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 16, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 17, "page": 3, "outcome": "admit", "ku_ids": ["industrial-royale"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 18, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 20, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 21, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 22, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 23, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 24, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 26, "page": 4, "outcome": "admit", "ku_ids": ["industrial-east-bengal"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 27, "page": 4, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 28, "page": 4, "outcome": "admit", "ku_ids": ["industrial-india-doubledeck"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 30, "page": 4, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 31, "page": 4, "outcome": "admit", "ku_ids": ["industrial-deindustrialization"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 32, "page": 4, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 33, "page": 4, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 34, "page": 4, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 35, "page": 4, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 36, "page": 4, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 37, "page": 5, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 38, "page": 5, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 39, "page": 5, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 41, "page": 5, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 43, "page": 5, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 44, "page": 5, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 45, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 46, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 47, "page": 6, "outcome": "admit", "ku_ids": ["industrial-calcutta-school", "industrial-hunter", "industrial-raw-products", "industrial-nagpore-exhibition"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 48, "page": 6, "outcome": "admit", "ku_ids": ["industrial-jj-school", "industrial-jijibhai"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 50, "page": 6, "outcome": "admit", "ku_ids": ["industrial-jl-kipling", "industrial-mayo-school"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 51, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 52, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 53, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 54, "page": 7, "outcome": "admit", "ku_ids": ["industrial-ram-singh"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 55, "page": 7, "outcome": "admit", "ku_ids": ["industrial-indian-art-journal"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 58, "page": 7, "outcome": "admit", "ku_ids": ["industrial-birdwood", "industrial-bombay-industry-museum", "industrial-industrial-arts-india"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 59, "page": 7, "outcome": "admit", "ku_ids": ["industrial-tata"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch16", "block": 60, "page": 7, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 1, "page": 1, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 2, "page": 1, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 3, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 4, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 5, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 6, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 7, "page": 2, "outcome": "admit", "ku_ids": ["werkbund", "industrial-das-plakat"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 8, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 9, "page": 2, "outcome": "admit", "ku_ids": ["industrial-scott"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 10, "page": 2, "outcome": "reject", "ku_ids": [], "note": "块内容是OCR评判说明，属于解析器产生的元文本，不作为原书知识证据。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 11, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 12, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 13, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 14, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 15, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 16, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 17, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 18, "page": 3, "outcome": "admit", "ku_ids": ["industrial-cugnot-tractor", "industrial-cugnot", "industrial-evans"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 19, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 21, "page": 3, "outcome": "admit", "ku_ids": ["industrial-maybach", "industrial-benz", "industrial-internal-combustion", "industrial-benz-tricycle"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 22, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 23, "page": 3, "outcome": "admit", "ku_ids": ["industrial-peugeot"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 24, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 25, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 27, "page": 4, "outcome": "admit", "ku_ids": ["industrial-dedion", "industrial-bouton"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 28, "page": 4, "outcome": "admit", "ku_ids": ["industrial-edouard-michelin", "industrial-andre-michelin"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 29, "page": 4, "outcome": "admit", "ku_ids": ["industrial-pirelli", "industrial-dunlop"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 30, "page": 4, "outcome": "admit", "ku_ids": ["industrial-renault-coupe"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 31, "page": 4, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 32, "page": 4, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 33, "page": 4, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 34, "page": 4, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 36, "page": 5, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 37, "page": 5, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 39, "page": 5, "outcome": "admit", "ku_ids": ["industrial-fiat", "industrial-agnelli", "industrial-lancia"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 40, "page": 5, "outcome": "admit", "ku_ids": ["industrial-bugatti"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 41, "page": 5, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 42, "page": 5, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 43, "page": 5, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 45, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 46, "page": 6, "outcome": "admit", "ku_ids": ["industrial-royce", "industrial-austin"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 48, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 49, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 50, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 51, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 53, "page": 7, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 54, "page": 7, "outcome": "admit", "ku_ids": ["industrial-olds"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 55, "page": 7, "outcome": "admit", "ku_ids": ["industrial-frank-duryea"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 57, "page": 7, "outcome": "admit", "ku_ids": ["industrial-oldsmobile-dashboard"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 58, "page": 7, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 59, "page": 7, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 60, "page": 7, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 62, "page": 8, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 63, "page": 8, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 64, "page": 8, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 65, "page": 8, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 66, "page": 8, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 67, "page": 8, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 68, "page": 8, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 69, "page": 8, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 72, "page": 9, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 73, "page": 9, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch17", "block": 75, "page": 9, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 1, "page": 1, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 2, "page": 1, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 3, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 4, "page": 2, "outcome": "admit", "ku_ids": ["industrial-avant-garde"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 5, "page": 2, "outcome": "admit", "ku_ids": ["industrial-courbet", "industrial-manet", "industrial-renoir", "industrial-monet", "industrial-seurat", "industrial-cezanne"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 7, "page": 2, "outcome": "admit", "ku_ids": ["industrial-rimbaud", "industrial-verlaine", "industrial-mallarme"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 8, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 9, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 10, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 11, "page": 3, "outcome": "admit", "ku_ids": ["industrial-throw-dice"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 13, "page": 3, "outcome": "admit", "ku_ids": ["industrial-gauguin"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 14, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 15, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 16, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 17, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 19, "page": 4, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 20, "page": 4, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 21, "page": 4, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 22, "page": 4, "outcome": "admit", "ku_ids": ["industrial-noa-noa"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 24, "page": 4, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 25, "page": 4, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 26, "page": 5, "outcome": "admit", "ku_ids": ["industrial-heckel", "industrial-schmidt-rottluff"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 28, "page": 5, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 29, "page": 5, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 30, "page": 5, "outcome": "admit", "ku_ids": ["industrial-die-aktion", "industrial-der-sturm"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 31, "page": 5, "outcome": "admit", "ku_ids": ["industrial-kokoshka", "industrial-oppenheim", "industrial-schiele"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 32, "page": 5, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 33, "page": 5, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 34, "page": 5, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 35, "page": 5, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 37, "page": 6, "outcome": "admit", "ku_ids": ["industrial-blue-rider", "industrial-blue-rider-almanac", "industrial-klange"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 38, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 40, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 41, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 42, "page": 6, "outcome": "admit", "ku_ids": ["industrial-braque"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 43, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 44, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 45, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 46, "page": 7, "outcome": "admit", "ku_ids": ["industrial-demoiselles"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 47, "page": 7, "outcome": "admit", "ku_ids": ["industrial-portugaise"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 48, "page": 7, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 49, "page": 7, "outcome": "admit", "ku_ids": ["industrial-fruit-dish", "industrial-tenora"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 50, "page": 7, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 51, "page": 7, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 52, "page": 7, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 53, "page": 7, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 54, "page": 7, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 55, "page": 7, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 57, "page": 8, "outcome": "admit", "ku_ids": ["industrial-gris", "industrial-gleizes", "industrial-metzinger", "industrial-leger", "industrial-delaunay"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 59, "page": 8, "outcome": "admit", "ku_ids": ["industrial-city"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 61, "page": 8, "outcome": "admit", "ku_ids": ["industrial-cendrars"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 62, "page": 8, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 63, "page": 8, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 64, "page": 8, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 65, "page": 8, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 66, "page": 9, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 68, "page": 9, "outcome": "admit", "ku_ids": ["industrial-sonia"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 71, "page": 9, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 72, "page": 9, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 73, "page": 9, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 74, "page": 9, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 75, "page": 10, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 76, "page": 10, "outcome": "admit", "ku_ids": ["industrial-calligramme", "industrial-lettre-ocean"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 78, "page": 10, "outcome": "admit", "ku_ids": ["industrial-coeur", "industrial-petite-auto"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch18", "block": 79, "page": 10, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 1, "page": 1, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 2, "page": 1, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 3, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 4, "page": 2, "outcome": "admit", "ku_ids": ["industrial-world-war-one"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 5, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 6, "page": 2, "outcome": "admit", "ku_ids": ["industrial-remarque", "industrial-all-quiet"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 7, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 8, "page": 2, "outcome": "admit", "ku_ids": ["industrial-vickers-gun", "industrial-mg08"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 9, "page": 2, "outcome": "admit", "ku_ids": ["industrial-big-bertha", "industrial-long-max"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 10, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 11, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 13, "page": 3, "outcome": "admit", "ku_ids": ["industrial-tank", "industrial-little-willie"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 14, "page": 3, "outcome": "admit", "ku_ids": ["industrial-mark-v"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 15, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 16, "page": 3, "outcome": "admit", "ku_ids": ["industrial-ua-submarine"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 18, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 19, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 20, "page": 3, "outcome": "admit", "ku_ids": ["industrial-dehavilland", "industrial-breguet"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 21, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 22, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 23, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 27, "page": 4, "outcome": "admit", "ku_ids": ["dh4"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 28, "page": 4, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 29, "page": 4, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 31, "page": 5, "outcome": "admit", "ku_ids": ["industrial-breguet14", "industrial-nieuport11"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 33, "page": 5, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 35, "page": 5, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 36, "page": 5, "outcome": "admit", "ku_ids": ["industrial-interrupter"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 37, "page": 5, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 38, "page": 5, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 39, "page": 5, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 41, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 42, "page": 6, "outcome": "admit", "ku_ids": ["industrial-von-zeppelin"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 44, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 45, "page": 6, "outcome": "admit", "ku_ids": ["industrial-wallis", "industrial-r80"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 46, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 47, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 49, "page": 7, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 50, "page": 7, "outcome": "admit", "ku_ids": ["industrial-propaganda"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 51, "page": 7, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 53, "page": 7, "outcome": "admit", "ku_ids": ["industrial-masterman", "industrial-raemakers"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 54, "page": 7, "outcome": "admit", "ku_ids": ["industrial-leete", "industrial-daddy-war", "industrial-lumley", "industrial-brangwyn"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 55, "page": 7, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 56, "page": 7, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 57, "page": 7, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 59, "page": 8, "outcome": "admit", "ku_ids": ["industrial-creel", "industrial-society-illustrators"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 61, "page": 8, "outcome": "admit", "ku_ids": ["industrial-hun-home", "industrial-raleigh", "industrial-norton", "industrial-keep-off", "industrial-hopps", "industrial-mad-brute"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 62, "page": 8, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 63, "page": 8, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 64, "page": 8, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 67, "page": 9, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 68, "page": 9, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 69, "page": 9, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 70, "page": 9, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 71, "page": 9, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 72, "page": 9, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 73, "page": 10, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 74, "page": 10, "outcome": "admit", "ku_ids": ["industrial-forain", "industrial-faivre", "industrial-biro"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 77, "page": 10, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 78, "page": 10, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 79, "page": 10, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 80, "page": 11, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 81, "page": 11, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 82, "page": 11, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch19", "block": 83, "page": 11, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 2, "page": 1, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 3, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 4, "page": 2, "outcome": "admit", "ku_ids": ["industrial-bloody-sunday"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 5, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 6, "page": 2, "outcome": "admit", "ku_ids": ["industrial-repin", "industrial-serov", "industrial-simplicissimus", "industrial-gulbrannson", "industrial-bruno-paul", "industrial-assiette"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 8, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 10, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 11, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 13, "page": 3, "outcome": "admit", "ku_ids": ["industrial-kustodiev", "industrial-world-art"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 14, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 15, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 16, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 18, "page": 3, "outcome": "admit", "ku_ids": ["industrial-hammer-sickle"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 19, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 20, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 21, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 24, "page": 4, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 26, "page": 4, "outcome": "admit", "ku_ids": ["industrial-lubok"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 27, "page": 4, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 28, "page": 4, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 29, "page": 4, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 30, "page": 5, "outcome": "admit", "ku_ids": ["industrial-apsit"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 31, "page": 5, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 33, "page": 5, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 34, "page": 5, "outcome": "admit", "ku_ids": ["industrial-deni", "industrial-bedni"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 35, "page": 5, "outcome": "admit", "ku_ids": ["industrial-rosta"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 36, "page": 5, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 37, "page": 5, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 38, "page": 5, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 40, "page": 6, "outcome": "admit", "ku_ids": ["industrial-cheremnykh", "industrial-mayakovsky", "industrial-malyutin", "industrial-kozlinsky", "industrial-lebedev"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 42, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 43, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 44, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 45, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 46, "page": 7, "outcome": "admit", "ku_ids": ["industrial-lenin-train", "industrial-red-star-ship"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 48, "page": 7, "outcome": "admit", "ku_ids": ["industrial-agit-porcelain", "industrial-chekhonin"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 50, "page": 7, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 51, "page": 7, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 52, "page": 7, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 53, "page": 7, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 54, "page": 8, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 55, "page": 8, "outcome": "admit", "ku_ids": ["industrial-agitprop"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 56, "page": 8, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 58, "page": 8, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 59, "page": 8, "outcome": "admit", "ku_ids": ["industrial-vitebsk"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 60, "page": 8, "outcome": "admit", "ku_ids": ["industrial-malevich", "industrial-black-square", "industrial-suprematism"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 61, "page": 8, "outcome": "admit", "ku_ids": ["industrial-proun", "lissitzky"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 62, "page": 8, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 63, "page": 8, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 64, "page": 8, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 66, "page": 9, "outcome": "admit", "ku_ids": ["industrial-unovis"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 67, "page": 9, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 69, "page": 9, "outcome": "admit", "ku_ids": ["industrial-two-squares", "industrial-two-squares"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 70, "page": 9, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 71, "page": 9, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 72, "page": 9, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 73, "page": 9, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 74, "page": 10, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 75, "page": 10, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 76, "page": 10, "outcome": "admit", "ku_ids": ["industrial-aesthetic-tasks", "industrial-strakhov"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 77, "page": 10, "outcome": "admit", "ku_ids": ["industrial-brik", "industrial-arvatov", "industrial-kushner", "industrial-tarabukin"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 79, "page": 10, "outcome": "admit", "ku_ids": ["industrial-kandinsky", "industrial-stepanova", "industrial-gan", "industrial-constructivism-manifesto", "industrial-inkhuk"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 80, "page": 10, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 81, "page": 10, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 84, "page": 11, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch20", "block": 85, "page": 11, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 1, "page": 1, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 2, "page": 1, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 3, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 4, "page": 2, "outcome": "admit", "ku_ids": ["industrial-klein", "industrial-fuchs", "industrial-pechstein"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 5, "page": 2, "outcome": "admit", "ku_ids": ["industrial-weimar-constitution"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 6, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 7, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 8, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 9, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 10, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 11, "page": 2, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 13, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 14, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 15, "page": 3, "outcome": "admit", "ku_ids": ["industrial-poelzig", "industrial-bosch"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 17, "page": 3, "outcome": "admit", "ku_ids": ["industrial-arts-council", "industrial-november-group"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 18, "page": 3, "outcome": "admit", "ku_ids": ["industrial-fagus"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 19, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 20, "page": 3, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 21, "page": 4, "outcome": "admit", "ku_ids": ["industrial-alpine-architecture", "industrial-dissolution-cities"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 22, "page": 4, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 23, "page": 4, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 24, "page": 4, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 25, "page": 4, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 26, "page": 4, "outcome": "admit", "ku_ids": ["industrial-wieland-herzfelde", "industrial-neue-jugend", "industrial-heartfeld"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 27, "page": 4, "outcome": "admit", "ku_ids": ["industrial-hausmann", "industrial-hoch", "industrial-baader", "industrial-jung", "industrial-grosz", "industrial-dada-club"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 28, "page": 4, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 29, "page": 4, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 32, "page": 5, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 33, "page": 5, "outcome": "admit", "ku_ids": ["industrial-der-dada", "industrial-dadaco"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 34, "page": 5, "outcome": "admit", "ku_ids": ["industrial-photomontage"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 35, "page": 5, "outcome": "admit", "ku_ids": ["industrial-jedermann"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 36, "page": 5, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 37, "page": 5, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 40, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 41, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 42, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 43, "page": 6, "outcome": "admit", "ku_ids": ["industrial-tatlin-home"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 44, "page": 6, "outcome": "admit", "ku_ids": ["industrial-kitchen-knife"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 46, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 47, "page": 6, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 49, "page": 7, "outcome": "admit", "ku_ids": ["industrial-dada-fair"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 50, "page": 7, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 52, "page": 7, "outcome": "admit", "ku_ids": ["industrial-doesburg", "industrial-moholy-nagy"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 53, "page": 7, "outcome": "admit", "ku_ids": ["industrial-veshch-journal"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 54, "page": 7, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 55, "page": 7, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 56, "page": 7, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 58, "page": 8, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 59, "page": 8, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 60, "page": 8, "outcome": "admit", "ku_ids": ["industrial-mecano"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 62, "page": 8, "outcome": "admit", "ku_ids": ["industrial-schwitters", "industrial-merz"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 63, "page": 8, "outcome": "admit", "ku_ids": ["industrial-topography-typography"], "note": "逐段阅读，所选陈述为原书明确给出的日期、身份、组织职能、技术定义或产品属性。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 64, "page": 8, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 65, "page": 8, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}
+{"source_id": "ch21", "block": 66, "page": 8, "outcome": "read_no_admission", "ku_ids": [], "note": "逐段阅读，本批未从此块建卡；页眉、版面信息、仅提及对象或需要更多证据者保留在来源层。", "review_method": "LLM_semantic_reading"}

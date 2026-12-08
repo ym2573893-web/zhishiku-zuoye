@@ -1,0 +1,48 @@
+---
+title: "王公香烟（Maharaja Cigarettes）"
+name_en: "Maharaja Cigarettes"
+type: person
+sub_type: painter
+sources:
+  - citation: "《世界设计史》第 2 卷 · 第34章 亚洲：印度、缅甸及其他地区"
+    location: "p.17 B6"
+    doc_id: ch34
+created: 2026-12-08
+updated:
+  - date: 2026-12-08
+    note: 知识蒸馏批量建卡；关系与证据经脚本机械校验
+status: active
+evidence_status: source_backed
+confidence: medium
+---
+
+# 王公香烟（Maharaja Cigarettes）
+
+## 描述
+
+**中文：** 尽管作品中常常出现神话题材，但他对肖像画等其他艺术流派也同样有着浓厚的兴趣，他在为班加罗尔市烟草公司（the City Tobacco Company of Bangalore）生产的王公香烟（Maharaja Cigarettes）创作广告月份牌时便绘制了迈索尔王公形象（图34.06）。 [S1，p.17 B6]
+
+**English:** Maharaja Cigarettes — a 人物 entry recorded in *World Design History*, vol. 2, 第34章 亚洲：印度、缅甸及其他地区, p.17 B6; source excerpt quoted above.
+
+## 知识主体
+
+| 属性 | 值 | 证据 |
+|---|---|---|
+| 类型 | 人物／painter | [S1，p.17 B6] |
+| 书中位置 | 第34章 亚洲：印度、缅甸及其他地区（p.17 B6） | [S1，p.17 B6] |
+| 关系度 | 3 条关系（显式与规则推断合计） | [S1，p.17 B6] |
+
+## 来源语境
+
+S1 · 《世界设计史》第 2 卷 · 第34章 亚洲：印度、缅甸及其他地区。本条知识元在该章文本块 B6（p.17 B6）中被明确提及，句意见上方引文。
+
+## 关系
+
+**与机构**
+- 成员：[班加罗尔市烟草公司](../institutions/the-city-tobacco-company-of-bangalore.md)。规则推断·R-MEMBER-COOC。[S1，p.17 B6]
+- 成员：[烟草公司](../institutions/ku-27886fb5.md)。规则推断·R-MEMBER-COOC。[S1，p.17 B6]
+
+**与事件**
+- 参与：[展览会](../events/ku-64da2e05.md)。规则推断·R-CHAPTER-COOC。[S1，同章共现]
+
+[九列证据](../../evidence/persons/maharaja-cigarettes.md)

@@ -1,0 +1,3 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-franz-lenhart-001 | franz-lenhart | 知识主体 | ch27 | p.33 B4 | 在以这种体裁创作广告海报的意大利艺术家中，有马里奥·格罗斯（Mario Gros, 1888—1977）、乔凡尼·明戈齐（Giovanni Mingozzi, 1891—?）、保罗·嘉瑞图（Paolo Garretto, 1903—1989）、马里奥·布波（Mario Puppo, 1905—1977）、阿拉萨（Araca, 1898—?）、吉奥吉奥·费德里克·达波维奇（Giorgio Federico Dabovich, 1902—1956），用旅游海报宣传奥地利的蒂罗尔和意大利的名胜古迹的奥地利人弗兰兹·兰哈特（Franz Lenhart, 1898—1992），以及在热那亚而非大多数其他艺术家定居的米兰工作的菲利普·罗莫利（Filippo Romoli, 1928—1968）。 | source_claim | book_world-design-history | — |

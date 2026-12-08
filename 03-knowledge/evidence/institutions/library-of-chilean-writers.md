@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-library-of-chilean-writers-001 | library-of-chilean-writers | 知识主体 | ch30 | p.12 B6 | 20世纪30年代中期，曾在圣地亚哥高等艺术学院与俄罗斯的移民艺术家鲍里斯·格里戈里耶夫（Boris Grigoriev, 1886—1939）一起学习，并有在柏林应用设计学院学习经历的画家及图形艺术家古斯塔夫·卡拉斯科（Gustavo Carrasco, 1907—1999）开始为蜿蜒出版社工作，并于1937年为智利作家图书馆（Library of Chilean Writers）设计了一系列颇为赏心悦目的封面。 | source_claim | book_world-design-history | — |
+| evd-library-of-chilean-writers-002 | library-of-chilean-writers | 知识主体 | ch28 | p.90 B1 | 平面设计的一般性研究中包含这一时期素材的包括：R. 罗杰·雷明顿和丽莎·波登施泰德的《美国现代主义：平面设计，1920—1960》、R. 罗杰·雷明顿和芭芭拉·霍迪克的《美国平面设计的九大先锋》、菲利普·梅格斯的《平面设计史》（第三版）以及莱昂·福朗德和约瑟夫·赫夫特的《平面设计：平面设计艺术的新旧大师图书馆》。 | source_claim | book_world-design-history | — |

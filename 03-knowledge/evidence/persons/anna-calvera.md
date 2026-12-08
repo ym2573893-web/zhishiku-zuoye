@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-anna-calvera-001 | anna-calvera | 知识主体 | ch12 | p.50 B1 | 文森特·美斯特里（Vicente Maestre）的论文《艺术应用行业：19世纪巴塞罗那制成品艺术的再生》（De la Aplicación del Arte a la Industria: La Regeneración de las Manufacturas Artísticas Barcelonenesas en el s. XIX）发表在安娜·卡尔维拉（Anna Calvera）和麦奎尔·马洛尔编写的《放眼海外的设计史：历史与设计史》（Historiar desde la Perifera: Historia e Historias del Diseño）描写了19世纪巴塞罗那工业艺术的发展。 | source_claim | book_world-design-history | — |
+| evd-anna-calvera-002 | anna-calvera | 知识主体 | ch27 | p.65 B1 | 葡萄牙在两次世界大战之间的设计文献不多，但玛格瑞达·艾克西埃奥里（Margarida Acciaiuoli）对大型国家展览的研究《新国家体制展，1934—1940》中可以找到一些有用的资料。此外，还有罗波（Lobo）的《广告海报：伯豪公司的收藏》；海伦娜·巴博萨（Helena Barbosa）、安娜·卡瓦罗（Anna Calvera）和瓦斯科·布兰科（Vas | source_claim | book_world-design-history | — |

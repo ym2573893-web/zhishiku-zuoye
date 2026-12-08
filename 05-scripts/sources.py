@@ -2,6 +2,7 @@
 import hashlib
 import json
 import re
+from html.parser import HTMLParser
 from pathlib import Path
 
 PROJECT = Path(__file__).resolve().parents[1]
@@ -13,6 +14,20 @@ def sha(path):
 def dump(path, data):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+class TableText(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.parts=[]
+    def handle_data(self, text):
+        self.parts.append(text)
+    def handle_endtag(self, tag):
+        if tag in ("td","th"):
+            self.parts.append("\t")
+        if tag=="tr":
+            self.parts.append("\n")
+    def text(self):
+        return "\n".join(line.rstrip("\t") for line in "".join(self.parts).splitlines()).strip()
 
 def library(pdf_root=DEFAULT_PDFS, result_roots=DEFAULT_RESULTS):
     exports = {}
@@ -62,6 +77,10 @@ def library(pdf_root=DEFAULT_PDFS, result_roots=DEFAULT_RESULTS):
             s = b.get("text") or b.get("list_items") or b.get("image_caption") or b.get("table_caption") or ""
             if isinstance(s,list):
                 s = " ".join(s)
+            if b.get("type")=="table" and b.get("table_body"):
+                parser=TableText()
+                parser.feed(b["table_body"])
+                s="\n".join(part for part in [s,parser.text()] if part)
             if s.strip():
                 blocks[idx] = dict(page=b["page_idx"]+1, text=s, kind=b.get("type"), heading=bool(b.get("text_level")), bbox=b.get("bbox"))
         docs[sid] = dict(match=match,title=pdf.stem, volume=volume, pdf=pdf.relative_to(pdf_root).as_posix(),sha256=digest,

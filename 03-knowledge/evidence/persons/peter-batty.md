@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-peter-batty-001 | peter-batty | 知识主体 | ch11 | p.31 B2 | 关于武器设计，可以看阿格尼斯·达·安吉奥(Agnès D'Angio)的《施耐德公司及其工程：国际国内的实践探索，1836—1949》（Schneider et Cie et la Naissance de L'Ingénérie: Des Pratiques Internes à l'Aventure Internationale, 1836—1949）和彼得·拜迪（Peter Batty）的《克虏伯之屋：武装纳粹的钢铁王朝》（The House of Krupp: The Steel Dynasty That | source_claim | book_world-design-history | — |
+| evd-peter-batty-002 | peter-batty | 知识主体 | ch19 | p.11 B2 | 有关第一次世界大战武器的资料来源众多。例如，有多家网站致力于关注第一次世界大战的飞机。彼得·巴蒂（Peter Batty）的著作《克虏伯的房子：武装纳粹的钢铁王朝》（The House of Krupp: The Steel Dynasty that Armed the Nazis）介绍了第一次世界大战的武器生产商克虏伯公司，而罗伯特·M.西蒙诺(Rober | source_claim | book_world-design-history | — |

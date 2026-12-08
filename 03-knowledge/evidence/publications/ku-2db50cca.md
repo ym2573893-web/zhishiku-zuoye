@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-ku-2db50cca-001 | ku-2db50cca | 知识主体 | ch33 | p.40 B1 | 托马斯（Lynn M. Thomas）的文章“20世纪30年代南非现代女性和种族尊重”，（The Modern Girl and Racial Respectability in 1930s South Africa），《非洲历史杂志》47，no.3（2006），以及“南非的皮肤美白剂：跨国纠缠和自我技术”（Skin Lighteners in South Africa: Transnational Entanglements and Technologies of the Self），来自格伦（Evelyn Nakano Glenn）的《不同的色调：为什么肤色很重要》（Shades of Difference: Why Skin Color Matters），是针对非洲广告进行研究罕见成果。 | source_claim | book_world-design-history | — |
+| evd-ku-2db50cca-002 | ku-2db50cca | 知识主体 | ch17 | p.54 B2 | 关于美学的问题，在里古拉斯·马菲的文章《1909—1929年，美国约翰·科顿·达纳（John Cotton Dana）和政治化的工业艺术展》（John Cotton Dana and the Politics of Exhibiting Industrial Art in the US, 1909—1929）中有解释，2000年第四期《设计历史杂志13》（Journal of Design History 13）。 | source_claim | book_world-design-history | — |

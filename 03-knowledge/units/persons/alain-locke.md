@@ -1,0 +1,48 @@
+---
+title: "艾兰·洛克（Alain Locke）"
+name_en: "Alain Locke"
+type: person
+sub_type: writer
+sources:
+  - citation: "《世界设计史》第 2 卷 · 第28章美国"
+    location: "p.75 B1"
+    doc_id: ch28
+created: 2026-12-08
+updated:
+  - date: 2026-12-08
+    note: 知识蒸馏批量建卡；关系与证据经脚本机械校验
+status: active
+evidence_status: source_backed
+confidence: medium
+---
+
+# 艾兰·洛克（Alain Locke）
+
+## 描述
+
+**中文：** 道格拉斯在“哈莱姆文艺复兴运动”中非常活跃，这个运动在20世纪20年代由作家和哲学家艾兰·洛克（Alain Locke）发起，鼓励黑人艺术家从非洲图像和风格中寻找创意灵感。 [S1，p.75 B1]
+
+**English:** Alain Locke — a 人物 entry recorded in *World Design History*, vol. 2, 第28章美国, p.75 B1; source excerpt quoted above.
+
+## 知识主体
+
+| 属性 | 值 | 证据 |
+|---|---|---|
+| 类型 | 人物／writer | [S1，p.75 B1] |
+| 书中位置 | 第28章美国（p.75 B1） | [S1，p.75 B1] |
+| 关系度 | 3 条关系（显式与规则推断合计） | [S1，p.75 B1] |
+
+## 来源语境
+
+S1 · 《世界设计史》第 2 卷 · 第28章美国。本条知识元在该章文本块 B1（p.75 B1）中被明确提及，句意见上方引文。
+
+## 关系
+
+**与机构**
+- 成员：[包豪斯](../institutions/bauhaus.md)。规则推断·R-CHAPTER-COOC。[S1，同章共现]
+
+**与出版物**
+- 作者：[文学期刊](../publications/ku-6bc59bea.md)。规则推断·R-AUTHOR-COOC。[S1，p.75 B1]
+- 作者：[黑人艺术家](../publications/ku-949c0c8d.md)。规则推断·R-AUTHOR-COOC。[S1，p.75 B1]
+
+[九列证据](../../evidence/persons/alain-locke.md)

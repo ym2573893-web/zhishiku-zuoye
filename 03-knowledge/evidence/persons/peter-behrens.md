@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-peter-behrens-001 | peter-behrens | 知识主体 | ch12 | p.24 B4 | 主要艺术家和插图师有汉斯·克里斯坦森（Hans Christensen, 1866—1945年）、布鲁诺·保罗（Bruno Paul, 1874—1968年）、路德维希·凡·祖博世（Ludwig von Zumbusch, 1861—1927年）、皮特·伯恩斯（Peter Behrens, 1868—1940年）、奥托·艾克曼（Otto Eckmann, 1865—1902年）、理查德·雷曼施密特（Richard Riemerschmid, 1868—1957年）和伯纳德·潘考克（Bernhard Pankok, 1872—1943年），他们所有人也都非常活跃地从事装饰艺术。 | source_claim | book_world-design-history | — |
+| evd-peter-behrens-002 | peter-behrens | 知识主体 | ch25 | p.55 B4 | 普尔克尼克对历史的专心可以与南斯拉夫新兴的与其他东欧国家相当的现代建筑运动形成鲜明对比。到1928年，塞尔维亚已经开始了这样一个运动，其中一个成员德雷吉萨·布拉索文（Dragiša Brašovan, 1887—1965）被选中设计南斯拉夫的巴塞罗那世界博览会展馆。他温和的装饰性现代主义结构最初获得了一个展示馆设计的一等奖，但是这个奖品随后被撤回并授予了密斯 | source_claim | book_world-design-history | — |

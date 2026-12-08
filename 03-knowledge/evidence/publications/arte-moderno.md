@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-arte-moderno-001 | arte-moderno | 知识主体 | ch18 | p.27 B5 | （Jacques Damase）的《排版革命》（Révolution Typographique）、约翰纳·德拉克（Johanna Drucker）的《可见词：实验排版和现代艺术，1909—1923》（The Visible Word: Experimental Typography and Modern Art）以及史蒂芬·海乐（Steven Heller）的《梅尔斯到移民和超越：二十世纪的前卫杂志设计》（Merz to Émigré and Beyond: Avant-Garde Magazine Design of the Twentieth Century）。 | source_claim | book_world-design-history | — |
+| evd-arte-moderno-002 | arte-moderno | 知识主体 | ch18 | p.24 B7 | 国际现代艺术展览会(International Exhibition of Modern Art)，又称军械库展览，于1913年在纽约开幕，法国艺术家马塞尔·杜尚（Marcel Duchamp, 1887—1968年）的绘画作品《下楼梯的裸女》（Nude Descending a Staircase）引起了人们的一片哗然。 | source_claim | book_world-design-history | — |

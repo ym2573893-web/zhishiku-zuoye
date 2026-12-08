@@ -1,0 +1,3 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-ku-9f7cee47-001 | ku-9f7cee47 | 知识主体 | bibliography | p.1 B3 | 讨论美国企业与德国合作的三本书是埃德温·布莱克（Edwin Black）的《IBM和大屠杀：纳粹德国与美国最强大的公司之间的战略联盟》（IBMand the Holocaust: The Strategic Alliance between Nazi Germany and America's Most Powerful Corporation); 小亨利·阿什比特纳（Henry Ashby Turner Jr.）的《通用汽车和纳粹：控制欧宝，欧洲最大的汽车制造商的斗争》（General Motors and the Nazis: The Struggle for Control of Opel, Europe's Biggest Carmaker）； | source_claim | book_world-design-history | — |

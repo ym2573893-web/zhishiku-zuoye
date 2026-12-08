@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-raymond-hutchings-001 | raymond-hutchings | 知识主体 | ch20 | p.29 B2 | 威廉·布莱克威尔（William Blackwell）的《俄罗斯工业化：历史视角》（The Industrialization of Russia: An Historical Perspective）着眼于工业发展情况，与此相关的还有雷蒙德·哈钦斯（Raymond Hutchings）的《苏联科学、技术与设计：渗透与融合》（Soviet Science, Technology, Design: Interaction and Convergence）。 | source_claim | book_world-design-history | — |
+| evd-raymond-hutchings-002 | raymond-hutchings | 知识主体 | ch27 | p.64 B3 | 尽管许多苏联的设计文献关注五年计划，但也还有少量出版物讨论了后一时期的设计，其中有亚历山大·拉文瑞提文（Alexander Lavrentiev）和宇瑞·V.纳萨诺娃（Yuri V. Nasarov）的《俄国设计：传统和实验：1920—1960）和雷蒙德·哈奇斯（Raymond Hutchings）的《苏联、技术、设计：互动与融合》。威廉姆·L.布莱克威尔（ | source_claim | book_world-design-history | — |

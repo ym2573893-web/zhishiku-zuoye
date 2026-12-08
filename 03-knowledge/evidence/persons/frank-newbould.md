@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-frank-newbould-001 | frank-newbould | 知识主体 | ch23 | p.2 B2 | 这些海报艺术家，主要有杰拉尔德·普赖斯（Gerald Spencer Pryse）、胡瑞德·泰勒（Fred Taylor, 1875—1963）、弗兰克·纽伯德（Frank Newbould, 1887—1951）、查尔斯·皮尔斯（Charles Pears, 1873—1958）、巴纳德·林托特（E. Barnard Lintott, 1875—1951）、肯尼思·D.休史密斯（Kenneth D. Shoesmith, 1890—1939）、艾德里安·阿林森（Adrian Allinson, 1890—1959）、埃德加·安斯沃思（Edgar Ainsworth, 1906—1975）、F. C.赫里克（F. C. Herrick, 1887—1970）和唐纳德·吉尔（MacDonald Gill, 1884—1957）等，其中赫里克也为展览设计过正式字体，而唐纳德·吉尔已在早期伦敦地铁地图设计中获得了一定的声誉。 | source_claim | book_world-design-history | — |
+| evd-frank-newbould-002 | frank-newbould | 知识主体 | ch23 | p.22 B1 | 在这些艺术家中，有胡瑞德·泰勒（Fred Taylor）、弗兰克·纽伯德（Frank Newbould）和弗兰克·勃朗琼（Frank Brangwyn, 1867—1956），他们以非常浪漫的方式来描绘自然美景，尽管最终是以商业的形式呈现。 | source_claim | book_world-design-history | — |

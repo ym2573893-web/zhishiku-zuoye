@@ -1,0 +1,88 @@
+global-boutet	member_of	global-arts-francais	ch22	14	公司成员包括画家和插画家毛里斯·布泰·德·蒙韦尔
+global-jaulmes	member_of	global-arts-francais	ch22	14	公司成员包括画家和插画家毛里斯·布泰·德·蒙韦尔（Maurice Boutet de Monvel, 1851—1913）；擅长壁画、挂毯和装饰纺织品的建筑师古斯塔夫-路易斯·乔米斯
+global-vera	member_of	global-arts-francais	ch22	14	公司成员包括画家和插画家毛里斯·布泰·德·蒙韦尔（Maurice Boutet de Monvel, 1851—1913）；擅长壁画、挂毯和装饰纺织品的建筑师古斯塔夫-路易斯·乔米斯（Gustave-Louis Jaulmes, 1873—1959）；画家、雕塑家和木雕工艺师保罗·维拉
+global-purism-article	creator	corbusier	ch22	63	勒·柯布西耶和奥泽方刊出了一篇名为《纯粹主义》的文章
+global-purism-article	creator	global-ozenfant	ch22	63	勒·柯布西耶和奥泽方刊出了一篇名为《纯粹主义》的文章
+global-towards-architecture	creator	corbusier	ch22	64	勒·柯布西耶是瑞士人，既不与艺术家-装饰家协会也不和法国政府基于传统的国家风格保持一致。他在1923年出版的著作《走向新建筑》一书中坚持自己对机器美学的论战
+corbusier	proposed	global-machine-ideal	ch22	64	勒·柯布西耶是瑞士人，既不与艺术家-装饰家协会也不和法国政府基于传统的国家风格保持一致。他在1923年出版的著作《走向新建筑》一书中坚持自己对机器美学的论战，尽管这本书来自他和奥泽方一起在《新精神》杂志中发表的文章。他最突出的观点是“机器是设计的理想模板”
+global-decorative-art-today	creator	corbusier	ch22	97	勒·柯布西耶出版了《今日装饰艺术》
+global-mallet	member_of	global-uam	ch22	107	创始成员几乎都是建筑师或家具设计师，包括罗伯特·马莱特-史提文斯
+global-herbst	member_of	global-uam	ch22	107	创始成员几乎都是建筑师或家具设计师，包括罗伯特·马莱特-史提文斯、弗朗西斯·茹尔丹、雷内·赫比斯特
+global-chareau	member_of	global-uam	ch22	107	创始成员几乎都是建筑师或家具设计师，包括罗伯特·马莱特-史提文斯、弗朗西斯·茹尔丹、雷内·赫比斯特和皮埃尔·夏罗
+global-henry	member_of	global-uam	ch22	107	海伦·亨利、夏洛特·贝里安、艾琳·格雷，以及长期呼吁现代主义发展方向的勒·柯布西耶
+perriand	member_of	global-uam	ch22	107	海伦·亨利、夏洛特·贝里安、艾琳·格雷，以及长期呼吁现代主义发展方向的勒·柯布西耶
+global-gray	member_of	global-uam	ch22	107	海伦·亨利、夏洛特·贝里安、艾琳·格雷，以及长期呼吁现代主义发展方向的勒·柯布西耶
+corbusier	member_of	global-uam	ch22	107	海伦·亨利、夏洛特·贝里安、艾琳·格雷，以及长期呼吁现代主义发展方向的勒·柯布西耶
+global-cassandre	member_of	global-uam	ch22	107	加入联盟的平面设计师有A.M.卡桑德拉、让·卡吕和保罗·柯林
+global-carlu	member_of	global-uam	ch22	107	加入联盟的平面设计师有A.M.卡桑德拉、让·卡吕和保罗·柯林
+global-colin	member_of	global-uam	ch22	107	加入联盟的平面设计师有A.M.卡桑德拉、让·卡吕和保罗·柯林
+global-mechanical-mary	creator	global-bernard	ch22	122	伯纳德为1930年展览的海报创作了沙龙标志，采用了一个内含齿轮的女性形象。这个标志被称为“机械玛丽”
+global-bebe	creator	global-bugatti	ch22	127	布加蒂的设计的“宝贝”汽车的第一版在1905年完成
+eclipse401	creator	global-pourtout	ch22	132	“日食401”的车身由法国定制车厂普尔图公司的首席设计师马塞尔·普尔图（Marcel Pourtout, 1894—1979）设计
+global-citroen-c	creator	global-moyet	ch22	143	C型车，这是一款小型两座车，由爱德蒙·莫雅哥（Edmond Moyet, 1884—1961）设计
+global-moyet	member_of	global-citroen-firm	ch22	143	由爱德蒙·莫雅哥（Edmond Moyet, 1884—1961）设计，工程师朱尔斯·萨洛蒙（Jules Salomon, 1873—1963）负责制造。两人都在雪铁龙驻厂设计中心工作
+global-salomon	member_of	global-citroen-firm	ch22	143	由爱德蒙·莫雅哥（Edmond Moyet, 1884—1961）设计，工程师朱尔斯·萨洛蒙（Jules Salomon, 1873—1963）负责制造。两人都在雪铁龙驻厂设计中心工作
+global-bertoni	member_of	global-citroen-firm	ch22	150	弗拉米尼奥·贝托尼（Flaminio Bertoni, 1903—1964），他1931年来到法国加入雪铁龙公司
+global-profit-loss	creator	global-iribe	ch22	174	保罗·艾里布（Paul Iribe, 1883—1935），发表了一篇文章《利润与损失》
+global-intransigeant	creator	global-cassandre	ch22	218	卡桑德拉 1925 年为巴黎报纸《不妥协者》（L'Intransigeant）制作的海报
+global-nord-express	creator	global-cassandre	ch22	227	他为法国铁路设计的海报《北线快车》（1927年）以斜角表现了运动中的火车
+global-bifur	creator	global-cassandre	ch22	251	卡桑德拉设计了“德贝尔尼和佩尼奥”公司最激进的一种字体“毕弗”体（Bifur）
+global-acier	creator	global-cassandre	ch22	255	卡桑德拉为“德贝尔尼和佩尼奥”公司设计了第二款字体“钢铁”体（Acier）
+global-peignot-type	creator	global-cassandre	ch22	255	卡桑德拉开始为这家造字厂设计第三种字体，1937年发布时称为“佩尼奥”体（Peignot）
+global-tallents	member_of	global-emb	ch23	3	所有的媒介活动由营销管理局的局长史蒂芬·塔伦茨（Stephen Tallents, 1884—1958）来领导
+pick	member_of	global-emb	ch23	4	顾问团还包括弗兰克·皮克（Frank Pick）
+global-milner-gray	member_of	global-sia	ch23	15	协会发起人之一是米尔纳·格雷（Milner Gray, 1899—1997），他是长期活跃在工业艺术协会的成员
+pick	member_of	global-dia	ch23	26	对英国设计最有影响力的工业设计协会成员是弗兰克·皮克（Frank Pick）
+pick	member_of	global-lptb	ch23	26	皮克仍然是地铁系统的公职人员，并成为伦敦旅客委员会的常务总经理
+global-power-poster	creator	global-kauffer	ch23	30	1931年，麦克莱特·考福尔设计的海报《动力，伦敦地铁的神经中枢》
+global-underground-map	creator	global-beck	ch23	44	亨利·贝克（Henry Beck, 1903—1974）所设计的全新理念的地铁站示意图
+global-chermayeff	member_of	global-waring-gillow	ch23	49	塞吉·希玛耶夫（Serge Chermayeff, 1900—1996）的俄国人加入这家公司
+global-sp4b	creator	global-oliver-bernard	ch23	56	在SP4B扶手椅中，伯纳德采用绿色人造皮——一种人造塑料——设计了一套软椅
+pick	member_of	global-cai	ch23	67	艺术与工业委员会是由弗兰克·皮克作为主席领导的
+global-coates	member_of	global-unit-one	ch23	83	科茨活跃在两个组织之间，即“火星”（MARS）与“第一单元”（Unit One）
+global-nicholson	member_of	global-unit-one	ch23	83	除了科茨之外，成员中还有画家本·尼克尔森
+global-moore	member_of	global-unit-one	ch23	83	除了科茨之外，成员中还有画家本·尼克尔森（Ben Nicholson, 1894—1982）、雕刻家亨利·摩尔
+global-hepworth	member_of	global-unit-one	ch23	83	除了科茨之外，成员中还有画家本·尼克尔森（Ben Nicholson, 1894—1982）、雕刻家亨利·摩尔（Henry Moore, 1898—1986）与芭芭拉·赫普沃斯
+global-summers-chair	creator	global-summers	ch23	93	1934年，萨莫斯设计的沙发椅是一件由弯曲胶合板单个部件做成的
+global-ad65	creator	global-coates	ch23	113	图 23.07：威尔斯·科茨，红犀牛 AD-65 无线收音机，1934 年。
+global-hmv-iron	creator	global-barman	ch23	121	由克里斯汀·巴曼（Christian Barman, 1898—1980）所设计的流线型HMV电熨斗
+global-bestlite	creator	global-best	ch23	123	罗伯特·杜德利·贝斯特(Robert Dudley Best, 1892—1984)所设计的，贝斯特是灯具设计师和制造商。1930年，他所设计的贝斯特莱特（Bestlite）桌灯
+global-household-engineering	creator	global-frederick	ch23	128	1920年，克莉丝汀·弗雷德里克出版了一本名为《家务工程：家具的科学管理》的书
+global-design-civilization	creator	global-carrington	ch23	130	在他1934年出版的《文明中的设计》中，卡林顿站在艺术家的角度
+global-art-industry	creator	global-read	ch23	136	赫伯特·里德（1893—1968）是机器美学最热情的支持者。1934年，他在《艺术与工业》这本书中说
+global-austin7	creator	global-austin	ch23	153	“奥斯丁7”，这款汽车是由赫伯特·奥斯丁和一位年轻的设计师斯坦利·埃奇（Stanley Edge, 1903—1990）设计的
+global-austin7	creator	global-edge	ch23	153	“奥斯丁7”，这款汽车是由赫伯特·奥斯丁和一位年轻的设计师斯坦利·埃奇（Stanley Edge, 1903—1990）设计的
+global-layout-practice	creator	global-tolmer	ch22	264	亚历山大·托尔梅出版了一本重要的著作《布局的理论与实践》
+global-brodovitch	member_of	global-athelia	ch22	267	聘请布罗多维奇为他们新建的设计工作室“阿瑟利亚”（Athélia）工作
+global-gresley	member_of	global-lner	ch23	172	奈吉尔格·雷斯利（Nigel Gresley, 1876—1941）是伦敦与东北地区铁路公司的首席机械工程师
+global-shell-everywhere	creator	global-ainsworth	ch23	168	埃德加·安斯沃思，“无论你去哪儿，你觉得壳牌可靠”，招贴广告，1934 年。
+imperial-airways	creator	global-lee-elliott	ch23	223	李-艾略特, 帝国航空海报, 1935 年。
+global-morison	member_of	global-monotype	ch23	230	斯坦利·莫里森（Stanley Morison, 1889—1967）被任命为蒙纳公司的版式设计顾问
+global-morison	member_of	global-fleuron-society	ch23	231	1922年，莫里森成为装饰协会（Fleuron Society）的创立者成员之一
+global-gill-sans	creator	global-eric-gill	ch23	241	埃里克·吉尔，“GillSans”字体，1928年。
+global-perpetua	creator	global-eric-gill	ch23	244	吉尔设计的其他字体如“佩尔佩图阿”（Perpetua）（1929—1930）
+global-golden-cockerel	creator	global-eric-gill	ch23	244	吉尔设计的其他字体如“佩尔佩图阿”（Perpetua）（1929—1930）和“戈尔登可克瑞”（Golden Cockerel）（1929）
+global-essay-typography	creator	global-eric-gill	ch23	246	《印刷术随笔》中，吉尔阐述了自己的印刷设计哲学
+global-times-new-roman	creator	global-morison	ch23	253	斯坦利·莫里斯，新罗马字体，1932年。
+global-albertus	creator	global-wolpe	ch23	256	“艾伯塔斯（Albertus）”（1932—1940），是由伯特霍尔德·沃尔普（Berthold Wolpe, 1905—1989）设计的
+chrysler65	creator	global-havinden	ch23	266	艾希莉·哈文登，《脱帽向新克莱斯勒 65 致敬》海报（德国版本），1929 年。
+global-paulsson	member_of	global-slojdf	ch26	7	从1916年加入瑞典手工艺与设计协会起至30年代均是该协会的核心成员
+global-everyday-beauty	creator	global-paulsson	ch26	8	格雷格尔·波尔森于1919年出版的重要的著作《更多美好的日用物品》
+global-beauty-all	creator	global-ellen-key	ch26	7	艾伦在她1899年出版的小册子《每个人的美丽》
+kage	member_of	global-gustavsberg	ch26	16	威廉·科格（Wilhelm Käge, 1889—1960），前海报设计师，1917年加入古斯塔夫斯贝里陶瓷厂
+global-gate	member_of	global-orrefors	ch26	19	奥列佛玻璃厂在1916年聘请了西蒙·戈特
+global-hald	member_of	global-orrefors	ch26	19	奥列佛玻璃厂在1916年聘请了西蒙·戈特（Simon Gate, 1883—1945），在1917年聘请了爱德华·哈尔德
+volvo	creator	global-mas-olle	ch26	27	马斯·奥尔为ÖV4设计了十种原型体
+global-josef-frank	member_of	global-svenskt-tenn	ch26	41	约瑟夫·弗兰克（Josef Frank, 1885—1967）从奥地利移民到了瑞典，开始制造纺织品以及进行家具设计，两年后成为Svenskt Tenn的首席设计师
+global-aga	creator	global-dalen	ch26	42	古斯塔夫·达伦（Gustav Dalén, 1869—1937）是Svenska AB气体蓄能器公司的首席工程师，于1922设计了革命AGA炉
+global-praktika	creator	kage	ch26	56	威廉·科格在1933年为古斯塔夫斯贝里地区设计的布拉格提卡（Praktika）陶器制品
+global-klint-deck-chair	creator	global-klint	ch26	79	克林特于1933年为家具制造商Rudolph Rasmussen设计的折叠躺椅
+global-mk-chair	creator	global-koch	ch26	80	摩根斯·库奇（Mogens Koch, 1898—1992）是克林特的一名前助手，他于1932年设计的MK旅行椅
+global-luxo	creator	global-jacobsen	ch26	129	雅各布·雅各布森（Jacob Jacobsen, 1901—1996）根据1934年乔治·卡沃丁（George Carwardine）设计的Anglepoise灯改造而成。同一年他设计了Anglepoise灯的变化类型，被他称为Luxo L-1
+global-savoy	creator	global-alvar	ch26	152	1936年阿尔瓦·阿尔托凭借一个花瓶的设计赢得了另一个卡尔胡拉-伊塔拉竞赛
+global-ah	creator	global-ekholm	ch26	162	阿拉伯公司开始营销耶克霍姆的简化AH晚餐具
+global-ar	creator	global-ekholm	ch26	164	阿拉伯公司推出了耶克霍姆的另一套简易系列餐具 AR
+global-tynell	member_of	global-taito	ch26	170	它的总设计师和灵魂人物，艺术家和金属匠帕沃·泰内尔
+global-tapiovaara	member_of	global-asko	ch26	178	塔皮瓦拉工作于阿尔泰克的伦敦办公室，之后又在巴黎的勒·柯布西耶建筑室当学徒。有了这个背景，他回到芬兰从1937年到1940年担任阿斯克的艺术总监
+aino	member_of	global-artek	ch26	201	尼尔斯-古斯塔夫·哈赫勒和艾诺·阿尔托是首批管理者，艾诺在二战时哈赫勒死后仍独自掌管公司
+beckman	member_of	global-swedish-posters	ch26	228	贝克曼在斯德哥尔摩经营一家小工作室，他推动提高了瑞典广告艺术家的地位。在1936年他与其他艺术家共同组成瑞典海报艺术家协会

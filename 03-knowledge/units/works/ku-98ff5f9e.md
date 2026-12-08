@@ -1,0 +1,44 @@
+---
+title: "部落字体"
+name_en: ""
+type: work
+sub_type: graphic
+sources:
+  - citation: "《世界设计史》第 1 卷 · 第17章 欧美现代设计"
+    location: "p.51 B9"
+    doc_id: ch17
+created: 2026-12-08
+updated:
+  - date: 2026-12-08
+    note: 知识蒸馏批量建卡；关系与证据经脚本机械校验
+status: active
+evidence_status: source_backed
+confidence: medium
+---
+
+# 部落字体
+
+## 描述
+
+**中文：** 字体史学家保罗·肖（Paul Shaw）说，最古老的部落字体是布鲁斯的“1048号装饰字体”，1867年由布鲁斯纽约字体铸造厂推向市场。 [S1，p.51 B9]
+
+**English:** 部落字体 — a 作品 entry recorded in *World Design History*, vol. 1, 第17章 欧美现代设计, p.51 B9; source excerpt quoted above.
+
+## 知识主体
+
+| 属性 | 值 | 证据 |
+|---|---|---|
+| 类型 | 作品／graphic | [S1，p.51 B9] |
+| 书中位置 | 第17章 欧美现代设计（p.51 B9） | [S1，p.51 B9] |
+| 关系度 | 1 条关系（显式与规则推断合计） | [S1，p.51 B9] |
+
+## 来源语境
+
+S1 · 《世界设计史》第 1 卷 · 第17章 欧美现代设计。本条知识元在该章文本块 B9（p.51 B9）中被明确提及，句意见上方引文。
+
+## 关系
+
+**与人物**
+- 创作者（反向）：[工程师](../persons/gerard-philips.md)。规则推断·R-CHAPTER-COOC。[S1，同章共现]
+
+[九列证据](../../evidence/works/ku-98ff5f9e.md)

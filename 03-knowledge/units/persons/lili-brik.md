@@ -1,0 +1,44 @@
+---
+title: "莉莉·布里克（Lili Brik）"
+name_en: "Lili Brik"
+type: person
+sub_type: designer
+sources:
+  - citation: "《世界设计史》第 2 卷 · 第20章苏联"
+    location: "p.25 B5"
+    doc_id: ch20
+created: 2026-12-08
+updated:
+  - date: 2026-12-08
+    note: 知识蒸馏批量建卡；关系与证据经脚本机械校验
+status: active
+evidence_status: source_backed
+confidence: medium
+---
+
+# 莉莉·布里克（Lili Brik）
+
+## 描述
+
+**中文：** 1923年，罗德琴科为马雅科夫斯基的诗作《关于它》（Pro Eto，图20.16和图20.17）设计封面，这部作品讲述了诗人和他的爱人莉莉·布里克（Lili Brik）之间的紧张关系。 [S1，p.25 B5]
+
+**English:** Lili Brik — a 人物 entry recorded in *World Design History*, vol. 2, 第20章苏联, p.25 B5; source excerpt quoted above.
+
+## 知识主体
+
+| 属性 | 值 | 证据 |
+|---|---|---|
+| 类型 | 人物／designer | [S1，p.25 B5] |
+| 书中位置 | 第20章苏联（p.25 B5） | [S1，p.25 B5] |
+| 关系度 | 1 条关系（显式与规则推断合计） | [S1，p.25 B5] |
+
+## 来源语境
+
+S1 · 《世界设计史》第 2 卷 · 第20章苏联。本条知识元在该章文本块 B5（p.25 B5）中被明确提及，句意见上方引文。
+
+## 关系
+
+**与作品**
+- 创作者：[张海报](../works/ku-1832c4cd.md)。规则推断·R-CHAPTER-COOC。[S1，同章共现]
+
+[九列证据](../../evidence/persons/lili-brik.md)

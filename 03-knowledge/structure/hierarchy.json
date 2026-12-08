@@ -1,91 +1,626 @@
-[
+{
+ "levels": {
+  "topic": 14,
+  "theme": 4,
+  "dimension": 2,
+  "domain": 1
+ },
+ "topics": [
   {
-    "id": "making",
-    "level": "theme",
-    "title": "造物、分工与生产条件",
-    "question": "日用品的形态如何折射具体劳动与材料条件？",
-    "members": [
-      "containers",
-      "chairs",
-      "local",
-      "industrial",
-      "craft-polities"
-    ],
-    "reason": "器皿与坐具在不同地点承担相似的生活职能，生产组织、材料与使用环境提供了可比较的解释。"
+   "id": "prehistoric-craft",
+   "title": "史前与早期文明的造物",
+   "question": "在没有文字的社会里，器物如何承担象征与实用两种功能？",
+   "boundary": "史前工具、早期城市与古典工艺",
+   "chapters": [
+    "ch01",
+    "ch02",
+    "ch03"
+   ],
+   "members": [
+    "moorish-spain",
+    "south-africa",
+    "ku-51c3a0cb",
+    "ku-46e36d2f",
+    "ku-4fbe48dc",
+    "ku-1115d365",
+    "ku-a412c32d",
+    "ku-21f632b1",
+    "ku-7cac1022",
+    "ku-9aafcea5",
+    "ku-5f9e63a3",
+    "daniel-wilson",
+    "jurgensen-thomsen",
+    "lewis-mumford",
+    "kamares-ware",
+    "ku-7ff1650a",
+    "ku-6580c76d",
+    "ku-622ac440",
+    "ku-3d7668d3",
+    "ku-1f537bee",
+    "ku-3564dd15",
+    "pech-merle",
+    "el-castillo",
+    "arnhem-land"
+   ],
+   "size": 81
   },
   {
-    "id": "reproduction",
-    "level": "theme",
-    "title": "图像的复制、识别与动员",
-    "question": "复制媒介如何把图像变成可传播的公共信息？",
-    "members": [
-      "print",
-      "posters",
-      "graphic-identity",
-      "avant",
-      "painting"
-    ],
-    "reason": "石版海报、月份牌、期刊和绘画实验把物质载体与针对观者的表达联系起来。"
+   "id": "medieval-exchange",
+   "title": "中世纪的技术流动",
+   "question": "宗教与贸易网络如何把工艺技术跨文明传递？",
+   "boundary": "伊斯兰世界、亚洲与欧洲文艺复兴之间的技术流动",
+   "chapters": [
+    "ch04",
+    "ch05",
+    "ch06",
+    "ch07"
+   ],
+   "members": [
+    "ku-2824faf8",
+    "ku-70e437da",
+    "ku-76a002da",
+    "ku-6e55f573",
+    "ku-5072d84b",
+    "ku-685a0199",
+    "luther",
+    "ku-474bca9f",
+    "ku-2941447b",
+    "ku-3f155382",
+    "ku-4605511b",
+    "ku-29b31b6b",
+    "ku-69591c0d",
+    "ku-21b0f1f4",
+    "ku-41201d30",
+    "ku-55ba2e34",
+    "ku-7906da03",
+    "william-caxton",
+    "ku-5e677ffe",
+    "ku-4c90abdd",
+    "ku-436d1fd1",
+    "ku-3bc6affe",
+    "lima",
+    "jean-gimpel"
+   ],
+   "size": 253
   },
   {
-    "id": "institutions",
-    "level": "theme",
-    "title": "制度中的设计实践",
-    "question": "谁能以设计者身份参与生产、展示和知识传播？",
-    "members": [
-      "education",
-      "exhibitions",
-      "writing-history",
-      "industrial"
-    ],
-    "reason": "博览会组织者、行业社团、学校与期刊代表了不同的准入、组织和传播机制。"
+   "id": "industry-and-exhibition",
+   "title": "工业革命与博览会",
+   "question": "机械化生产如何重塑产品的形式与流通？",
+   "boundary": "英国工业革命、水晶宫与欧陆博览会",
+   "chapters": [
+    "ch08",
+    "ch09",
+    "ch10",
+    "ch11"
+   ],
+   "members": [
+    "gerard-philips",
+    "ku-1832c4cd",
+    "ku-35d47269",
+    "william-morris",
+    "ku-427a51cf",
+    "kensington-museum",
+    "ku-30f9144e",
+    "kelmscott-press",
+    "ku-1f77572e",
+    "ku-654c018c",
+    "ku-51858e6a",
+    "ku-3709c6de",
+    "john-ruskin",
+    "arthur",
+    "ernest",
+    "may",
+    "ku-3256aefb",
+    "ku-74673132",
+    "ku-590d09ed",
+    "ku-10491432",
+    "the-society-of-arts",
+    "ku-78d17b0d",
+    "ku-7d8a9e77",
+    "walter-crane"
+   ],
+   "size": 558
   },
   {
-    "id": "circulation",
-    "level": "theme",
-    "title": "跨地区流通与展示",
-    "question": "产品、资源和图像在什么条件下跨越区域边界？",
-    "members": [
-      "transport",
-      "exhibitions",
-      "industry-empire",
-      "graphic-identity",
-      "space"
-    ],
-    "reason": "伦敦展陈、铁路运输和跨地区广告都涉及对地点、受众与流通路线的选择。"
+   "id": "art-nouveau",
+   "title": "新艺术与装饰的冲动",
+   "question": "装饰传统如何在工业化条件下被重新发明？",
+   "boundary": "新艺术运动、美国与边缘地区的工业化",
+   "chapters": [
+    "ch12",
+    "ch13",
+    "ch14",
+    "ch15",
+    "ch16"
+   ],
+   "members": [
+    "frank-r-paul",
+    "ku-64da2e05",
+    "ku-1ea47d54",
+    "ku-302188b3",
+    "ku-199316c6",
+    "ku-21814b48",
+    "thomas-c-smith",
+    "ku-37211aa7",
+    "ku-c964ae25",
+    "ku-2c825e96",
+    "p-a-h-hofman",
+    "ku-53ace5a6",
+    "ku-335534cb",
+    "ku-7e6bd3a4",
+    "ku-4dc1926a",
+    "ku-4c0ca90b",
+    "ku-2e1b4121",
+    "ku-5e597b02",
+    "richard",
+    "ku-a7e9fb09",
+    "viktor",
+    "ku-1ef61f26",
+    "ku-768ab7bc",
+    "ku-a5bb9fbd"
+   ],
+   "size": 986
   },
   {
-    "id": "material-practice",
-    "level": "dimension",
-    "title": "媒介与物质实践",
-    "question": "材料、制作方法与传播方式如何共同限定设计实践？",
-    "members": [
-      "making",
-      "reproduction"
-    ],
-    "reason": "两个问题群均从可定位的实物、图像和制作记录讨论设计所凭借的物质条件。"
+   "id": "modern-movement",
+   "title": "现代主义设计的确立",
+   "question": "标准化、功能主义与先锋派如何合成现代设计语言？",
+   "boundary": "欧美现代设计、先锋派艺术与第一次世界大战",
+   "chapters": [
+    "ch17",
+    "ch18",
+    "ch19"
+   ],
+   "members": [
+    "arte-moderno",
+    "johnston",
+    "academia-de-bellas-artes",
+    "ku-55b9b3c9",
+    "ku-16eea11d",
+    "charles-t-coiner",
+    "steglitzer-werkstatt",
+    "ku-6714456b",
+    "the-school-of-arts-and-crafts",
+    "prague",
+    "ku-22b238ec",
+    "cubism",
+    "henry-ford",
+    "ku-31a3916e",
+    "ku-5d56bf00",
+    "e-b-bird",
+    "ku-5848769c",
+    "the-central-school-of-arts-and-crafts",
+    "ku-30d959a3",
+    "scott",
+    "fleuron-society",
+    "ku-4e0a30d3",
+    "ku-e96e6085",
+    "atelier-martine"
+   ],
+   "size": 539
   },
   {
-    "id": "public-order",
-    "level": "dimension",
-    "title": "组织与公共秩序",
-    "question": "制度怎样安排设计活动及其结果的可见性？",
-    "members": [
-      "institutions",
-      "circulation",
-      "reproduction"
-    ],
-    "reason": "行业与出版制度、运输网络和面向公众的图像提供了观察组织权力的不同尺度。"
+   "id": "weimar-and-bauhaus",
+   "title": "魏玛、包豪斯与苏联",
+   "question": "设计教育如何成为国家现代化的一部分？",
+   "boundary": "苏联构成主义与魏玛德国包豪斯",
+   "chapters": [
+    "ch20",
+    "ch21"
+   ],
+   "members": [
+    "ku-6cade54f",
+    "ku-1ad31c63",
+    "ku-1c549376",
+    "ku-596f035c",
+    "ku-13691a4b",
+    "ku-4ce7e3ee",
+    "de-stijl",
+    "dada",
+    "rationalist",
+    "white",
+    "ku-4e97a806",
+    "ku-7158d182",
+    "general-motors",
+    "ku-a5565f37",
+    "ku-29e5d7a9",
+    "ku-6af7625f",
+    "stuttgart",
+    "ku-52d6aa09",
+    "ku-54186ed8",
+    "vladimir",
+    "metroblack",
+    "general-electric",
+    "weimar-bauhaus",
+    "ku-574937d0"
+   ],
+   "size": 442
   },
   {
-    "id": "design-history",
-    "level": "domain",
-    "title": "设计活动的世界史",
-    "question": "不同社会如何制作物品，并使其通过组织和媒介流通？",
-    "members": [
-      "material-practice",
-      "public-order"
-    ],
-    "reason": "两条分析轴连接了日常物品的具体制作与跨地区传播、展览、组织及使用的历史条件。"
+   "id": "interwar-europe",
+   "title": "两次大战之间的欧洲",
+   "question": "民族市场与出口竞争如何塑造各国设计风格？",
+   "boundary": "法国、英国、西欧南欧、中欧东欧、斯堪的纳维亚、南欧威权国家",
+   "chapters": [
+    "ch22",
+    "ch23",
+    "ch24",
+    "ch25",
+    "ch26",
+    "ch27"
+   ],
+   "members": [
+    "ku-747f8391",
+    "ku-59ae02b1",
+    "ku-5247d91f",
+    "ku-72ba4ea8",
+    "ku-1875a841",
+    "ku-7acdb705",
+    "functionalism",
+    "ku-39c79782",
+    "ku-d88f8b0e",
+    "ku-1fb0c287",
+    "sr",
+    "ku-7bb3b456",
+    "ku-63e2a01c",
+    "ku-61befefc",
+    "ku-1bbe4280",
+    "ku-6c9cd9c7",
+    "ku-485e39a2",
+    "ku-43930ba1",
+    "ku-52974cd0",
+    "ku-465b1afd",
+    "ku-3aac1f05",
+    "ku-3f0fcb71",
+    "ku-4f80d65a",
+    "ku-6bfeda73"
+   ],
+   "size": 1562
+  },
+  {
+   "id": "american-streamline",
+   "title": "美国的大众与流线型",
+   "question": "大众消费与广告如何把设计变成销售工具？",
+   "boundary": "美国工业设计、流线型与广告",
+   "chapters": [
+    "ch28"
+   ],
+   "members": [
+    "charles-eames",
+    "ku-54c418e1",
+    "ku-66ed58cd",
+    "general-motors-of-canada",
+    "ku-4e0af401",
+    "ku-3e507e5e",
+    "ku-5ff0aac9",
+    "ku-279f7f46",
+    "ku-5b36822e",
+    "ku-684862f6",
+    "bel-geddes",
+    "ku-7c0afb1f",
+    "ku-59bd56c1",
+    "ku-30159252",
+    "ku-7c6bb847",
+    "ku-40f50f20",
+    "raymond-loewy",
+    "ku-c188149e",
+    "ku-3b940860",
+    "ku-45ff9d08",
+    "ku-15f09485",
+    "ku-644355a5",
+    "ku-69214e60",
+    "ku-bd209e5f"
+   ],
+   "size": 454
+  },
+  {
+   "id": "latin-america",
+   "title": "拉丁美洲的设计现代化",
+   "question": "依附型工业化国家如何建立自己的设计机构？",
+   "boundary": "古巴、墨西哥、巴西、智利与阿根廷",
+   "chapters": [
+    "ch29",
+    "ch30"
+   ],
+   "members": [
+    "argenta",
+    "ku-69b1c6ea",
+    "ku-a655e45a",
+    "ku-4ce29d28",
+    "library-of-chilean-writers",
+    "ku-28cae5c6",
+    "ku-533e53cc",
+    "ku-28976a67",
+    "ku-1f0f96dc",
+    "ku-ee3c0932",
+    "ku-1d895990",
+    "ku-680015d8",
+    "ku-33872791",
+    "j-m-barrie",
+    "ku-70048168",
+    "ku-2781db0c",
+    "ku-1375ea5c",
+    "ku-2ce14c21",
+    "singer-sewing-machines",
+    "imprenta-universo",
+    "ku-7eb557f2",
+    "ku-2322ce36",
+    "swiss-national-exhibition",
+    "academia-san-carlos"
+   ],
+   "size": 438
+  },
+  {
+   "id": "commonwealth",
+   "title": "英联邦国家的设计",
+   "question": "移民社会如何在英国传统与本土条件之间取舍？",
+   "boundary": "加拿大、澳大利亚与新西兰",
+   "chapters": [
+    "ch31"
+   ],
+   "members": [
+    "ku-187e9b4e",
+    "canadian-locomotive-company",
+    "andrew-e-johnson",
+    "j-j-brown",
+    "guild-of-handicraft",
+    "anta",
+    "ku-2e077e85",
+    "ku-47bccd73",
+    "ku-69c23f11",
+    "ku-43acac5f",
+    "ku-40460189",
+    "ku-6f0bfbe3",
+    "ku-63637083",
+    "ku-71d3f50b",
+    "massey-harris",
+    "ku-1d71b3fa",
+    "ku-1fc719da",
+    "ku-3fd0c621",
+    "sydney-ure-smith",
+    "ku-2cbadac4",
+    "ku-638deea1",
+    "holden",
+    "victor-s-clark",
+    "the-canadian-handicrafts-guild"
+   ],
+   "size": 457
+  },
+  {
+   "id": "near-east-africa",
+   "title": "近东、中东与非洲",
+   "question": "石油、殖民与独立如何改变设计生产？",
+   "boundary": "近东中东与非洲",
+   "chapters": [
+    "ch32",
+    "ch33"
+   ],
+   "members": [
+    "ku-41b53a9b",
+    "ku-2069d22c",
+    "kunsthochschule",
+    "ku-23a7eb36",
+    "ku-461a0e4a",
+    "iran",
+    "morocco",
+    "ku-395e5759",
+    "ku-69148fee",
+    "austro-hungarian-empire",
+    "ku-2581c7dc",
+    "lynn-m-thomas",
+    "jerusalem",
+    "ku-52c566f7",
+    "singer",
+    "booker-t-washington",
+    "ihap-hulusi-gorey",
+    "ku-7c53c2e3",
+    "ku-5a46a3c8",
+    "ku-2f8fc0ed",
+    "ku-595e1b48",
+    "ku-5afbf768",
+    "ku-4d2e65a8",
+    "ku-5a6d1391"
+   ],
+   "size": 418
+  },
+  {
+   "id": "asia-modern",
+   "title": "亚洲的设计现代化",
+   "question": "手工业传统与进口替代如何并存？",
+   "boundary": "印度、缅甸、中国、暹罗与日本",
+   "chapters": [
+    "ch34",
+    "ch35",
+    "ch36"
+   ],
+   "members": [
+    "ku-7cae33ab",
+    "zhou-muqiao",
+    "ku-1db36a7c",
+    "ku-59249b5d",
+    "ku-1753c60c",
+    "ku-3dd86942",
+    "ku-33194824",
+    "ku-6c5453da",
+    "ku-32d733c5",
+    "ku-27886fb5",
+    "hindustan-aircraft",
+    "philips",
+    "ku-1173e2fd",
+    "commercial-press",
+    "ku-42f8a9f6",
+    "times-roman",
+    "ku-5c4e9759",
+    "ku-473d897c",
+    "ku-446c59ac",
+    "ku-6bc226d8",
+    "inc",
+    "bata",
+    "ku-23c8cb84",
+    "ku-16e91ab7"
+   ],
+   "size": 388
+  },
+  {
+   "id": "war-and-after",
+   "title": "二战时期与战后重建",
+   "question": "总体战如何重组材料、生产与设计机构？",
+   "boundary": "第二次世界大战时期的设计",
+   "chapters": [
+    "ch37"
+   ],
+   "members": [
+    "ku-40a66dba",
+    "ku-2e6ddfce",
+    "fabbrica-italiani-automobili-torino",
+    "ku-4ba1d730",
+    "ku-dac65ed7",
+    "ku-6fd66eff",
+    "ku-558f84de",
+    "ku-21acacab",
+    "ku-105087de",
+    "ku-7bc80bdc",
+    "ku-44af1130",
+    "ku-ccb192f9",
+    "ku-551c47f5",
+    "henschel-sohn",
+    "ku-56d8ed45",
+    "ku-e231c5e8",
+    "ku-529d38df",
+    "macchi-aeronautica",
+    "ku-37324dc2",
+    "studebaker",
+    "ku-45cb7315",
+    "ku-36510a9e",
+    "messerschmitt-ag",
+    "wedgwood-firm"
+   ],
+   "size": 314
+  },
+  {
+   "id": "historiography",
+   "title": "设计史的写法",
+   "question": "一部世界设计史如何处理欧洲中心主义与全球叙事？",
+   "boundary": "主编序、总论、导论、参考文献与译后记",
+   "chapters": [
+    "preface",
+    "survey",
+    "intro",
+    "bibliography",
+    "postscript",
+    "translator",
+    "toc"
+   ],
+   "members": [
+    "bauhaus",
+    "ku-578e14d5",
+    "ku-5fd0aedc",
+    "ku-1d2a217a",
+    "ku-76c14130",
+    "ku-68d1763c",
+    "design-and-industries-association",
+    "walter-gropius",
+    "ku-323386aa",
+    "henry-cole",
+    "wadsworth-a-parker",
+    "ku-2ba6c616",
+    "ku-59a87c7a",
+    "ku-4d131f9e",
+    "ku-530bfb14",
+    "crystal-palace",
+    "ku-544951a8",
+    "paul-rand",
+    "ku-473b95da",
+    "ku-6af75a4c",
+    "ku-6cf5940f",
+    "yusaku-kamekura",
+    "ku-7c89ebda",
+    "ku-6bdf225c"
+   ],
+   "size": 112
   }
-]
+ ],
+ "themes": [
+  {
+   "id": "theme-production",
+   "level": "theme",
+   "title": "生产与技术",
+   "question": "机械化、标准化与材料如何改变造物方式",
+   "children": [
+    "industry-and-exhibition",
+    "modern-movement",
+    "weimar-and-bauhaus",
+    "war-and-after"
+   ]
+  },
+  {
+   "id": "theme-exchange",
+   "level": "theme",
+   "title": "交流与移植",
+   "question": "技术、风格与制度在文明之间的流动",
+   "children": [
+    "prehistoric-craft",
+    "medieval-exchange",
+    "asia-modern",
+    "near-east-africa"
+   ]
+  },
+  {
+   "id": "theme-market",
+   "level": "theme",
+   "title": "市场与日常生活",
+   "question": "消费、广告与家居如何把设计带入日常",
+   "children": [
+    "american-streamline",
+    "interwar-europe",
+    "latin-america",
+    "commonwealth"
+   ]
+  },
+  {
+   "id": "theme-discipline",
+   "level": "theme",
+   "title": "学科与书写",
+   "question": "设计教育、职业身份与历史书写的建构",
+   "children": [
+    "art-nouveau",
+    "historiography"
+   ]
+  }
+ ],
+ "dimensions": [
+  {
+   "id": "dim-material",
+   "level": "dimension",
+   "title": "造物条件轴",
+   "question": "材料、能源与生产组织如何限定形式可能",
+   "children": [
+    "theme-production",
+    "theme-market"
+   ]
+  },
+  {
+   "id": "dim-meaning",
+   "level": "dimension",
+   "title": "意义与流通轴",
+   "question": "象征、身份与跨文化流通如何赋予器物意义",
+   "children": [
+    "theme-exchange",
+    "theme-discipline"
+   ]
+  }
+ ],
+ "domains": [
+  {
+   "id": "domain-world-design",
+   "level": "domain",
+   "title": "世界设计史",
+   "question": "以全球视野解释设计作为造物实践的制度化过程",
+   "children": [
+    "dim-material",
+    "dim-meaning"
+   ]
+  }
+ ]
+}

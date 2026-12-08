@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-richard-001 | richard | 知识主体 | ch12 | p.24 B4 | 主要艺术家和插图师有汉斯·克里斯坦森（Hans Christensen, 1866—1945年）、布鲁诺·保罗（Bruno Paul, 1874—1968年）、路德维希·凡·祖博世（Ludwig von Zumbusch, 1861—1927年）、皮特·伯恩斯（Peter Behrens, 1868—1940年）、奥托·艾克曼（Otto Eckmann, 1865—1902年）、理查德·雷曼施密特（Richard Riemerschmid, 1868—1957年）和伯纳德·潘考克（Bernhard Pankok, 1872—1943年），他们所有人也都非常活跃地从事装饰艺术。 | source_claim | book_world-design-history | — |
+| evd-richard-002 | richard | 知识主体 | ch12 | p.19 B1 | 贝尔拉格（Berlage, 1856—1934年）将建筑看作是一种总体的艺术（Gesamtkunstwerk），在建造交易所时，他与一群艺术家合作，包括制作雕塑的兰伯特斯·兹吉（Lambertus Zijl, 1866—1947年），绘制装饰壁画的扬·托岁普（Jan Toorop, 1858—1928年）和理查德·尼古拉斯·罗兰·霍斯特（Richard Nikolaus Roland Holst, 1868—1938年）以及设计彩绘玻璃的比利时艺术家安顿·德肯德仁（Anton Derkinderen, 1859—1925年）。 | source_claim | book_world-design-history | — |

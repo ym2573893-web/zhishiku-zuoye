@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-virginia-wright-001 | virginia-wright | 知识主体 | ch31 | p.62 B2 | 有关加拿大国内设计和手工艺品方面的资料，我参考了弗吉尼亚·怀特（Virginia Wright）的《加拿大现代家具，1920—1970》（Modern Furniture in Canada, 1920—1970）、盖尔·克劳福德（Gail Crawford）的《一线之间：从1930年至今的安大略工作室工艺》（A Fine Line: Studio Crafts in Ontario from 1930 to the Present）、亨利·戈登·格林（Henry Gordon Green）编辑的《加拿大工艺品遗产》（A Heritage of Canadian Handicrafts）和艾伦·伊斯顿·麦克劳德（Ellen Easton McLeod）的《在善意的手中：加拿大工艺品行会的妇女》（In Good Hands: The Women of the Canadian Handicrafts Guild）。 | source_claim | book_world-design-history | — |
+| evd-virginia-wright-002 | virginia-wright | 知识主体 | ch31 | p.3 B4 | 正如历史学家弗吉尼亚·怀特（Virginia Wright）所指出的，加拿大早期的现代家具由金属和模压胶合板制成，是为诸如学校、医院、礼堂和食堂之类的机构而设计制作的。 | source_claim | book_world-design-history | — |

@@ -1,0 +1,3 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-g-fysh-rutherford-001 | g-fysh-rutherford | 知识主体 | ch14 | p.33 B0 | 商标、海报和杂志封面的设计以及黑白杂志插图史的专题研究见米姆·科佐利诺（Mimmo Cozzolino）与G.菲什·卢瑟福（G. Fysh Rutherford）合著的《澳大利亚的符号》（Symbols of Australia），罗伯特·霍尔登（Robert Holden）的《封面：澳大利亚杂志封面的艺术》（Cover Up: The Art of Magazine Covers in Australia），文恩·林赛（Vane Lindesay）的《我们走的路：澳大利亚流行杂志，1856—1969》（The Way We Were: Australian Popular Magazines, 1856—1969）和林赛（Lindesay）的《涂染：澳大利亚漫画艺术调查》（The Inked In: A Survey of Australian Comic Art）中被探讨。 | source_claim | book_world-design-history | — |

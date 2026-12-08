@@ -1,0 +1,40 @@
+ch18|4|“先锋”（avant-garde）这一术语最开始是用来描述军队在战场上的位置，而现在也用来描述艺术。|industrial-avant-garde|先锋|Avant-garde|term|本章说明先锋一词由军事位置用语转为艺术领域用语。|The chapter explains avant-garde as a military positional term later applied to art.
+ch18|5|居斯塔夫·库尔贝（Gustave Courbet, 1819—1877年）|industrial-courbet|居斯塔夫·库尔贝|Gustave Courbet|person|原书给出库尔贝的生卒年为1819至1877年。|The book gives Courbet’s dates as 1819–1877.
+ch18|5|爱德华·马奈（Édouard Manet, 1832—1883年）|industrial-manet|爱德华·马奈|Édouard Manet|person|原书给出马奈的生卒年为1832至1883年。|The book gives Manet’s dates as 1832–1883.
+ch18|5|奥古斯特·雷诺阿（Auguste Renoir, 1841—1919年）用手势笔触描绘了法国中产阶级的休闲生活|industrial-renoir|奥古斯特·雷诺阿|Auguste Renoir|person|本章讨论雷诺阿以笔触描绘中产阶级休闲生活的实践。|The chapter discusses Renoir’s use of brushwork to depict middle-class leisure.
+ch18|5|克劳德·莫奈（Claude Monet, 1840—1926年）探索了光线变化的特质|industrial-monet|克劳德·莫奈|Claude Monet|person|本章强调莫奈对光线变化的探索。|The chapter emphasizes Monet’s investigation of changing light.
+ch18|5|乔治·修拉（Georges Seurat, 1859—1891年）对颜色间的关系进行了缜密的分析|industrial-seurat|乔治·修拉|Georges Seurat|person|本章强调修拉对色彩关系的分析。|The chapter emphasizes Seurat’s analysis of colour relationships.
+ch18|5|保罗·塞尚（Paul Cézanne, 1839—1906年）|industrial-cezanne|保罗·塞尚|Paul Cézanne|person|原书给出塞尚的生卒年为1839至1906年。|The book gives Cézanne’s dates as 1839–1906.
+ch18|7|亚瑟·兰波（Arthur Rimbaud, 1854—1891年）|industrial-rimbaud|亚瑟·兰波|Arthur Rimbaud|person|原书给出兰波的生卒年为1854至1891年。|The book gives Rimbaud’s dates as 1854–1891.
+ch18|7|保罗·魏尔伦（Paul Verlaine, 1844—1896年）的自由诗体挑战了传统诗歌形式的限制，追求诗歌与音乐之间的关系。|industrial-verlaine|保罗·魏尔伦|Paul Verlaine|person|本章讨论魏尔伦以自由诗体探索诗歌与音乐关系的实践。|The chapter discusses Verlaine’s free verse as an exploration of poetry’s relation to music.
+ch18|7|史蒂芬·马拉美（Stéphane Mallarmé, 1842—1898年）|industrial-mallarme|史蒂芬·马拉美|Stéphane Mallarmé|person|原书给出马拉美的生卒年为1842至1898年。|The book gives Mallarmé’s dates as 1842–1898.
+ch18|11|他把文字拆分成固定的模式，像人掷骰子时的仪态一样。对于马拉美来说，页面上空白空间的作用远不止背景这么简单，它传递了一种静谧感，页面上的文字就像其中的声音。|industrial-throw-dice|骰子一掷，不会改变偶然|A Throw of the Dice Will Never Abolish Chance|work|本章从固定的文字模式与页面空白分析这首诗的视觉布局。|The chapter analyzes the poem’s visual layout through patterned text and blank space.
+ch18|13|保罗·高更（Paul Gauguin, 1848—1903 年）|industrial-gauguin|保罗·高更|Paul Gauguin|person|原书给出高更的生卒年为1848至1903年。|The book gives Gauguin’s dates as 1848–1903.
+ch18|22|插画《香味》（Noa Noa）（Fragrant Scent），作品诠释了他在塔希提岛的生活，该作品于1896年首次出版|industrial-noa-noa|香味|Noa Noa|publication|本章把这部图文作品的首次出版记为1896年，内容涉及塔希提生活。|The chapter dates the illustrated work’s first publication to 1896 and relates it to life in Tahiti.
+ch18|26|埃里希·黑克尔（Erich Heckel, 1883—1970年）|industrial-heckel|埃里希·黑克尔|Erich Heckel|person|原书给出黑克尔的生卒年为1883至1970年。|The book gives Heckel’s dates as 1883–1970.
+ch18|26|卡尔·施密特-劳特劳夫（Karl Schmidt-Rotluff, 1884—1976年）|industrial-schmidt-rottluff|卡尔·施密特—劳特劳夫|Karl Schmidt-Rotluff|person|原书给出施密特—劳特劳夫的生卒年为1884至1976年。|The book gives Schmidt-Rotluff’s dates as 1884–1976.
+ch18|30|《行动》（Die Aktion）（Action），由弗兰茨·菲弗特（Franz Pfemfert）编辑|industrial-die-aktion|行动|Die Aktion|publication|本章在表现主义期刊的语境中讨论《行动》。|The chapter discusses Die Aktion in the context of Expressionist periodicals.
+ch18|30|《风暴》（Der Sturm）（The Storm），由赫瓦尔·瓦尔登（Herwarth Walden）编辑。|industrial-der-sturm|风暴|Der Sturm|publication|本章将《风暴》列入与表现主义相关的柏林文化期刊。|The chapter places Der Sturm among Berlin cultural periodicals associated with Expressionism.
+ch18|31|奥斯卡·柯克西卡（Oskar Kokoshka, 1886—1980 年）|industrial-kokoshka|奥斯卡·柯克西卡|Oskar Kokoshka|person|原书给出柯克西卡的生卒年为1886至1980年。|The book gives Kokoshka’s dates as 1886–1980.
+ch18|31|马克斯·奥本海姆（Max Oppenheim, 1885—1954 年）|industrial-oppenheim|马克斯·奥本海姆|Max Oppenheim|person|原书给出奥本海姆的生卒年为1885至1954年。|The book gives Oppenheim’s dates as 1885–1954.
+ch18|31|埃贡·席勒（Egon Schiele, 1890—1918 年）|industrial-schiele|埃贡·席勒|Egon Schiele|person|原书给出席勒的生卒年为1890至1918年。|The book gives Schiele’s dates as 1890–1918.
+ch18|37|“青骑士社”是慕尼黑的一个艺术家组织|industrial-blue-rider|青骑士社|The Blue Rider|institution|本章将青骑士社说明为慕尼黑的艺术家组织。|The chapter identifies the Blue Rider as an artists’ organization in Munich.
+ch18|37|1912年出版的《青骑士年历》（Blaue Reiter Almanach）|industrial-blue-rider-almanac|青骑士年历|Blaue Reiter Almanach|publication|原书将《青骑士年历》的出版记为1912年。|The book dates publication of the almanac to 1912.
+ch18|37|1913年出版的著作《和谐》（Klänge）|industrial-klange|和谐|Klänge|publication|本章将这部著作的出版记为1913年。|The chapter dates this publication to 1913.
+ch18|42|乔治·布拉克（Georges Braque, 1882—1963年）|industrial-braque|乔治·布拉克|Georges Braque|person|原书给出布拉克的生卒年为1882至1963年。|The book gives Braque’s dates as 1882–1963.
+ch18|46|他所呈现的是五个来自巴塞罗那红灯区的妓女，毕加索用多切面的方法描绘女性的身体，并把她们置于棱角分明的背景中。|industrial-demoiselles|亚维农的少女|Les Demoiselles d'Avignon|work|本章从五个人物、多切面人体和棱角背景分析这幅绘画。|The chapter analyzes the painting through its five figures, faceted bodies and angular background.
+ch18|47|布拉克1911年创作的作品《葡萄牙人》（La Portugaise）描绘的应该是一位音乐家的肖像，但他隐藏了人物形象|industrial-portugaise|葡萄牙人|La Portugaise|work|本章将作品记为1911年，并对其隐藏人物形象的构图作出解释。|The chapter dates the work to 1911 and interprets its composition as concealing the figure.
+ch18|49|把两张墙纸用假的木纹表面贴到油画布上，并把作品命名为《水果盘和玻璃盘》（Fruit Dish and Glass）。|industrial-fruit-dish|水果盘和玻璃盘|Fruit Dish and Glass|work|本章描述作品把两张仿木纹墙纸粘在画布上。|The chapter describes two pieces of imitation-woodgrain wallpaper attached to canvas.
+ch18|49|《单簧管》（Still Life with Tenora）（图18.04），这幅画中他结合了报纸碎片与其他粘贴的材料和绘图。|industrial-tenora|单簧管|Still Life with Tenora|work|本章指出作品结合报纸碎片、粘贴材料和绘画。|The chapter describes the work as combining newspaper fragments, pasted materials and drawing.
+ch18|57|胡安·格里斯（Juan Gris, 1887—1927年）|industrial-gris|胡安·格里斯|Juan Gris|person|原书给出格里斯的生卒年为1887至1927年。|The book gives Gris’s dates as 1887–1927.
+ch18|57|阿尔伯特·格瑞兹（Albert Gleizes, 1881—1953年）|industrial-gleizes|阿尔伯特·格瑞兹|Albert Gleizes|person|原书给出格瑞兹的生卒年为1881至1953年。|The book gives Gleizes’s dates as 1881–1953.
+ch18|57|吉恩·梅青格尔（Jean Metzinger, 1883—1956年）|industrial-metzinger|吉恩·梅青格尔|Jean Metzinger|person|原书给出梅青格尔的生卒年为1883至1956年。|The book gives Metzinger’s dates as 1883–1956.
+ch18|57|费尔南德·莱热（Fernand Léger, 1881—1955年）|industrial-leger|费尔南德·莱热|Fernand Léger|person|原书给出莱热的生卒年为1881至1955年。|The book gives Léger’s dates as 1881–1955.
+ch18|57|罗伯特·德劳内（Robert Delaunay, 1885—1941年）|industrial-delaunay|罗伯特·德劳内|Robert Delaunay|person|原书给出德劳内的生卒年为1885至1941年。|The book gives Delaunay’s dates as 1885–1941.
+ch18|59|莱热1919年的画作《城市》（The City）就采用了让观众更易理解的绘画技巧。|industrial-city|城市|The City|work|本章把作品记为1919年，并认为其绘画技巧更易于观众理解。|The chapter dates the work to 1919 and interprets its pictorial technique as more accessible to viewers.
+ch18|61|诗人布莱斯·桑德拉尔（Blaise Cendrars, 1897—1961年）|industrial-cendrars|布莱斯·桑德拉尔|Blaise Cendrars|person|本章将桑德拉尔列为诗人，生卒年在原书中记为1897至1961年。|The chapter identifies Cendrars as a poet and gives his dates as 1897–1961.
+ch18|68|索尼娅·德拉奈-特克（Sonia Delaunay-Terk, 1885—1979年）|industrial-sonia|索尼娅·德拉奈—特克|Sonia Delaunay-Terk|person|原书给出索尼娅·德拉奈—特克的生卒年为1885至1979年。|The book gives Sonia Delaunay-Terk’s dates as 1885–1979.
+ch18|76|叫“视觉诗”（calligramme）。这种诗文形式由一个成像的文本组成，并且图像与诗歌主题相吻合。|industrial-calligramme|视觉诗|Calligramme|term|视觉诗以文本组成图像，图像与诗的主题对应。|A calligramme forms an image from text corresponding to the poem’s theme.
+ch18|76|一篇写自1914年名为“文字海洋”（Lettre-Océan）的诗，文本布局十分复杂，以不同的方式表达诗歌的深意。|industrial-lettre-ocean|文字海洋|Lettre-Océan|work|本章将诗记为1914年作品，并强调其复杂的文本布局。|The chapter dates the poem to 1914 and emphasizes its complex textual layout.
+ch18|78|《心灵、王冠和镜子》（Coeur Coronne et Miroir），这首诗篇由三个独立的文本组成，它们之间与标题对象相关|industrial-coeur|心灵、王冠和镜子|Coeur Coronne et Miroir|work|本章说明这首诗由三个与标题对象相应的独立文本组成。|The chapter describes the poem as three separate texts corresponding to the objects named in its title.
+ch18|78|《小车》（La Petite Auto）是一篇关于旅行的诗篇，它的编排格式就像一辆沿着道路行驶的汽车|industrial-petite-auto|小车|La Petite Auto|work|这首旅行诗的排版被本章比作沿道路行驶的汽车。|The chapter likens the travel poem’s layout to a car moving along a road.

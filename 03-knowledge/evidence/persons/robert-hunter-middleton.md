@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-robert-hunter-middleton-001 | robert-hunter-middleton | 知识主体 | ch28 | p.83 B6 | 这些设计师中，早期最重要的有约翰·埃弗里尔（John Averill，生卒不详）、罗德尼·切普（Rodney Chirpe，生卒不详）、埃格博特·雅各布森（Egbert Jacobson, 1890—1966）、罗伯特·亨特·米德尔顿、雷·达·波尔（Ray Da boll, 1892—1982）、伯特·雷（Bert Ray，生卒不详）、奥斯瓦尔德·库珀和希德·狄更斯（Sid Dickens，生卒不详）。 | source_claim | book_world-design-history | — |
+| evd-robert-hunter-middleton-002 | robert-hunter-middleton | 知识主体 | ch28 | p.90 B5 | 其他特别专题的还有：《Oz·库珀手册》、艾格蒙·格雷斯的《美国排版时尚，1780—1930》、史蒂文·海勒的《装饰字体：20、30年代的时尚字体》、道格拉斯·麦克默特里的《现代排版与布局和字体设计：一篇关于的美国杰出字体系列的字体设计论文》以及《罗伯特·亨特·米德尔顿（缩写：RHM.）其人和他的字体：他的生平和职业生涯的八篇文章》。 | source_claim | book_world-design-history | — |

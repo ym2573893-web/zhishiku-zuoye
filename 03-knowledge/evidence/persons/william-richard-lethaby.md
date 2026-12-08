@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-william-richard-lethaby-001 | william-richard-lethaby | 知识主体 | ch10 | p.18 B6 | 吉姆森和巴恩斯利，还有建筑师威廉·理查德·莱斯比（William Richard Lethaby, 1857—1931年）以及其他几个来自诺曼·肖事务所、之前已经是肯顿公司（Kendon and Company）合伙人的设计师，这是一家成立于1890年，由家具设计师和制造商组成的伦敦商行，虽然它缺乏莫里斯的社会变革理想，但它是自“世纪行会”之后的第一家受莫里斯公司影响的家具商行，当它两年后因资金短缺而倒闭时，吉姆森和巴恩斯利兄弟搬到了科茨沃尔德，他们在那儿建立起了工作室继续设计家具，同时有选择地做一些建筑项目。 | source_claim | book_world-design-history | — |
+| evd-william-richard-lethaby-002 | william-richard-lethaby | 知识主体 | ch10 | p.17 B4 | 这些人包括建筑师威廉·理查德·莱斯比（William Richard Lethaby, 1857—1931年）和在纺织品和壁纸设计中受马克穆多指导的建筑师查尔斯·安尼斯莱·沃塞（Charles Annesley Voysey, 1857—1941年）。 | source_claim | book_world-design-history | — |

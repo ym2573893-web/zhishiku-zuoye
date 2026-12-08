@@ -1,0 +1,3 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-ann-ferebee-001 | ann-ferebee | 知识主体 | survey | p.4 B1 | 这其中包括潘尼·斯帕克（Penny Sparke）的《20世纪的设计与文化导论》（Introduction to Design and Culture in the 20th Century）、安·费勒比（Ann Ferebee）的《从工业时代到现在的设计历史》（A History of Design from the Industrial Era to the Present）、约翰·赫斯克特（John Heskett）的《工业设计》（Industrial Design）和菲利普·梅格斯（Philip Meggs）的《平面设计史》（A History of Graphic Design），以及开放大学使用的开创性系列教材集中介绍了1890至1939年间的现代建筑史和设计史。 | source_claim | book_world-design-history | — |

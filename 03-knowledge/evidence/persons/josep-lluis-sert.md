@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-josep-lluis-sert-001 | josep-lluis-sert | 知识主体 | ch24 | p.51 B0 | Jeanneret）短期共事过的约瑟夫·尤伊斯·塞尔特（Josep Lluís Sert, 1901—1983），以及何塞普·托雷斯·格拉夫（Josep Torres Clave, 1906—1939）、莱蒙·杜兰·雷诺兹（Raimon Duran Reynals, 1895—1966）、赫尔曼·罗德里格斯·阿里亚斯（Germán Rodríguez Arias, 1902—1987）和西克斯特·伊列斯卡斯（Sixt Illescas, 1903—1986）。 | source_claim | book_world-design-history | — |
+| evd-josep-lluis-sert-002 | josep-lluis-sert | 知识主体 | ch24 | p.58 B4 | 由理性主义建筑师约瑟夫·尤伊斯·塞尔特（Josep Lluis Sert）和路易斯·拉卡萨（Luis Lacasa, 1899—1966）设计的展馆，除了有毕加索的《格尔尼卡》和琼·米罗（Joan Miro）的巨幅壁画外，还有雷诺拍摄的名为《加泰罗尼亚农民的反抗》（Catalan Peasant in Revolt）的一系列壁画式照片。 | source_claim | book_world-design-history | — |

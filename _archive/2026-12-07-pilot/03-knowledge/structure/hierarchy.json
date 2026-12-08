@@ -1,0 +1,97 @@
+[
+  {
+    "id": "making",
+    "level": "theme",
+    "title": "造物、分工与生产条件",
+    "question": "日用品的形态如何折射具体劳动与材料条件？",
+    "members": [
+      "containers",
+      "chairs",
+      "local",
+      "industrial",
+      "craft-polities",
+      "object-credit"
+    ],
+    "reason": "器皿与坐具在不同地点承担相似的生活职能，生产组织、材料与使用环境提供了可比较的解释。"
+  },
+  {
+    "id": "reproduction",
+    "level": "theme",
+    "title": "图像的复制、识别与动员",
+    "question": "复制媒介如何把图像变成可传播的公共信息？",
+    "members": [
+      "print",
+      "posters",
+      "graphic-identity",
+      "avant",
+      "painting",
+      "type-specimens",
+      "printed-covers",
+      "advertising-carriers"
+    ],
+    "reason": "石版海报、月份牌、期刊和绘画实验把物质载体与针对观者的表达联系起来。"
+  },
+  {
+    "id": "institutions",
+    "level": "theme",
+    "title": "制度中的设计实践",
+    "question": "谁能以设计者身份参与生产、展示和知识传播？",
+    "members": [
+      "education",
+      "exhibitions",
+      "writing-history",
+      "industrial"
+    ],
+    "reason": "博览会组织者、行业社团、学校与期刊代表了不同的准入、组织和传播机制。"
+  },
+  {
+    "id": "circulation",
+    "level": "theme",
+    "title": "跨地区流通与展示",
+    "question": "产品、资源和图像在什么条件下跨越区域边界？",
+    "members": [
+      "transport",
+      "exhibitions",
+      "industry-empire",
+      "graphic-identity",
+      "space",
+      "regional-print",
+      "transport-images"
+    ],
+    "reason": "伦敦展陈、铁路运输和跨地区广告都涉及对地点、受众与流通路线的选择。"
+  },
+  {
+    "id": "material-practice",
+    "level": "dimension",
+    "title": "媒介与物质实践",
+    "question": "材料、制作方法与传播方式如何共同限定设计实践？",
+    "members": [
+      "making",
+      "reproduction"
+    ],
+    "reason": "两个问题群均从可定位的实物、图像和制作记录讨论设计所凭借的物质条件。"
+  },
+  {
+    "id": "public-order",
+    "level": "dimension",
+    "title": "组织与公共秩序",
+    "question": "制度怎样安排设计活动及其结果的可见性？",
+    "members": [
+      "institutions",
+      "circulation",
+      "reproduction"
+    ],
+    "reason": "行业与出版制度、运输网络和面向公众的图像提供了观察组织权力的不同尺度。"
+  },
+  {
+    "id": "design-history",
+    "level": "domain",
+    "title": "设计活动的世界史",
+    "question": "不同社会如何制作物品，并使其通过组织和媒介流通？",
+    "members": [
+      "material-practice",
+      "public-order"
+    ],
+    "reason": "两条分析轴连接了日常物品的具体制作与跨地区传播、展览、组织及使用的历史条件。"
+  }
+]

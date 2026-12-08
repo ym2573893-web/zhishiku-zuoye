@@ -11,7 +11,7 @@ def generate():
     src=src.replace('<html lang="zh-CN">','<html lang="zh-CN" data-single="yes">')
     css=(root/"atlas.css").read_text(encoding="utf8")
     src=src.replace('<link rel="stylesheet" href="atlas.css">','<base href="../"><style>'+css+'</style>')
-    for file in ["graph-data.js","atlas.js"]:
+    for file in ["vendor/d3.min.js","graph-data.js","atlas.js"]:
         src=src.replace(f'<script defer src="{file}"></script>',"")
         code=(root/file).read_text(encoding="utf8").replace("</script","<\\/script")
         src=src.replace("</body>","<script>"+code+"</script></body>")

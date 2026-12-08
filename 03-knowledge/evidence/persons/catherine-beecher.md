@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-catherine-beecher-001 | catherine-beecher | 知识主体 | ch17 | p.44 B4 | 按照凯萨琳·毕秋（Catherine Beecher）的说法，他在早期提倡重新设计厨房的火炉和储物柜，让家庭主妇更好地管理家务事，弗雷德里克也希望女性可以更高效地做家务，在她1915年写的书《家务工程：科学管理家务》（Household Engineering: Scientific Management in the Home）中，弗雷德里克把自己描述成一个家庭效率工程师，不仅旨在教会女性如何分析和计划她们的家庭活动，而且学会寻找和安装一些必要的设备以助她们做家务。 | source_claim | book_world-design-history | — |
+| evd-catherine-beecher-002 | catherine-beecher | 知识主体 | ch21 | p.25 B4 | 法兰克福厨房是这些公寓中的代表，其设计师玛格丽特·许特·利霍茨基（Grete Schütte-Lihotzky, 1897—2000，译者注：大部分文献记载的法兰克福厨房设计师名字为 Margarete，此处可能为作者笔误，因此，译名仍然保持使用“玛格丽特”）来自波兰，在受到梅的社会愿景的启发后，她来到法兰克福与之共事。许特·利霍茨基的设计以为住户提供有效率 | source_claim | book_world-design-history | — |

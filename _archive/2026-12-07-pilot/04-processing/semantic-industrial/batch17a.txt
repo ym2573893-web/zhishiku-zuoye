@@ -1,0 +1,27 @@
+ch17|7|随着1907年德意志制造联盟的成立|werkbund|德意志制造联盟|Deutscher Werkbund|institution|本章将制造联盟的成立定在1907年。|The chapter dates the association’s founding to 1907.
+ch17|7|创立了诸如《海报》（Das Plakat）等杂志来推动其应用|industrial-das-plakat|海报杂志|Das Plakat|publication|本章将《海报》置于推动商业美术应用的出版活动中。|The chapter places Das Plakat among publications promoting commercial art.
+ch17|9|理论学者沃尔特·迪尔·斯科特（Walter Dill Scott）等人奠定了广告说服力的心理学基础。|industrial-scott|沃尔特·迪尔·斯科特|Walter Dill Scott|person|斯科特的理论工作涉及广告说服力的心理学基础。|Scott’s theoretical work addressed the psychological basis of advertising persuasion.
+ch17|18|库诺曾在1769年制作过一辆由蒸汽机驱动的火炮牵引车。这辆牵引车可以拉动一架大炮并承载四人，以每小时两英里的速度前进|industrial-cugnot-tractor|库诺蒸汽火炮牵引车|Cugnot steam artillery tractor|work|该牵引车能拖曳大炮并承载四人，原书记载速度为每小时两英里。|The tractor could tow a cannon and carry four people at a stated speed of two miles per hour.
+ch17|18|法国人尼古拉斯－约瑟夫·库诺（Nicholas-Joseph Cugnot）等发明家曾试图用蒸汽机制作小型车辆。|industrial-cugnot|尼古拉斯—约瑟夫·库诺|Nicholas-Joseph Cugnot|person|库诺是尝试以蒸汽机驱动小型车辆的法国发明家。|Cugnot was a French inventor who experimented with steam-powered small vehicles.
+ch17|18|奥利佛·埃文斯（Oliver Evans, 1755—1819年）|industrial-evans|奥利佛·埃文斯|Oliver Evans|person|原书列出埃文斯的生卒年为1755至1819年。|The book gives Evans’s dates as 1755–1819.
+ch17|21|威廉·迈巴赫（Wilhelm Maybach, 1846—1929年）|industrial-maybach|威廉·迈巴赫|Wilhelm Maybach|person|原书给出迈巴赫的生卒年为1846至1929年。|The book gives Maybach’s dates as 1846–1929.
+ch17|21|卡尔·本茨（Karl Benz, 1844—1929年）|industrial-benz|卡尔·本茨|Karl Benz|person|原书给出本茨的生卒年为1844至1929年。|The book gives Benz’s dates as 1844–1929.
+ch17|21|内燃机的能量来源于燃料燃烧时大量气体的膨胀，这种膨胀驱动活塞以给车辆供能。|industrial-internal-combustion|内燃机|Internal-combustion engine|term|内燃机通过燃料燃烧产生的气体膨胀驱动活塞。|An internal-combustion engine uses expanding combustion gases to drive a piston.
+ch17|21|次年，本茨设计制作了一辆由发动机驱动的三轮燃油汽车|industrial-benz-tricycle|本茨三轮燃油汽车|Benz petrol tricycle|work|这辆早期汽车采用发动机驱动的三轮结构。|The early vehicle used an engine-driven three-wheel configuration.
+ch17|23|阿尔芒·标致（Armand Peugeot, 1849—1915年）|industrial-peugeot|阿尔芒·标致|Armand Peugeot|person|原书记载标致的生卒年为1849至1915年。|The book gives Peugeot’s dates as 1849–1915.
+ch17|27|艾伯特·德·迪翁（Albert De Dion, 1856—1946 年）|industrial-dedion|艾伯特·德·迪翁|Albert De Dion|person|原书给出德·迪翁的生卒年为1856至1946年。|The book gives De Dion’s dates as 1856–1946.
+ch17|27|乔治·伯顿（George Bouton, 1847—1938 年）|industrial-bouton|乔治·伯顿|George Bouton|person|原书给出伯顿的生卒年为1847至1938年。|The book gives Bouton’s dates as 1847–1938.
+ch17|28|爱德华·米其林（Édouard Michelin, 1859—1940年）|industrial-edouard-michelin|爱德华·米其林|Édouard Michelin|person|原书给出爱德华·米其林的生卒年为1859至1940年。|The book gives Édouard Michelin’s dates as 1859–1940.
+ch17|28|安德烈·米其林（André Michelin, 1853—1931年）|industrial-andre-michelin|安德烈·米其林|André Michelin|person|原书给出安德烈·米其林的生卒年为1853至1931年。|The book gives André Michelin’s dates as 1853–1931.
+ch17|29|乔凡尼·巴蒂斯塔·皮雷利（Giovanni Battista Pirelli, 1848—1932年）|industrial-pirelli|乔凡尼·巴蒂斯塔·皮雷利|Giovanni Battista Pirelli|person|原书给出皮雷利的生卒年为1848至1932年。|The book gives Pirelli’s dates as 1848–1932.
+ch17|29|1887年苏格兰发明家J.B.邓洛普（J.B. Dunlop, 1840—1921年）|industrial-dunlop|J.B.邓洛普|J. B. Dunlop|person|本章将邓洛普说明为苏格兰发明家。|The chapter identifies Dunlop as a Scottish inventor.
+ch17|30|第一辆驾驶室全封闭的汽车是雷诺的“小轿车”（coupé）。它只能乘坐两人|industrial-renault-coupe|雷诺早期小轿车|Early Renault coupé|work|本章描述的早期雷诺小轿车采用封闭驾驶室，并仅有两座。|The early Renault coupé described in the chapter had an enclosed cabin and two seats.
+ch17|39|菲亚特（Fabbrica Italiani Automobili Torino）。它1899年建立于都灵|industrial-fiat|菲亚特|Fabbrica Italiani Automobili Torino|institution|原书记载菲亚特于1899年在都灵建立。|The book dates Fiat’s establishment in Turin to 1899.
+ch17|39|乔瓦尼·阿涅利（Giovanni Agneli, 1866—1945年）|industrial-agnelli|乔瓦尼·阿涅利|Giovanni Agneli|person|原书给出阿涅利的生卒年为1866至1945年。|The book gives Agneli’s dates as 1866–1945.
+ch17|39|文森佐·兰西亚（Vincenzo Lancia, 1881—1937年）|industrial-lancia|文森佐·兰西亚|Vincenzo Lancia|person|原书给出兰西亚的生卒年为1881至1937年。|The book gives Lancia’s dates as 1881–1937.
+ch17|40|意大利人埃托雷·布加蒂（Ettore Bugatti, 1881—1947年）是最早一批参与汽车设计的艺术家。|industrial-bugatti|埃托雷·布加蒂|Ettore Bugatti|person|本章将意大利人布加蒂列为早期参与汽车设计的艺术家。|The chapter identifies the Italian Bugatti among the early artists involved in car design.
+ch17|46|亨利·罗伊斯（Henry Royce, 1863—1933年）|industrial-royce|亨利·罗伊斯|Henry Royce|person|原书给出罗伊斯的生卒年为1863至1933年。|The book gives Royce’s dates as 1863–1933.
+ch17|46|赫伯特·奥斯汀（Herbert Austin, 1866—1941年）从1905年开始制造汽车|industrial-austin|赫伯特·奥斯汀|Herbert Austin|person|本章记载奥斯汀自1905年起制造汽车。|The chapter records Austin beginning motor manufacture in 1905.
+ch17|54|兰塞姆·奥茨（Ransom Olds, 1864—1950年）最先为开拓更广阔的市场而开发低价汽车|industrial-olds|兰塞姆·奥茨|Ransom Olds|person|本章将奥茨的低价汽车开发置于拓展汽车市场的语境。|The chapter places Olds’s low-price car development in the context of broadening the market.
+ch17|55|弗兰克·杜里埃（Frank Duryea, 1869—1967年）|industrial-frank-duryea|弗兰克·杜里埃|Frank Duryea|person|原书给出弗兰克·杜里埃的生卒年为1869至1967年。|The book gives Frank Duryea’s dates as 1869–1967.
+ch17|57|奥斯莫比的曲面仪表盘，它是兰塞姆·奥茨（Ransom Olds）借鉴雪橇和马车的原理而设计的。这项设计自1901年至1905年一直应用在汽车设计中。|industrial-oldsmobile-dashboard|奥斯莫比曲面仪表盘|Oldsmobile curved dashboard|work|本章将这种仪表盘设计的使用期记为1901至1905年。|The chapter dates the use of this dashboard design to 1901–1905.

@@ -1,0 +1,34 @@
+ch21|4|西泽·克莱因（Cesar Klein, 1881—1955）|industrial-klein|西泽·克莱因|Cesar Klein|person|原书给出克莱因的生卒年为1881至1955年。|The book gives Klein’s dates as 1881–1955.
+ch21|4|海因茨·富克斯（Heinz Fuchs, 1886—1961）|industrial-fuchs|海因茨·富克斯|Heinz Fuchs|person|原书给出富克斯的生卒年为1886至1961年。|The book gives Fuchs’s dates as 1886–1961.
+ch21|4|马克思·佩克斯坦（Max Pechstein, 1881—1955）|industrial-pechstein|马克思·佩克斯坦|Max Pechstein|person|原书给出佩克斯坦的生卒年为1881至1955年。|The book gives Pechstein’s dates as 1881–1955.
+ch21|5|这部赋予女性选举权的宪法|industrial-weimar-constitution|魏玛共和国宪法|Weimar Constitution|publication|本章指出这部宪法赋予女性选举权。|The chapter states that the constitution granted women voting rights.
+ch21|15|建筑师汉斯·波尔兹格（Hans Polzig, 1869—1936）|industrial-poelzig|汉斯·波尔兹格|Hans Polzig|person|波尔兹格是建筑师，原书给出其生卒年1869至1936年。|Polzig was an architect whose dates are given as 1869–1936.
+ch21|15|机械制造生产商罗伯特·博世（Robert Bosch, 1861—1942）|industrial-bosch|罗伯特·博世|Robert Bosch|person|本章将博世说明为机械制造生产商，生卒年为1861至1942年。|The chapter identifies Bosch as a mechanical manufacturer, dated 1861–1942.
+ch21|17|左翼艺术与建筑家团体艺术委员会|industrial-arts-council|艺术委员会|Arts Council|institution|本章将艺术委员会说明为左翼艺术家与建筑师团体。|The chapter identifies the Arts Council as a left-wing group of artists and architects.
+ch21|17|激进艺术组织十一月学社（十一月组织）|industrial-november-group|十一月学社|November Group|institution|本章将十一月学社说明为激进艺术组织。|The chapter identifies the November Group as a radical arts organization.
+ch21|18|德国最早的玻璃幕墙建筑——法格斯鞋楦厂。|industrial-fagus|法格斯鞋楦厂|Fagus factory|building|本章描述法格斯鞋楦厂采用玻璃幕墙。|The chapter describes the Fagus factory as using a glass curtain wall.
+ch21|21|《阿尔卑斯山的建筑》（Alpine Architecture）（彩图05）与《城市的解散》（The Dissolution of Cities）这两本著作中宣称，人们应当重回建立在手工业与农业生产基础之上的小型社会。|industrial-alpine-architecture|阿尔卑斯山的建筑|Alpine Architecture|publication|本章援引该书讨论以手工业与农业为基础的小型社会主张。|The chapter cites the book in discussing a small-scale society based on crafts and agriculture.
+ch21|21|《阿尔卑斯山的建筑》（Alpine Architecture）（彩图05）与《城市的解散》（The Dissolution of Cities）这两本著作中宣称，人们应当重回建立在手工业与农业生产基础之上的小型社会。|industrial-dissolution-cities|城市的解散|The Dissolution of Cities|publication|本章援引该书讨论回到手工业与农业小型社会的主张。|The chapter cites the book for a return to small societies based on crafts and agriculture.
+ch21|26|维兰特·赫兹菲尔德（Wieland Herzfelde, 1896—1988）|industrial-wieland-herzfelde|维兰特·赫兹菲尔德|Wieland Herzfelde|person|原书给出维兰特·赫兹菲尔德的生卒年为1896至1988年。|The book gives Wieland Herzfelde’s dates as 1896–1988.
+ch21|26|这家出版社公开出版的第一份政治性报纸名为《新青年》（Neue Jugend）。在被审查停刊之前，这份报纸共出版了两期。|industrial-neue-jugend|新青年|Neue Jugend|publication|本章记载这份政治性报纸在审查停刊前共出版两期。|The chapter records two issues of the political newspaper before censorship closed it.
+ch21|26|赫尔穆特·赫兹菲尔德（Helmut Herzfelde, 1891—1968）|industrial-heartfeld|约翰·哈特菲尔德|John Heartfeld|person|原书以赫尔穆特·赫兹菲尔德为其早期姓名，给出生卒年1891至1968年。|The book gives Helmut Herzfelde as his earlier name and dates him to 1891–1968.
+ch21|27|劳尔·豪斯曼（Raoul Hausmann, 1886—1971）|industrial-hausmann|劳尔·豪斯曼|Raoul Hausmann|person|原书给出豪斯曼的生卒年为1886至1971年。|The book gives Hausmann’s dates as 1886–1971.
+ch21|27|汉娜·霍克（Hannah Hoch, 1889—1978）|industrial-hoch|汉娜·霍克|Hannah Hoch|person|原书给出霍克的生卒年为1889至1978年。|The book gives Hoch’s dates as 1889–1978.
+ch21|27|约翰内斯·巴德（Johannes Baader, 1875—1955）|industrial-baader|约翰内斯·巴德|Johannes Baader|person|原书给出巴德的生卒年为1875至1955年。|The book gives Baader’s dates as 1875–1955.
+ch21|27|弗兰兹·荣格（Franz Jung, 1888—1961）|industrial-jung|弗兰兹·荣格|Franz Jung|person|原书给出荣格的生卒年为1888至1961年。|The book gives Jung’s dates as 1888–1961.
+ch21|27|乔治·格罗兹（George Grosz, 1893—1959）|industrial-grosz|乔治·格罗兹|George Grosz|person|原书给出格罗兹的生卒年为1893至1959年。|The book gives Grosz’s dates as 1893–1959.
+ch21|27|他们以“达达俱乐部”为名在不同的画廊和剧场中开展一系列的表演与阅读活动。|industrial-dada-club|达达俱乐部|Dada Club|institution|俱乐部在画廊和剧场中开展表演与阅读活动。|The club organized performances and readings in galleries and theatres.
+ch21|33|1919年由豪斯曼设计的《达达》（Der Dada）|industrial-der-dada|达达期刊|Der Dada|publication|本章将该期刊设计的年代列为1919年。|The chapter dates the periodical’s design to 1919.
+ch21|33|约翰·哈特菲尔德和乔治·格罗兹设计的《达达派》（Dadaco）|industrial-dadaco|达达派|Dadaco|publication|本章将《达达派》放在达达主义刊物设计的语境中。|The chapter places Dadaco in the context of Dada publication design.
+ch21|34|蒙太奇可以通过收集并重新排列图像碎片来展现一种全新的内涵|industrial-photomontage|蒙太奇|Photomontage|procedure|本章说明蒙太奇通过收集并重新排列图像碎片产生新的含义。|The chapter describes montage as collecting and rearranging image fragments to create new meanings.
+ch21|35|1919年的政治主题报纸《人人足球》（Jedermann sein eigner Fussball）|industrial-jedermann|人人足球|Jedermann sein eigner Fussball|publication|本章将《人人足球》列为1919年的政治主题报纸。|The chapter identifies the publication as a political newspaper from 1919.
+ch21|43|1920年，他创作的《塔特林在家中》（Tatlin at Home）描绘了一个有着机械大脑的男子|industrial-tatlin-home|塔特林在家中|Tatlin at Home|work|本章描述这件1920年作品中的男子具有机械大脑。|The chapter describes a man with a mechanical brain in the 1920 work.
+ch21|44|《用达达牌厨刀割掉德国最后的魏玛冗余文化时代》（Schnitt mit dem Küchenmesser Dada durch die Letzte Weimarer Bierbauchkuluturepoche Deutschlands）中包含了各种政治图像|industrial-kitchen-knife|用达达牌厨刀割掉德国最后的魏玛冗余文化时代|Schnitt mit dem Küchenmesser Dada durch die Letzte Weimarer Bierbauchkuluturepoche Deutschlands|work|本章指出该蒙太奇包含多种政治图像。|The chapter describes the montage as containing diverse political images.
+ch21|49|1920年的夏天，柏林达达派走到了顶点。一场名为“第一国际达达展”（the First International Dada Fair）的展览成为他们运动的高潮|industrial-dada-fair|第一国际达达展|The First International Dada Fair|event|本章将展览放在1920年夏天的柏林达达运动语境中。|The chapter places the exhibition in Berlin Dada in the summer of 1920.
+ch21|52|凡·杜斯伯格（Teovan Doesburg, 1883—1931）是荷兰人|industrial-doesburg|凡·杜斯伯格|Teovan Doesburg|person|本章将凡·杜斯伯格说明为荷兰人，生卒年1883至1931年。|The chapter identifies Doesburg as Dutch and dates him to 1883–1931.
+ch21|52|拉兹洛·莫霍利·纳吉（László Moholy-Nagy）则是匈牙利人|industrial-moholy-nagy|拉兹洛·莫霍利·纳吉|László Moholy-Nagy|person|本章将莫霍利·纳吉说明为匈牙利人。|The chapter identifies Moholy-Nagy as Hungarian.
+ch21|53|文化杂志《物象》（Veshch），以期成为欧洲和苏俄艺术家交流的桥梁。|industrial-veshch-journal|物象杂志|Veshch|publication|本章指出该刊意图促进欧洲和苏俄艺术家的交流。|The chapter describes the journal’s aim of connecting European and Soviet artists.
+ch21|60|《机械》（Mécano）杂志中表明了自己达达主义者的身份，这本杂志在1922年至1923年间出版了四期。|industrial-mecano|机械杂志|Mécano|publication|《机械》在1922至1923年间共出版四期。|Mécano issued four numbers in 1922–1923.
+ch21|62|库尔特·施维特斯（Kurt Schwitters, 1887—1949）是一位在出版《机械》时与凡·杜斯伯格通力合作的艺术家|industrial-schwitters|库尔特·施维特斯|Kurt Schwitters|person|本章将施维特斯说明为艺术家，生卒年为1887至1949年。|The chapter identifies Schwitters as an artist, dated 1887–1949.
+ch21|62|“墨茨”（Merz）的单人运动，这个单词实际上就是德语“商业”中的最后四个字母。|industrial-merz|墨茨|Merz|term|本章说明Merz名称取自德语商业一词末尾的字母。|The chapter explains Merz as letters taken from the end of the German word for commerce.
+ch21|63|第四期刊物上，他刊出了埃尔·李西茨基名为《版式形貌》（Topography of Typography）的短篇宣言，这篇文章针对俄罗斯人所争论的有关于印刷经济的表达和版式与内容表达之间的紧密联系这两个问题展开阐述。|industrial-topography-typography|版式形貌|Topography of Typography|publication|本章说明这篇宣言讨论印刷经济的表达，以及版式和内容之间的联系。|The chapter describes the manifesto as discussing typographic economy and the connection between layout and content.

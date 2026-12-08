@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-ku-7f15eb8b-001 | ku-7f15eb8b | 知识主体 | ch24 | p.66 B0 | 肯尼斯·戴主编的《欧美书籍版式设计：1815—1965》（Typography 1815—1965 in Europe and The United States of America）以及大卫·斯科特（David Scott）被收录在《装饰与宣传艺术杂志》[The Journal of Decorative and Propaganda Arts 20 (1994)]1994年第20期的《集邮与先锋：荷兰邮票设计，1920—1950》（Philatelyand the Avant-Garde: Dutch Postage Stamp Design, 1920—1950）。 | source_claim | book_world-design-history | — |
+| evd-ku-7f15eb8b-002 | ku-7f15eb8b | 知识主体 | ch24 | p.65 B2 | 肯尼斯·戴（Kenneth Day）主编的《欧美书籍版式设计：1815—1965》（Book Typography 1815—1965 in Europe and The United States of America）、《工业设计史1919—1990：设计至上》（History of Industrial Design 1919—1990: The Dominion of Design）； | source_claim | book_world-design-history | — |

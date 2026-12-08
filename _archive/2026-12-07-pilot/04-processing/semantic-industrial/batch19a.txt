@@ -1,0 +1,38 @@
+ch19|4|1914年8月，第一次世界大战爆发了。|industrial-world-war-one|第一次世界大战|First World War|event|本章记载第一次世界大战于1914年8月爆发。|The chapter records the outbreak of the First World War in August 1914.
+ch19|6|德国作家埃里希·玛丽亚·雷马克（Erich Maria Remarque）|industrial-remarque|埃里希·玛丽亚·雷马克|Erich Maria Remarque|person|本章将雷马克说明为德国作家。|The chapter identifies Remarque as a German writer.
+ch19|6|小说《西线无战事》（All Quiet on the Western Front）中回忆了第一次世界大战中堑壕战的经历。|industrial-all-quiet|西线无战事|All Quiet on the Western Front|publication|本章将这部小说与一战堑壕战经验相联系。|The chapter relates the novel to experiences of trench warfare in the First World War.
+ch19|8|1912年，英国军队采用维氏枪为标准机枪，并在整个战争中使用。|industrial-vickers-gun|维氏机枪|Vickers machine gun|work|本章记载维氏机枪于1912年成为英军标准机枪，并在战争中持续使用。|The chapter records adoption of the Vickers gun as the British standard in 1912 and its continued wartime use.
+ch19|8|德国生产的马克沁机枪的一个型号被称为“机枪08”（Maschinengewehr 08），这几乎是对之前武器的直接复制。|industrial-mg08|机枪08|Maschinengewehr 08|work|本章将机枪08说明为德国生产的马克沁机枪型号。|The chapter identifies the MG 08 as a German-produced Maxim model.
+ch19|9|“贝尔莎大炮”（Big Bertha），这是一种会移动的榴弹炮，可以发射重达一吨且超过9英里距离的炮弹。|industrial-big-bertha|贝尔莎大炮|Big Bertha|work|原书将其描述为可移动榴弹炮，称其能将一吨炮弹射至九英里以上。|The book describes it as a mobile howitzer firing a one-ton shell more than nine miles.
+ch19|9|“长马克斯”（Long Max）的大炮，这个大炮的炮管非常奇特，有112英尺长。它重达180吨，需要60位人员一起装载和发射|industrial-long-max|长马克斯大炮|Long Max|work|原书列出长马克斯炮管长112英尺、重180吨，需60人装载与发射。|The book gives a 112-foot barrel, a weight of 180 tons and a 60-person loading and firing crew.
+ch19|13|坦克是一个机动装甲车辆，在轨道或踏板上运行，它有一个旋转炮塔且顶部有机枪。|industrial-tank|坦克|Tank|term|本章把坦克定义为在履带等装置上运行、装备炮塔与机枪的机动装甲车辆。|The chapter defines a tank as a mobile armoured vehicle running on tracks and equipped with a turret and machine gun.
+ch19|13|第一个实验坦克叫作“小威利”（Little Willie）|industrial-little-willie|小威利坦克|Little Willie|work|本章将小威利列为早期实验坦克。|The chapter identifies Little Willie as an early experimental tank.
+ch19|14|1918年中期，英国通过一个圆形支撑框架成功地解决了“马克V”型坦克的这一问题。这个圆形支撑框架可以被丢弃在一个战壕里，它的作用就像一个踏脚石，使坦克可以顺利通过。|industrial-mark-v|马克V型坦克|Mark V tank|work|本章描述1918年以可丢弃支撑框架辅助马克V型坦克越过战壕。|The chapter describes a disposable supporting frame used in 1918 to help Mark V tanks cross trenches.
+ch19|16|1916年，德国设计师生产了更大、行驶距离更远的UA潜艇，这艘潜艇配有甲板枪，可以装载19枚鱼雷|industrial-ua-submarine|UA潜艇|UA submarine|work|本章描述1916年的UA潜艇配备甲板炮，并可装载19枚鱼雷。|The chapter describes the 1916 UA submarine as carrying a deck gun and 19 torpedoes.
+ch19|20|杰弗里·德·哈维兰（Geoffrey De Havilland, 1882—1965年）|industrial-dehavilland|杰弗里·德·哈维兰|Geoffrey De Havilland|person|原书给出德·哈维兰的生卒年为1882至1965年。|The book gives De Havilland’s dates as 1882–1965.
+ch19|20|路易斯-夏尔乐·布雷盖（Louis-Charles Breguet, 1880—1955年）|industrial-breguet|路易斯—夏尔乐·布雷盖|Louis-Charles Breguet|person|原书给出布雷盖的生卒年为1880至1955年。|The book gives Breguet’s dates as 1880–1955.
+ch19|27|他设计的DH4双翼飞机，是一个机身为长方形的双座轰炸机|dh4|DH4双翼飞机|DH4 biplane|work|本章将DH4描述为长方形机身的双座轰炸机。|The chapter describes the DH4 as a two-seat bomber with a rectangular fuselage.
+ch19|31|“宝玑14”（Breguet 14）型飞机，几乎完全是由硬铝和铝合金材料所制成的。|industrial-breguet14|宝玑14型飞机|Breguet 14|work|本章指出这种飞机几乎完全采用硬铝和铝合金。|The chapter describes the aircraft as made almost entirely of duralumin and aluminium alloys.
+ch19|31|“纽波特11”（Nieuport 11）型号飞机，由于体积小巧被称为“宝宝”（Bébé）或“婴儿”|industrial-nieuport11|纽波特11|Nieuport 11|work|本章记载纽波特11因体积小而获得宝宝或婴儿的别称。|The chapter records the Nieuport 11’s small size and its nicknames Bébé or Baby.
+ch19|36|射击电动协调装置（Interrupter gear），第一次被安装在“福克 E1”（Fokker E1）型飞机，在之后的 E 系列飞机中也都有安装。|industrial-interrupter|射击电动协调装置|Interrupter gear|term|本章记载该装置最初用于福克E1及后续E系列飞机。|The chapter records the device’s initial installation in the Fokker E1 and subsequent E-series aircraft.
+ch19|42|斐迪南·冯·齐柏林（Count Ferdinand von Zeppelin, 1838—1917年）|industrial-von-zeppelin|斐迪南·冯·齐柏林|Count Ferdinand von Zeppelin|person|原书给出齐柏林的生卒年为1838至1917年。|The book gives Zeppelin’s dates as 1838–1917.
+ch19|45|巴恩斯·沃利斯（Barnes Neville Wallis, 1887—1979年）专门从事飞艇设计|industrial-wallis|巴恩斯·沃利斯|Barnes Neville Wallis|person|本章将沃利斯说明为飞艇设计者。|The chapter identifies Wallis as an airship designer.
+ch19|45|“R80”飞艇完成时具备了子弹头和超薄气动形式。|industrial-r80|R80飞艇|R80 airship|work|本章描述R80飞艇采用子弹头形与纤细的空气动力外形。|The chapter describes the R80 as having a bullet-shaped nose and a slender aerodynamic form.
+ch19|50|“宣传”（Propaganda）一词是拉丁语，其参考了宣传圣会中提到的信仰。|industrial-propaganda|宣传|Propaganda|term|本章讨论宣传一词的拉丁语和宗教传播背景。|The chapter discusses the term propaganda in its Latin and religious-propagation context.
+ch19|53|新闻记者和自由政治家查尔斯F.G.马斯特曼（Charles F.G. Masterman, 1873—1927年）|industrial-masterman|查尔斯F.G.马斯特曼|Charles F.G. Masterman|person|马斯特曼是新闻记者和自由派政治人物。|Masterman was a journalist and Liberal political figure.
+ch19|53|荷兰画家、漫画家路易斯·雷马克斯（Louis Raemakers, 1869—1956年）|industrial-raemakers|路易斯·雷马克斯|Louis Raemakers|person|本章将雷马克斯说明为荷兰画家和漫画家。|The chapter identifies Raemakers as a Dutch painter and cartoonist.
+ch19|54|艾尔弗雷德·利特（Alfred Leete, 1882—1933年）|industrial-leete|艾尔弗雷德·利特|Alfred Leete|person|原书给出利特的生卒年为1882至1933年。|The book gives Leete’s dates as 1882–1933.
+ch19|54|一个忧郁的父亲坐在扶手椅上，他的女儿好奇地骑在他的大腿上，他的儿子在地毯上玩着玩具士兵和火炮|industrial-daddy-war|爸爸，你在战争中做了什么？|Daddy, What Did You Do in the War?|work|本章描述海报中的父亲坐于扶手椅，女儿坐在其腿上，儿子在地毯上玩玩具。|The chapter describes a seated father with a daughter on his knee and a son playing with toys on the carpet.
+ch19|54|插画师萨维尔·卢姆利（Savile Lumley, 1876—1960年）|industrial-lumley|萨维尔·卢姆利|Savile Lumley|person|本章将卢姆利列为插画师，生卒年为1876至1960年。|The chapter identifies Lumley as an illustrator, dated 1876–1960.
+ch19|54|弗兰克·布兰格温（Frank Brangwyn, 1867—1956年），他是一个强大的绘图员|industrial-brangwyn|弗兰克·布兰格温|Frank Brangwyn|person|本章将布兰格温说明为绘图员，生卒年为1867至1956年。|The chapter identifies Brangwyn as a draughtsman, dated 1867–1956.
+ch19|59|记者乔治·克瑞尔（George Creel, 1876—1953年）|industrial-creel|乔治·克瑞尔|George Creel|person|克瑞尔是记者，原书给出其生卒年1876至1953年。|Creel was a journalist whose dates are given as 1876–1953.
+ch19|59|插画家协会主席，该协会成立于1901年。|industrial-society-illustrators|插画家协会|Society of Illustrators|institution|本章把该协会的成立定在1901年。|The chapter dates the association’s founding to 1901.
+ch19|61|“野人或家庭”（Hun or Home）描绘了一名笨重的、不知名的德国士兵正在攻击一名抱着婴儿的年轻妇女。|industrial-hun-home|野人或家庭海报|Hun or Home|work|本章描述海报以士兵袭击抱婴妇女的形象进行宣传。|The chapter describes the poster’s propaganda image of a soldier attacking a woman holding a baby.
+ch19|61|插画家亨利·罗利（Henry Raleigh, 1880—1944 年）|industrial-raleigh|亨利·罗利|Henry Raleigh|person|本章将罗利说明为插画家。|The chapter identifies Raleigh as an illustrator.
+ch19|61|约翰·沃伦·诺顿（John Warren Norton, 1876—1934 年）|industrial-norton|约翰·沃伦·诺顿|John Warren Norton|person|原书给出诺顿的生卒年为1876至1934年。|The book gives Norton’s dates as 1876–1934.
+ch19|61|“远离美国”（Keep These off the USA）中显示了一双被血湿透的德国靴子|industrial-keep-off|远离美国海报|Keep These off the USA|work|本章指出海报以染血的德国靴子象征威胁。|The chapter describes bloodstained German boots as an image of threat in the poster.
+ch19|61|哈利·R. 霍普斯（H. R. Hopps, 1869—1937 年）|industrial-hopps|哈利·R.霍普斯|H. R. Hopps|person|原书给出霍普斯的生卒年为1869至1937年。|The book gives Hopps’s dates as 1869–1937.
+ch19|61|“毁灭这只怪兽”（Destroy This Mad Brute），描绘了一个可怕的猿猴戴着德军头盔怀抱着一个晕倒的女人|industrial-mad-brute|毁灭这只怪兽海报|Destroy This Mad Brute|work|本章描述海报中的猿猴戴着德军头盔，并抱着昏倒的女性。|The chapter describes an ape wearing a German helmet and carrying an unconscious woman.
+ch19|74|朱尔斯·让·路易·福兰（Jules Jean-Louis Forain, 1852—1931年）|industrial-forain|朱尔斯·让·路易·福兰|Jules Jean-Louis Forain|person|原书给出福兰的生卒年为1852至1931年。|The book gives Forain’s dates as 1852–1931.
+ch19|74|亚伯·费夫雷（Abel Faivre, 1867—1945年）|industrial-faivre|亚伯·费夫雷|Abel Faivre|person|原书给出费夫雷的生卒年为1867至1945年。|The book gives Faivre’s dates as 1867–1945.
+ch19|74|米哈利·比罗（Mihaly Biró, 1886—1948年）|industrial-biro|米哈利·比罗|Mihaly Biró|person|原书给出比罗的生卒年为1886至1948年。|The book gives Biró’s dates as 1886–1948.

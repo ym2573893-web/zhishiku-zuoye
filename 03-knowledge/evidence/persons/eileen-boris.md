@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-eileen-boris-001 | eileen-boris | 知识主体 | ch13 | p.57 B1 | 其他的包括埃琳·鲍里斯（Eileen Boris）的《艺术和劳工：拉斯金、莫里斯和美国的工匠理想》（Art and Labor: Ruskin, Morris, and the Craftsman Ideal in America）、温迪·卡普兰（Wendy Kaplan）的《“艺术即生活”：美国的工艺美术运动，1875—1920》（“The Art That is Life”：The Arts & Crafts Movement in America, 1875—1920）、唐·马雷克（Don Marek）的《工艺家具设计：大急流城的贡献，1895—1915》（Arts and Crafts Furniture Design: The Grand Rapids Contribution, 1895—1915）。 | source_claim | book_world-design-history | — |
+| evd-eileen-boris-002 | eileen-boris | 知识主体 | ch13 | p.22 B4 | 历史学家埃琳·鲍里斯（Eileen Boris）指出，像大多数工艺美术运动中的人物一样，斯蒂克利并没有挑战家庭宗法结构。 | source_claim | book_world-design-history | — |

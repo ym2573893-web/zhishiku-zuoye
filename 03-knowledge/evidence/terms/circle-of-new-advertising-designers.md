@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-circle-of-new-advertising-designers-001 | circle-of-new-advertising-designers | 知识主体 | ch21 | p.41 B1 | Werner Schmalenbach在艺术活动的大背景下分析了库尔特·施维特斯的图像设计成就，但其集大成者当为四册展览目录，其中由Volker Rattmeyer、Dietrich Helms及Konrad Matschke编辑的《艺术是可以印刷的》(Typographie kann unter Umständen Kunst sein,)一文专门研究了施维特斯的平面设计，另两者则关注了以施维特斯为中心的新广告设计师环。 | source_claim | book_world-design-history | — |
+| evd-circle-of-new-advertising-designers-002 | circle-of-new-advertising-designers | 知识主体 | ch21 | p.35 B3 | 1928年，库尔特·施维特斯创立了“新广告设计师环（circle of new advertising designers）”，这个团体内的设计师都对新版式推崇备至并在广告设计中使用了以蒙太奇为代表的新技术，从成立直到1931年，这个“环”致力于通过国内外各大展览推动现代图形设计理念，成员们组织出版的《注视》（Gefesselter Blick）也成为魏玛时代最为重要的新广告设计研究平台（图21.25）。 | source_claim | book_world-design-history | — |

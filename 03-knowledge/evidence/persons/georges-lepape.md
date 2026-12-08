@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-georges-lepape-001 | georges-lepape | 知识主体 | ch17 | p.27 B2 | 艾里布曾在美术学院（École des Beaux Arts）学习过一段时间，他的同学有乔治斯·巴比尔（Georges Barbier, 1882—1932年）、安德烈·马蒂（André Marty, 1882—1974年）、皮埃尔比绍（Pierre Bissau, 1885—1964年）、查尔斯·马丁（Charles Martin, 1884—1934年）和乔治斯·莱帕普（Georges Lepape, 1887—1971年），他们日后都成了著名的时装插画师。 | source_claim | book_world-design-history | — |
+| evd-georges-lepape-002 | georges-lepape | 知识主体 | ch27 | p.33 B4 | 20世纪30年代初期，杜多维奇的影响消退，插画艺术家更多地从其他艺术家那里吸取灵感，如乔治斯·莱帕普（Georges Lepape）的法国时装画，卡桑德拉、卡卢或鲁珀特（Leupot）的现代法国风格，约瑟夫·宾德尔（Joseph Binder）的澳大利亚喷笔招贴画，路德维希·霍尔维恩（Ludwig Hohlwein）的德国招贴以及瑞士设计师如赫伯特·马特（Herbert Matter）的设计等。 | source_claim | book_world-design-history | — |

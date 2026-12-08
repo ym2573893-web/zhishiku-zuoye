@@ -1,0 +1,3 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-ann-stephen-001 | ann-stephen | 知识主体 | ch31 | p.63 B2 | 特伦斯里（Terence Lane）和杰西·塞尔（Jessie Searle）的《澳大利亚人在家：1788年至1914年的澳大利亚室内历史纪录片》（Australians at Home: A Documentary History of the Australian Domestic Interiors from 1788 to 1914），克里斯托弗·曼茨（Christopher Menz）的《莫里斯公司：前拉斐尔派和南澳的工艺美术运动》（Morris & Company: Pre-Raphaelites and the Arts and Crafts Movement in South Australia），安·史蒂芬（Ann Stephen）、菲利普·戈德（Philip Goad）和安德鲁·麦克马纳拉（Andrew Mc | source_claim | book_world-design-history | — |

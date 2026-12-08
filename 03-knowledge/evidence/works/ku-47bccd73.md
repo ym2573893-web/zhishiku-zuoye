@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-ku-47bccd73-001 | ku-47bccd73 | 知识主体 | ch31 | p.62 B2 | 有关加拿大国内设计和手工艺品方面的资料，我参考了弗吉尼亚·怀特（Virginia Wright）的《加拿大现代家具，1920—1970》（Modern Furniture in Canada, 1920—1970）、盖尔·克劳福德（Gail Crawford）的《一线之间：从1930年至今的安大略工作室工艺》（A Fine Line: Studio Crafts in Ontario from 1930 to the Present）、亨利·戈登·格林（Henry Gordon Green）编辑的《加拿大工艺品遗产》（A Heritage of Canadian Handicrafts）和艾伦·伊斯顿·麦克劳德（Ellen Easton McLeod）的《在善意的手中：加拿大工艺品行会的妇女》（In Good Hands: The Women of the Canadian Handicrafts Guild）。 | source_claim | book_world-design-history | — |
+| evd-ku-47bccd73-002 | ku-47bccd73 | 知识主体 | ch29 | p.57 B2 | 玛丽亚·塞西莉亚·洛斯查富奥·多斯·桑托斯（Maria Cecilia Loschavio dos Santos）的《巴西的现代家具》（Móvel Moderno no Brasil）是少见的专注于某一特定的拉丁美洲产品或家具设计的研究。 | source_claim | book_world-design-history | — |

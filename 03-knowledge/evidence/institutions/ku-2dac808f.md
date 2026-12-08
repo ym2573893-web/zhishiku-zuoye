@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-ku-2dac808f-001 | ku-2dac808f | 知识主体 | ch17 | p.53 B4 | 而英国设计师和设计管理者的专著和初稿有：《建立伦敦交通的人：弗兰克·皮克》（The Man Who Built London Transport: A Biography of Frank Pick）、帕特·柯克姆（Pat Kirkham）的《哈利·皮切：德律阿得斯和设计与产业协会》（Harry Peach: Dryad and the DIA）、西尔维娅·巴克美亚（Sylvia Backemeyer）和特瑞莎·科恩伯格（Theresa Gronberg）英语方言学会联合出版的《W.R.莱瑟比，1867—1931年：建筑、设计和教育》（W.R. Lethaby, 1867—1931: Architecture, Design and Education）。 | source_claim | book_world-design-history | — |
+| evd-ku-2dac808f-002 | ku-2dac808f | 知识主体 | ch17 | p.32 B4 | 类似于设计与产业协会将设计重点放在为普通百姓生产所需的普通商品，这一决策曾面向英国的主要制造商之一，丘纳德公司（Cunard Line），这家公司成立于设计与产业协会之前，且在其成立之后运营良好。 | source_claim | book_world-design-history | — |

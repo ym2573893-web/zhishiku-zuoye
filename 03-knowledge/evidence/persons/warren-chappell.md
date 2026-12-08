@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-warren-chappell-001 | warren-chappell | 知识主体 | ch06 | p.42 B5 | 菲利普·梅格斯（Philip Meggs）的《平面设计史》（A History of Graphic Design）是欧洲印刷历史的主要资料来源，同样还有沃伦·查普尔（Warren Chappell）的《文字印刷简史》（A Short History of the Printed Word）、S.H. 斯坦伯格（S. H. Steinberg）的《印刷业五百年》（Five Hundred Years of Printing）和丹尼尔·伯克利·厄普代克（Daniel Berkeley Updike）的《印刷字体历史、样式和运用的研究》（Printing Types: Their History, Forms, and Use.）； | source_claim | book_world-design-history | — |
+| evd-warren-chappell-002 | warren-chappell | 知识主体 | ch13 | p.58 B1 | 有关书籍设计、印刷和出版方面的介绍，可参见约瑟夫·布卢门撒尔（Joseph Blumenthal）的《美国的印刷书》（The Printed Book in America）、沃伦·查普尔（Warren Chappell）的《印刷文字简史》（A Short History of the Printed Word）、苏珊·奥特斯·汤普森（Susan Otis Thompson） | source_claim | book_world-design-history | — |

@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-the-school-of-arts-and-crafts-001 | the-school-of-arts-and-crafts | 知识主体 | ch17 | p.32 B1 | 他们之中有哈利·皮奇《伦敦地铁》（London Underground）宣传主任弗兰克·皮克（Frank Pick, 1878—1941年），家具制造商和零售商安布罗斯·海奥（Ambrose Heal），银匠哈罗德·斯塔博（Harold Stabler, 1872—1945年）和中央工艺美术学校（The Central School of Arts and Crafts）的校长弗莱德·里奇（Fred Burridge, 1869—1945年）。 | source_claim | book_world-design-history | — |
+| evd-the-school-of-arts-and-crafts-002 | the-school-of-arts-and-crafts | 知识主体 | ch32 | p.26 B6 | 1905年第七次犹太复国主义大会上，俄国雕塑家鲍里斯·斯科特兹（Boris Schatz, 1867—1932）提了一个建议，以圣经人物贝扎雷·本·尤里（Bezalel ben Uri）的名字为工艺美术学校命名，贝扎雷·本·尤里（Bezalel ben Uri）是修建神龛（供奉神的地方）的首席工匠。 | source_claim | book_world-design-history | — |

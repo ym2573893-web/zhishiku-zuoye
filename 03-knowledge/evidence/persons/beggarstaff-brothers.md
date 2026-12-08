@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-beggarstaff-brothers-001 | beggarstaff-brothers | 知识主体 | ch12 | p.27 B0 | 这是一份以德国艺术家，如维斯（E. R. Weiss, 1875—1942年）——一位与德国从青年风格向现代设计转变相关联的艺术家和出版物设计师以及欧洲的艺术家，包括法国的菲利克斯·沃勒顿（Félix Vallotton, 1865—1925年）、莫里斯·丹尼斯（Maurice Denis, 1870—1943年）、劳伦斯·霍斯曼（Laurence Housman, 1865—1959年）以及英格兰的贝加斯塔夫兄弟（Beggarstaff Brothers）之一威廉·尼克尔森（William Nicholson）为主设计出的富有特色的杂志。 | source_claim | book_world-design-history | — |
+| evd-beggarstaff-brothers-002 | beggarstaff-brothers | 知识主体 | ch23 | p.2 B2 | 这些招贴中丰富多彩的表现形式，其实不比地铁系统广告缺乏表现力。在很大程度上，营销管理局所雇佣的这些海报艺术家，一般都是传统绘画家和插图画家，尽管他们也曾经受过巴格斯大夫·布拉泽斯（Beggarstaff Brothers）的平淡色谱的影响［巴格斯大夫·布拉泽斯就是招贴艺术家、插画家和平面设计大师威廉·尼科尔森（William Nicholson）与詹姆斯·普 | source_claim | book_world-design-history | — |

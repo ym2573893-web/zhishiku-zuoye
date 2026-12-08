@@ -1,0 +1,3 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-john-maass-001 | john-maass | 知识主体 | ch13 | p.56 B5 | 有关1876年百年展览会的情况可参见布鲁诺·吉伯蒂（Bruno Giberti）的《设计百年：1876年费城国际展览的历史》（Designing the Centennial: A History of the 1876 International Exhibition in Philadelphia）、约翰·马斯（John Maass）的《辉煌的企业：1876年百年纪念展以及首席建筑师 H.J. 施瓦茨曼》（The Glorious Enterprise: The Centennial Exhibition of 1876 and H.J. Schwarzmann, Architect-in-Chief）和罗伯特·C. 波斯特（Robert C. Post）编辑的《1876：世纪展》（1876: A Centennial Exhibition）。 | source_claim | book_world-design-history | — |

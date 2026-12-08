@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-lynn-m-thomas-001 | lynn-m-thomas | 知识主体 | ch33 | p.40 B1 | 托马斯（Lynn M. Thomas）的文章“20世纪30年代南非现代女性和种族尊重”，（The Modern Girl and Racial Respectability in 1930s South Africa），《非洲历史杂志》47，no.3（2006），以及“南非的皮肤美白剂：跨国纠缠和自我技术”（Skin Lighteners in South Africa: Transnational Entanglements and Technologies of the Self），来自格伦（Evelyn Nakano Glenn）的《不同的色调：为什么肤色很重要》（Shades of Difference: Why Skin Color Matters），是针对非洲广告进行研究罕见成果。 | source_claim | book_world-design-history | — |
+| evd-lynn-m-thomas-002 | lynn-m-thomas | 知识主体 | ch10 | p.14 B1 | 除戈德温外，其他的艺术运动设计师包括布鲁斯·塔伯特（Bruce Talbert, 1838—1881年）、路易斯·戴依（Lewis. F. Day, 1845—1910年）、塔波特公司的亨利·W.伯特利（Henry W. Batley, 1872—1910年）的学生克里斯托弗·德莱赛（Christopher Dresser），还有建筑师托马斯·爱德华·库卡特（Tomas Edward Colcutt, 1840—1924年）。 | source_claim | book_world-design-history | — |

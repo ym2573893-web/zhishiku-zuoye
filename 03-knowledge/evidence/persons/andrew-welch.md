@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-andrew-welch-001 | andrew-welch | 知识主体 | ch06 | p.42 B5 | 关于幸存手稿的研究，艾达·亚德尼（Ada Yardeni）在《希伯来手稿——历史、古文学、手抄风格、书法和设计》（The Book of Hebrew Script: History, Palaeography, Script Styles, Calligraphy & Design）中探讨了希伯来文的印刷，安德鲁·韦尔奇（Andrew Welch）的《穆斯林世界的书法艺术》（Calligraphy in the Arts of the Muslim World）亦提供了关于此问题的许多资料。 | source_claim | book_world-design-history | — |
+| evd-andrew-welch-002 | andrew-welch | 知识主体 | ch04 | p.19 B2 | 中世纪书法和字体章节参考了玛丽琳·斯托克斯塔德的《艺术史》（Art History）和菲利普·梅格斯（Philip Meggs）的《平面设计史》（A History of Graphic Design），同时从安德鲁·韦尔奇（Andrew Welch）的《穆斯林世界的书法艺术》（Calligraphy in the Arts of the Muslim World）中也了解到阿拉伯书法的相关信息。 | source_claim | book_world-design-history | — |

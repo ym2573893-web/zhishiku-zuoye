@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-mary-ellen-miller-001 | mary-ellen-miller | 知识主体 | ch05 | p.18 B0 | 玛丽·艾伦·米勒（Mary Ellen Miller）的《中美洲艺术——从奥尔梅克文明到阿兹特克文明·修订版》（The Art of Mesoamerica from Olmec to Aztec, Rev. ed.）以及丽贝卡·斯通·米勒（Rebecca Stone Miller）的《安第斯艺术——从查文文化到印加文化·第二版》（Art of the Andes from Chavin to Inca, 2nd ed.）都是拉丁美洲手工艺领域的有用文献来源，而奥斯卡·萨利纳斯·弗洛里斯（Oscar Salinas Flores）在《前哥伦布时期的墨西哥科技与设计》（Tecnología y Diseño en el México Prehispánico）则从设计师的角度审视了前哥伦布时期的墨西哥手工艺领域。 | source_claim | book_world-design-history | — |
+| evd-mary-ellen-miller-002 | mary-ellen-miller | 知识主体 | ch07 | p.27 B2 | 玛丽·艾伦·米勒（Mary Ellen Miller）在《中美洲艺术——从奥尔梅克到阿兹特克》（The Art of Mesoamerica from Olmec to Aztec）以及丽贝卡·斯通·米勒（Rebecca Stone Miller）在《安第斯艺术——从查文到印加》（Art of the Andes from Chavin to Inca）中论述了西班牙征服之前拉丁美洲的工艺与材料文明。 | source_claim | book_world-design-history | — |

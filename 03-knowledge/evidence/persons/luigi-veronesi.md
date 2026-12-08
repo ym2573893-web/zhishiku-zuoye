@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-luigi-veronesi-001 | luigi-veronesi | 知识主体 | ch27 | p.37 B4 | 他们自己设计了一些封面，也和巴蒂斯塔·帕拉卫拉（Battista Pallavera，生卒不详）等设计师合作，委托许多艺术家和设计师设计封面，包括恩里科·凯尼科林（Enrico Kaneclin，生卒不详）、乔凡尼·弗拉斯基尼（Giovanni Fraschini，生卒不详）、安坦塔斯克·索尔达提（Atantasio Soldati, 1896—1953）和路易吉·韦罗内西（Luigi Veronesi, 1908—1998）。 | source_claim | book_world-design-history | — |
+| evd-luigi-veronesi-002 | luigi-veronesi | 知识主体 | ch27 | p.25 B3 | 其他几位艺术家也对奥利维蒂的广告做出了贡献，如同样在蒙扎的ISIA和平托里一起学习过的康斯坦丁诺·尼沃拉（Constantino Nivola, 1911—1988）、抽象派画家和摄影师路易吉·韦罗内西（Luigi Veronesi, 1908—1998）、设计师布鲁诺·莫那（Bruno Munari）和艾尔贝尔托·卡尔波尼（Erberto Carboni, 1899—1984）。 | source_claim | book_world-design-history | — |

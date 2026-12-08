@@ -2,3 +2,5 @@ local-sources/
 __pycache__/
 *.py[cod]
 .DS_Store
+# 中间产物（可由 05-scripts/kds 重建）：发现池、选中集、关系候选、布局坐标、过程截图
+build/

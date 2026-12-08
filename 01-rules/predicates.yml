@@ -1,0 +1,160 @@
+# 受控谓词表（唯一机器事实源）
+# 规则：未列入本表的谓词不得使用；domain / range 不符的关系不得建。
+# kind: explicit（原句动词窗口或图注、所有格直接支撑）/ inferred（同段或同章共现，按规则推断）
+version: 2026-12-08
+predicates:
+  - id: creator
+    label: 创作者
+    domain: [person]
+    range: [work]
+    note: “X 设计了 / 创作了 / 制作了 Y”，或图注“图 X：Y，…”。
+  - id: author
+    label: 作者
+    domain: [person]
+    range: [publication]
+    note: “X 撰写了 / 主编 Y”，或“X 的《Y》”。
+  - id: founder_of
+    label: 创立者
+    domain: [person]
+    range: [institution]
+    note: “X 创办 / 创建 / 建立了 Y”。
+  - id: member_of
+    label: 成员
+    domain: [person]
+    range: [institution]
+    note: “X 任职于 / 任教于 / 加入 Y”。
+  - id: studied_at
+    label: 就读于
+    domain: [person]
+    range: [institution]
+    note: “X 毕业于 / 就读于 Y”。
+  - id: born_in
+    label: 出生于
+    domain: [person]
+    range: [place]
+    note: “X 出生于 Y”。
+  - id: died_in
+    label: 逝世于
+    domain: [person]
+    range: [place]
+    note: “X 逝世于 / 卒于 Y”。
+  - id: located_in
+    label: 所在地
+    domain: [institution, place, work, publication]
+    range: [place]
+    note: “Y 位于 / 设在 / 出版于 X”，或机构、建筑、作品、出版物与地点同段共现。
+  - id: published_by
+    label: 出版方
+    domain: [publication]
+    range: [institution]
+    note: “Y 由 X 出版 / 发行”。
+  - id: produced_by
+    label: 出品方
+    domain: [work]
+    range: [institution]
+    note: “Y 由 X 生产 / 制造 / 出品”。
+  - id: participated_in
+    label: 参与
+    domain: [person]
+    range: [event]
+    note: “X 参加 / 出席 / 参与 Y”。
+  - id: occurred_in
+    label: 发生地
+    domain: [event]
+    range: [place]
+    note: “Y 在 X 举行 / 发生”。
+  - id: organized_by
+    label: 主办方
+    domain: [event]
+    range: [institution]
+    note: “Y 由 X 主办 / 承办”。
+  - id: part_of
+    label: 组成部分
+    domain: [work, institution, publication, term, concept]
+    range: [work, institution, publication, term, concept]
+    note: “属于 / 收录于 / 组成部分”，或同类对象同段共现；术语与观念之间按思想谱系归属。
+  - id: influenced
+    label: 影响
+    domain: [person]
+    range: [person]
+    note: “X 影响了 / 启发了 Y”。
+  - id: student_of
+    label: 师承
+    domain: [person]
+    range: [person]
+    note: “X 师从 Y”。
+  - id: proposed
+    label: 提出
+    domain: [person]
+    range: [concept]
+    note: “X 提出 / 主张 Y”。
+  - id: depicts
+    label: 描绘
+    domain: [work]
+    range: [person, place]
+    note: “Y 描绘 / 取材于 X”。
+  - id: held_by
+    label: 收藏于
+    domain: [work]
+    range: [institution]
+    note: “Y 收藏于 / 现藏于 X”。
+  - id: defined_in
+    label: 定义于
+    domain: [term]
+    range: [publication]
+    note: “该术语见 / 定义于 Y”。
+  - id: preceded_by
+    label: 先于
+    domain: [event]
+    range: [event]
+    note: “Y 之后 / 随后发生 X”。
+rules:
+  - id: R-MEMBER-COOC
+    to: member_of
+    basis: 同段共现
+    note: 人物与机构出现在同一段落。
+  - id: R-CREATOR-COOC
+    to: creator
+    basis: 同段共现
+  - id: R-AUTHOR-COOC
+    to: author
+    basis: 同段共现
+  - id: R-EVENT-COOC
+    to: participated_in
+    basis: 同段共现
+  - id: R-IDEA-COOC
+    to: proposed
+    basis: 同段共现
+  - id: R-PLACE-COOC
+    to: born_in
+    basis: 同段共现
+  - id: R-LOC-COOC
+    to: located_in
+    basis: 同段共现
+  - id: R-HOLD-COOC
+    to: held_by
+    basis: 同段共现
+  - id: R-PUB-COOC
+    to: published_by
+    basis: 同段共现
+  - id: R-ORG-COOC
+    to: organized_by
+    basis: 同段共现
+  - id: R-PART-COOC
+    to: part_of
+    basis: 同段共现
+  - id: R-DEF-COOC
+    to: defined_in
+    basis: 同段共现
+  - id: R-CHAPTER-COOC
+    to: 由端点类型决定
+    basis: 同章共现
+    note: 仅用于没有任何段级关系的孤立知识元，按章节主题归属补一条边。
+  - id: SYN-POSSESSIVE
+    to: creator / author
+    basis: 所有格句法
+    note: “X 的《Y》”。
+  - id: CAP-CREATOR
+    to: creator
+    basis: 图注
+    note: “图 X：创作者，作品，年代”。

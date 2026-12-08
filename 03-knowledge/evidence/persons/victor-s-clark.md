@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-victor-s-clark-001 | victor-s-clark | 知识主体 | ch31 | p.8 B5 | 19世纪30年代初，一位名为赫伯特·斯宾塞·克拉克（Herbert Spencer Clark, 1903—1986）的电气工程师兼社会民主主义者与其妻罗斯·克拉克（Rose Clark，生卒不详）创办了全艺术行会（the Guild of All Arts），虽然没有直接受到工艺美术运动的启发，但他们仍致力于成为一个与查尔斯·罗伯特·阿什比（Charles Robert Ashbee）的手工艺行会（Guild of Handicraft）齐名的工艺团体。 | source_claim | book_world-design-history | — |
+| evd-victor-s-clark-002 | victor-s-clark | 知识主体 | ch31 | p.58 B5 | 在主要的城市中心，诸如但尼丁的卡克斯顿印刷公司（Caxton Printing Company）、奥克兰的克拉克和马修森（Clarke and Matheson）、克赖斯特彻奇的惠特康姆和汤姆斯（Whitcombe and Tombs）和惠灵顿的政府印刷厂（Government Printer）一类的印刷厂也开始引进平版印刷机，拥有了生产海报的能力。 | source_claim | book_world-design-history | — |

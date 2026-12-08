@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-rexwhistler-001 | rexwhistler | 知识主体 | ch23 | p.5 B1 | 这些场景主要由艺术家和插画家来描绘，他们主要是C.R.W.内文森（C.R.W.Nevinson,1889—1946）、查尔斯·皮尔斯（CharlesPears,1873—1958）、多萝西·伯勒斯（DorothyBurroughes,1895—1963）、雷克斯·惠斯勒（RexWhistler,1905—1944）、多萝西·佩顿（DorothyPaton，生卒不详）、贺拉斯·泰勒（HoraceTaylor,1881—1934）和玛格丽特·詹姆斯（MargaretCalkin James,1895—1985）。 | source_claim | book_world-design-history | — |
+| evd-rexwhistler-002 | rexwhistler | 知识主体 | ch23 | p.31 B4 | 雷克斯·惠斯勒（Rex Whistler, 1905—1944）就曾为了给伦敦的特纳姆 & 梅森（Fortnum & Mason）公寓商厦做广告而画过一些诙谐的图纸，而 H. H. 哈里斯（生卒不详）曾为浓缩保卫尔牛肉汁（Bovril）设计过作品，作品中描画了一位穿着睡衣的笑嘻嘻的小伙子靠在果汁罐上，而果汁罐里的果汁正从海洋里滚滚流来（图 23.20）。 | source_claim | book_world-design-history | — |

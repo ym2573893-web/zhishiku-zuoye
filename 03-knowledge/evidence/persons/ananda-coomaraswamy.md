@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-ananda-coomaraswamy-001 | ananda-coomaraswamy | 知识主体 | ch34 | p.24 B2 | 有关E.B.哈弗尔及阿南达·库马拉斯瓦米的信息可在以下资料中寻获：德巴什希·班纳吉（Debashish Banerji）发表于《第三文本》2002年3月第1期[Third Text 16, no. 1 (March 2002)]的《E.B.哈弗尔的东方主义》（The Orientalism of E.B. Havell）、罗杰·利普西（Roger Lipsey）的《库马拉斯瓦米：他的生活与工作》（Coomaraswamy: His Life and Work）以及维什瓦纳斯·S.纳拉文（Vishwanath S. Naravene）的《阿南达·K.库马拉斯瓦米》（Ananda K. Coomaraswamy）。 | source_claim | book_world-design-history | — |
+| evd-ananda-coomaraswamy-002 | ananda-coomaraswamy | 知识主体 | ch34 | p.2 B1 | E.B.哈弗尔（E.B.Havell）和阿南达·库马拉斯瓦米（Ananda Coomaraswamy）的手工浪漫主义与阿尔弗雷德·查特顿（Alfred Chatterton）的小型公司主张虽各具优点，却并未对农村民众的生活或是工业发展的目标提供经济上的解决方案。 | source_claim | book_world-design-history | — |

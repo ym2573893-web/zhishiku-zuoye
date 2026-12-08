@@ -1,0 +1,11 @@
+industrial-cugnot-tractor|creator|industrial-cugnot|ch17|18|库诺曾在1769年制作过一辆由蒸汽机驱动的火炮牵引车。
+industrial-benz-tricycle|creator|industrial-benz|ch17|21|次年，本茨设计制作了一辆由发动机驱动的三轮燃油汽车
+industrial-oldsmobile-dashboard|creator|industrial-olds|ch17|57|奥斯莫比的曲面仪表盘，它是兰塞姆·奥茨（Ransom Olds）借鉴雪橇和马车的原理而设计的。
+silver-ghost|creator|industrial-royce|ch17|46|亨利·罗伊斯（Henry Royce, 1863—1933年）在1907年制造了一台奢华型轿车，劳斯莱斯“银魂”（Silver Ghost）
+industrial-black-square|creator|industrial-malevich|ch20|60|卡希米尔·马列维奇（Kazimir Malevich, 1878—1935），他曾在1915年发起了至上主义运动。典型的至上主义画作就是他1913年创作的《黑方块》（Black Square）
+industrial-two-squares|creator|lissitzky|ch20|69|利西茨基也设计了一本儿童读物《两个正方形的故事》（About Two Squares）
+industrial-constructivism-manifesto|creator|industrial-gan|ch20|79|阿列克谢·甘的宣言——《构成主义》（Constructivism）
+lissitzky|member_of|industrial-unovis|ch20|66|利西茨基加入了马列维奇组建的小组“新艺术拥护者”。
+industrial-stepanova|member_of|constructivists|ch20|79|第一小组最初的成员包括亚历山大·罗德琴科、他的妻子瓦尔瓦拉·斯捷潘诺娃（Varvara Stepanova, 1894—1958）和阿列克谢·甘（Alexei Gan, 1889—1940）
+industrial-gan|member_of|constructivists|ch20|79|第一小组最初的成员包括亚历山大·罗德琴科、他的妻子瓦尔瓦拉·斯捷潘诺娃（Varvara Stepanova, 1894—1958）和阿列克谢·甘（Alexei Gan, 1889—1940）
+industrial-jeh-mcdonald|member_of|industrial-group-seven|ch14|68|J.E.H.麦克唐纳（J. E. H. McDonald, 1873—1932 年），他成为风景画“七人集团”的成员

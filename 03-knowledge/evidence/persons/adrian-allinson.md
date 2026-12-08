@@ -1,0 +1,3 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-adrian-allinson-001 | adrian-allinson | 知识主体 | ch23 | p.2 B2 | 这些海报艺术家，主要有杰拉尔德·普赖斯（Gerald Spencer Pryse）、胡瑞德·泰勒（Fred Taylor, 1875—1963）、弗兰克·纽伯德（Frank Newbould, 1887—1951）、查尔斯·皮尔斯（Charles Pears, 1873—1958）、巴纳德·林托特（E. Barnard Lintott, 1875—1951）、肯尼思·D.休史密斯（Kenneth D. Shoesmith, 1890—1939）、艾德里安·阿林森（Adrian Allinson, 1890—1959）、埃德加·安斯沃思（Edgar Ainsworth, 1906—1975）、F. C.赫里克（F. C. Herrick, 1887—1970）和唐纳德·吉尔（MacDonald Gill, 1884—1957）等，其中赫里克也为展览设计过正式字体，而唐纳德·吉尔已在早期伦敦地铁地图设计中获得了一定的声誉。 | source_claim | book_world-design-history | — |

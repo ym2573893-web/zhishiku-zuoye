@@ -1,0 +1,4 @@
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-pierre-jeanneret-001 | pierre-jeanneret | 知识主体 | ch23 | p.11 B0 | 谈到科茨对现代建筑和室内设计的主要支持，得提到杰克·普里查德（Jack Pritchard, 1899—1992），他在“Venesta”胶合板工厂担任市场经理的时候就开始着手提升相关方面的现代设计水平，在“Venesta”胶合板工厂的时候，他还举办过一个主要由勒·柯布西耶（Le Corbusier）、皮埃尔·让纳雷（Pierre Jeanneret）和夏洛特·贝里安（Charlotte Perriand）共同参与的展览。 | source_claim | book_world-design-history | — |
+| evd-pierre-jeanneret-002 | pierre-jeanneret | 知识主体 | ch37 | p.32 B0 | 安（Charlotte Perriand）给日本设计带来的主要贡献之一。佩里安曾在勒·科布西埃（Le Corbusier）手下工作过，在那里她与勒·科布西埃以及他的侄子皮埃尔·纳雷（Pierre Jeanneret）合作生产管状钢和皮革家具。到了1940年年初，由建筑师坂仓俊佐（Sakakura Junzo）提议，日本商务和文化部邀请她去日本协助设计出口产品 | source_claim | book_world-design-history | — |
