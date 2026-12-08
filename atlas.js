@@ -311,8 +311,13 @@
       });
       box.appendChild(a);
     });
+    // 部署在 GitHub Pages 时 .md 会以原始文本返回，指向仓库 blob 页才能真正渲染
+    const rel = '03-knowledge/units/' + (FOLDER[n.t] || 'terms') + '/' + n.id + '.md';
     document.getElementById('card-link').href =
-      '03-knowledge/units/' + (FOLDER[n.t] || 'terms') + '/' + n.id + '.md';
+      /\.github\.io$/.test(location.hostname) && location.pathname.split('/').filter(Boolean)[0]
+        ? 'https://github.com/' + location.hostname.replace(/\.github\.io$/, '') + '/' +
+          location.pathname.split('/').filter(Boolean)[0] + '/blob/main/' + rel
+        : rel;
   }
 
   function select(i, center) {
